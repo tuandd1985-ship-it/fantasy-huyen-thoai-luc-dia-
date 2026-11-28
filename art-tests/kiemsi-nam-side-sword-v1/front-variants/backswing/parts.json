@@ -1,0 +1,75 @@
+{
+  "canvas": {
+    "width": 768,
+    "height": 640,
+    "baselineY": 620,
+    "origin": "top-left"
+  },
+  "mode": "replacement sword arm",
+  "variant": "backswing",
+  "attachment": {
+    "parent": "torso",
+    "pivot": {
+      "x": 358,
+      "y": 426
+    }
+  },
+  "replace": [
+    "arm_r_upper",
+    "arm_r_forearm",
+    "hand_r_sword"
+  ],
+  "composite": "arm_r_sword.png",
+  "compositeZ": 14,
+  "notes": "Use composite OR articulated parts, never both. All replacement arm layers draw above head for windup. Originals stay unchanged.",
+  "parts": [
+    {
+      "id": "arm_r_upper",
+      "file": "arm_r_upper.png",
+      "parent": "torso",
+      "z": 14,
+      "pivot": {
+        "x": 358,
+        "y": 426
+      },
+      "bbox": [
+        293,
+        400,
+        394,
+        503
+      ]
+    },
+    {
+      "id": "arm_r_forearm",
+      "file": "arm_r_forearm.png",
+      "parent": "arm_r_upper",
+      "z": 15,
+      "pivot": {
+        "x": 306,
+        "y": 482
+      },
+      "bbox": [
+        244,
+        430,
+        327,
+        531
+      ]
+    },
+    {
+      "id": "hand_r_sword",
+      "file": "hand_r_sword.png",
+      "parent": "arm_r_forearm",
+      "z": 16,
+      "pivot": {
+        "x": 256,
+        "y": 489
+      },
+      "bbox": [
+        19,
+        420,
+        267,
+        531
+      ]
+    }
+  ]
+}

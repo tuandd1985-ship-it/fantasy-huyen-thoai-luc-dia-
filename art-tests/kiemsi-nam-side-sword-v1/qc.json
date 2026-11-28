@@ -1,0 +1,376 @@
+{
+  "side": [
+    {
+      "id": "cape",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        238,
+        396,
+        450,
+        605
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1312,
+        "0": 1362,
+        "20": 1437
+      }
+    },
+    {
+      "id": "leg_l_thigh",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        409,
+        525,
+        447,
+        574
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1037,
+        "0": 1039,
+        "20": 1104
+      }
+    },
+    {
+      "id": "leg_l_shin",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        410,
+        557,
+        448,
+        607
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 252,
+        "0": 272,
+        "20": 298
+      }
+    },
+    {
+      "id": "leg_l_foot",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        407,
+        588,
+        483,
+        621
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 377,
+        "0": 336,
+        "20": 334
+      }
+    },
+    {
+      "id": "arm_l_upper",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        422,
+        408,
+        470,
+        473
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1557,
+        "0": 1530,
+        "20": 1596
+      }
+    },
+    {
+      "id": "arm_l_forearm",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        442,
+        452,
+        476,
+        527
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 231,
+        "0": 214,
+        "20": 213
+      }
+    },
+    {
+      "id": "torso",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        386,
+        382,
+        516,
+        566
+      ],
+      "binaryAlpha": true
+    },
+    {
+      "id": "leg_r_thigh",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        433,
+        531,
+        473,
+        579
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1090,
+        "0": 1047,
+        "20": 1058
+      }
+    },
+    {
+      "id": "leg_r_shin",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        433,
+        562,
+        473,
+        610
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 257,
+        "0": 253,
+        "20": 274
+      }
+    },
+    {
+      "id": "leg_r_foot",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        430,
+        588,
+        508,
+        621
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 473,
+        "0": 420,
+        "20": 421
+      }
+    },
+    {
+      "id": "arm_r_upper",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        404,
+        414,
+        458,
+        480
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1577,
+        "0": 1565,
+        "20": 1596
+      }
+    },
+    {
+      "id": "arm_r_forearm",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        419,
+        461,
+        455,
+        518
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 524,
+        "0": 501,
+        "20": 476
+      }
+    },
+    {
+      "id": "head",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        251,
+        10,
+        581,
+        400
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 633,
+        "0": 550,
+        "20": 494
+      }
+    },
+    {
+      "id": "hand_r_sword",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        436,
+        243,
+        587,
+        533
+      ],
+      "binaryAlpha": true,
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 232,
+        "0": 319,
+        "20": 428
+      }
+    }
+  ],
+  "assembledMatchesLayers": true,
+  "baselineChecks": {
+    "leg_l_foot": 620,
+    "leg_r_foot": 620
+  },
+  "scope": "Art only. No game code, deployment or integration changes.",
+  "method": "Built-in ImageGen. Mechanical atlas extraction, binary alpha export to match legacy kit, resizing, placement and composition. Unmodified sources included.",
+  "frontVariants": [
+    {
+      "variant": "overhead",
+      "attachment": {
+        "parent": "torso",
+        "pivot": {
+          "x": 358,
+          "y": 426
+        }
+      },
+      "joints": [
+        {
+          "id": "arm_r_upper",
+          "pivotInChild": true,
+          "pivotInParent": true,
+          "overlapPixels": 1619
+        },
+        {
+          "id": "arm_r_forearm",
+          "pivotInChild": true,
+          "pivotInParent": true,
+          "overlapPixels": 1394
+        },
+        {
+          "id": "hand_r_sword",
+          "pivotInChild": true,
+          "pivotInParent": true,
+          "overlapPixels": 1175
+        }
+      ],
+      "bbox": [
+        121,
+        12,
+        401,
+        480
+      ],
+      "noCanvasClipping": true,
+      "allFiles768x640": true
+    },
+    {
+      "variant": "backswing",
+      "attachment": {
+        "parent": "torso",
+        "pivot": {
+          "x": 358,
+          "y": 426
+        }
+      },
+      "joints": [
+        {
+          "id": "arm_r_upper",
+          "pivotInChild": true,
+          "pivotInParent": true,
+          "overlapPixels": 1594
+        },
+        {
+          "id": "arm_r_forearm",
+          "pivotInChild": true,
+          "pivotInParent": true,
+          "overlapPixels": 1372
+        },
+        {
+          "id": "hand_r_sword",
+          "pivotInChild": true,
+          "pivotInParent": true,
+          "overlapPixels": 962
+        }
+      ],
+      "bbox": [
+        19,
+        400,
+        394,
+        531
+      ],
+      "noCanvasClipping": true,
+      "allFiles768x640": true
+    }
+  ]
+}
