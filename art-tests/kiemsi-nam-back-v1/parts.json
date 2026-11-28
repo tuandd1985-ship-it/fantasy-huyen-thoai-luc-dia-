@@ -1,0 +1,262 @@
+{
+  "canvas": {
+    "width": 768,
+    "height": 640,
+    "baselineY": 620,
+    "origin": "top-left"
+  },
+  "view": "direct-back-facing-away",
+  "rig": {
+    "sides": "anatomical; left is viewer LEFT and right is viewer RIGHT in back view",
+    "coordinates": "integer pixels in shared 768x640 canvas",
+    "composition": "source-over ascending z; all layers at (0,0)",
+    "pivotApplication": "rotate about rest-canvas pivot, propagate parent transforms; do not reuse front/side pivots",
+    "capeOrder": "cape is above torso and arms in direct back rest pose; head and sword hand above cape; animation z changes belong to Claude"
+  },
+  "reference": {
+    "front": "../parts/kiemsi-nam/assembled.png",
+    "side": "../kiemsi-nam-side-sword-v1/side/assembled.png"
+  },
+  "assembled": "assembled.png",
+  "sha256Assembled": "8636aa94fe67b1babfd2dda174b050a28e962e18b1da5315218ada648e57c18c",
+  "parts": [
+    {
+      "id": "leg_l_thigh",
+      "file": "leg_l_thigh.png",
+      "z": 0,
+      "parent": "torso",
+      "joint": "leg_l_thigh",
+      "pivot": {
+        "x": 369,
+        "y": 534
+      },
+      "bbox": [
+        336,
+        522,
+        400,
+        575
+      ]
+    },
+    {
+      "id": "leg_l_shin",
+      "file": "leg_l_shin.png",
+      "z": 1,
+      "parent": "leg_l_thigh",
+      "joint": "leg_l_shin",
+      "pivot": {
+        "x": 370,
+        "y": 565
+      },
+      "bbox": [
+        340,
+        554,
+        398,
+        604
+      ]
+    },
+    {
+      "id": "leg_l_foot",
+      "file": "leg_l_foot.png",
+      "z": 2,
+      "parent": "leg_l_shin",
+      "joint": "leg_l_foot",
+      "pivot": {
+        "x": 370,
+        "y": 594
+      },
+      "bbox": [
+        335,
+        584,
+        404,
+        621
+      ]
+    },
+    {
+      "id": "leg_r_thigh",
+      "file": "leg_r_thigh.png",
+      "z": 3,
+      "parent": "torso",
+      "joint": "leg_r_thigh",
+      "pivot": {
+        "x": 456,
+        "y": 534
+      },
+      "bbox": [
+        426,
+        522,
+        490,
+        575
+      ]
+    },
+    {
+      "id": "leg_r_shin",
+      "file": "leg_r_shin.png",
+      "z": 4,
+      "parent": "leg_r_thigh",
+      "joint": "leg_r_shin",
+      "pivot": {
+        "x": 456,
+        "y": 565
+      },
+      "bbox": [
+        429,
+        554,
+        487,
+        604
+      ]
+    },
+    {
+      "id": "leg_r_foot",
+      "file": "leg_r_foot.png",
+      "z": 5,
+      "parent": "leg_r_shin",
+      "joint": "leg_r_foot",
+      "pivot": {
+        "x": 456,
+        "y": 594
+      },
+      "bbox": [
+        425,
+        584,
+        494,
+        621
+      ]
+    },
+    {
+      "id": "torso",
+      "file": "torso.png",
+      "z": 6,
+      "parent": null,
+      "joint": "torso",
+      "pivot": {
+        "x": 412,
+        "y": 524
+      },
+      "bbox": [
+        313,
+        379,
+        510,
+        564
+      ]
+    },
+    {
+      "id": "arm_l_upper",
+      "file": "arm_l_upper.png",
+      "z": 7,
+      "parent": "torso",
+      "joint": "arm_l_upper",
+      "pivot": {
+        "x": 342,
+        "y": 429
+      },
+      "bbox": [
+        285,
+        399,
+        368,
+        477
+      ]
+    },
+    {
+      "id": "arm_l_forearm",
+      "file": "arm_l_forearm.png",
+      "z": 8,
+      "parent": "arm_l_upper",
+      "joint": "arm_l_forearm",
+      "pivot": {
+        "x": 318,
+        "y": 465
+      },
+      "bbox": [
+        282,
+        454,
+        340,
+        534
+      ]
+    },
+    {
+      "id": "arm_r_upper",
+      "file": "arm_r_upper.png",
+      "z": 9,
+      "parent": "torso",
+      "joint": "arm_r_upper",
+      "pivot": {
+        "x": 481,
+        "y": 429
+      },
+      "bbox": [
+        458,
+        399,
+        541,
+        477
+      ]
+    },
+    {
+      "id": "arm_r_forearm",
+      "file": "arm_r_forearm.png",
+      "z": 10,
+      "parent": "arm_r_upper",
+      "joint": "arm_r_forearm",
+      "pivot": {
+        "x": 519,
+        "y": 464
+      },
+      "bbox": [
+        499,
+        452,
+        556,
+        522
+      ]
+    },
+    {
+      "id": "cape",
+      "file": "cape.png",
+      "z": 11,
+      "parent": "torso",
+      "joint": "cape",
+      "pivot": {
+        "x": 412,
+        "y": 430
+      },
+      "bbox": [
+        237,
+        390,
+        587,
+        602
+      ]
+    },
+    {
+      "id": "head",
+      "file": "head.png",
+      "z": 12,
+      "parent": "torso",
+      "joint": "head",
+      "pivot": {
+        "x": 412,
+        "y": 397
+      },
+      "bbox": [
+        226,
+        10,
+        591,
+        412
+      ]
+    },
+    {
+      "id": "hand_r_sword",
+      "file": "hand_r_sword.png",
+      "z": 13,
+      "parent": "arm_r_forearm",
+      "joint": "hand_r_sword",
+      "pivot": {
+        "x": 526,
+        "y": 490
+      },
+      "bbox": [
+        510,
+        200,
+        748,
+        580
+      ]
+    }
+  ]
+}

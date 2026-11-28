@@ -1,0 +1,351 @@
+{
+  "parts": [
+    {
+      "id": "leg_l_thigh",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        336,
+        522,
+        400,
+        575
+      ],
+      "pivot": {
+        "x": 369,
+        "y": 534
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1640,
+        "0": 1629,
+        "20": 1652
+      }
+    },
+    {
+      "id": "leg_l_shin",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        340,
+        554,
+        398,
+        604
+      ],
+      "pivot": {
+        "x": 370,
+        "y": 565
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 830,
+        "0": 811,
+        "20": 818
+      }
+    },
+    {
+      "id": "leg_l_foot",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        335,
+        584,
+        404,
+        621
+      ],
+      "pivot": {
+        "x": 370,
+        "y": 594
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 744,
+        "0": 719,
+        "20": 722
+      }
+    },
+    {
+      "id": "leg_r_thigh",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        426,
+        522,
+        490,
+        575
+      ],
+      "pivot": {
+        "x": 456,
+        "y": 534
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1630,
+        "0": 1627,
+        "20": 1656
+      }
+    },
+    {
+      "id": "leg_r_shin",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        429,
+        554,
+        487,
+        604
+      ],
+      "pivot": {
+        "x": 456,
+        "y": 565
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 818,
+        "0": 826,
+        "20": 853
+      }
+    },
+    {
+      "id": "leg_r_foot",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        425,
+        584,
+        494,
+        621
+      ],
+      "pivot": {
+        "x": 456,
+        "y": 594
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 685,
+        "0": 710,
+        "20": 763
+      }
+    },
+    {
+      "id": "torso",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        313,
+        379,
+        510,
+        564
+      ]
+    },
+    {
+      "id": "arm_l_upper",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        285,
+        399,
+        368,
+        477
+      ],
+      "pivot": {
+        "x": 342,
+        "y": 429
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 859,
+        "0": 823,
+        "20": 793
+      }
+    },
+    {
+      "id": "arm_l_forearm",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        282,
+        454,
+        340,
+        534
+      ],
+      "pivot": {
+        "x": 318,
+        "y": 465
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 631,
+        "0": 591,
+        "20": 598
+      }
+    },
+    {
+      "id": "arm_r_upper",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        458,
+        399,
+        541,
+        477
+      ],
+      "pivot": {
+        "x": 481,
+        "y": 429
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 664,
+        "0": 693,
+        "20": 746
+      }
+    },
+    {
+      "id": "arm_r_forearm",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        499,
+        452,
+        556,
+        522
+      ],
+      "pivot": {
+        "x": 519,
+        "y": 464
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 797,
+        "0": 774,
+        "20": 750
+      }
+    },
+    {
+      "id": "cape",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        237,
+        390,
+        587,
+        602
+      ],
+      "pivot": {
+        "x": 412,
+        "y": 430
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1396,
+        "0": 1387,
+        "20": 1413
+      }
+    },
+    {
+      "id": "head",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        226,
+        10,
+        591,
+        412
+      ],
+      "pivot": {
+        "x": 412,
+        "y": 397
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1562,
+        "0": 1512,
+        "20": 1549
+      }
+    },
+    {
+      "id": "hand_r_sword",
+      "size": [
+        768,
+        640
+      ],
+      "binaryAlpha": true,
+      "bbox": [
+        510,
+        200,
+        748,
+        580
+      ],
+      "pivot": {
+        "x": 526,
+        "y": 490
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1645,
+        "0": 1704,
+        "20": 1761
+      }
+    }
+  ],
+  "baseline": {
+    "leg_l_foot": 620,
+    "leg_r_foot": 620
+  },
+  "assembledMatchesLayers": true,
+  "pieceCount": 14,
+  "scope": "Art only; no game code edits or animation integration.",
+  "method": "Built-in ImageGen; requested atlas extraction, canvas placement, binary alpha export matching previous kits. Original generated sources unchanged in sources/."
+}
