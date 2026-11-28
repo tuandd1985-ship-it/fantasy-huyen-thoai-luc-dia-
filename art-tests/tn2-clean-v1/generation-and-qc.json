@@ -1,0 +1,47 @@
+{
+  "originalCollisionBlockedPct": 27.6125,
+  "originalWalkablePct": 72.3875,
+  "variants": [
+    {
+      "id": "tn2-faithful",
+      "sourceSize": [
+        1402,
+        1122
+      ],
+      "exportSize": [
+        2804,
+        2244
+      ],
+      "sourcePrompt": "Use case: precise-object-edit. Edit the supplied EXISTING Thao Nguyen 2 / Green Forest map; it is the edit target, not just inspiration. Return the SAME landscape framing/aspect ratio as the original 2804x2244 world. PURPOSE: clean the visual noise while retaining existing collision geometry. LOCKED invariants: keep every river channel and shoreline, waterfall, bridge crossing, large cliff, big tree trunk, large rock/crystal cluster and cave entrance in its EXACT ORIGINAL normalized pixel position and same silhouette/footprint. Do not change geography, crop, rotate, move, add, duplicate or delete any of those major blockers. Keep all dirt roads at identical locations. Change ONLY cosmetic ground decoration: remove the MANY tiny scattered white flowers, loose pebbles, tiny grass tufts, isolated small shrubs and dotted speckles across the WALKABLE green ground. Replace removed cosmetic details with smooth low-contrast broad grass/earth planes, consistent local lighting and color, no repeated texture noise. Do not put new trees/rocks in the empty paths. Preserve original painterly polished chibi-fantasy environment style, overhead 2.5D camera, colorful green grass and turquoise river. Keep perimeter scenic clusters but simplify tiny flower clutter there too. No characters, no text, labels, grid, UI or markers. Clean material shading, broad readable combat areas. Exact original camera/layout is more important than any other artistic change. One flat opaque image only.",
+      "opaque": true,
+      "layers": 1,
+      "targetOpenGroundPct": null,
+      "areaPctStatus": "Art direction target only, not collision measurement",
+      "oldCollisionReusableWithoutReview": false,
+      "collisionNote": "ImageGen edits are not pixel-registered guarantees. faithful keeps general river/bridge layout but must be checked. clean80 changes geography and requires rebuilt collision.",
+      "resize": "Lanczos size normalization; original ImageGen output included"
+    },
+    {
+      "id": "tn2-clean80",
+      "sourceSize": [
+        1402,
+        1122
+      ],
+      "exportSize": [
+        2804,
+        2244
+      ],
+      "sourcePrompt": "Use case: stylized-concept. Produce a NEW CLEAN Green Forest / Thao Nguyen 2 RPG world background, landscape aspect ratio EXACTLY 2804:2244 (about 1.25:1), single flattened opaque painting. Reference image provides art style, turquoise water, green grass and wood bridge design, but this NEW version deliberately simplifies the composition for combat. MOST IMPORTANT: 80 percent of entire image is EMPTY CLEAR WALKABLE grassy ground in large connected open areas, rendered with smooth low-contrast broad moss-green/sage-green material planes; subtle earth paths sweeping through without noisy detail. ALL large trees, cliffs, rock/crystal groups, bushes and waterfalls clustered compactly in the outermost 10-14 percent around borders/corners. Central 75 percent of canvas must have NO trees, flowers, pebbles, grass tufts, fences, signs, rocks or crystals. A thin turquoise stream follows the LEFT border and a thin one follows the RIGHT border, winding only within the outer 12 percent; no river cutting across middle. Small wooden crossings only at border stream sections, open wide gaps toward all four edge middles. At most 4 compact scenic forest clusters around corners with red-brown trunks, rounded green foliage and a few pale rocks; no evenly sprinkled decorative objects. Elevated top-down 2.5D game camera, NO horizon or sky, painterly polished fantasy style matching reference. Gentle daytime light, ground more muted than hero, turquoise water readable, no harsh bloom or dark vignette. No characters, UI, text, labels, markers or portal props. This is a ground map texture, NOT an illustrated poster, NOT an island surrounded by blank background. Full canvas rectangular terrain.",
+      "opaque": true,
+      "layers": 1,
+      "targetOpenGroundPct": [
+        75,
+        85
+      ],
+      "areaPctStatus": "Art direction target only, not collision measurement",
+      "oldCollisionReusableWithoutReview": false,
+      "collisionNote": "ImageGen edits are not pixel-registered guarantees. faithful keeps general river/bridge layout but must be checked. clean80 changes geography and requires rebuilt collision.",
+      "resize": "Lanczos size normalization; original ImageGen output included"
+    }
+  ]
+}
