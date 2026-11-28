@@ -1,0 +1,40 @@
+[
+  {
+    "id": "swamp",
+    "sourceSize": [
+      1254,
+      1254
+    ],
+    "exportSize": [
+      2800,
+      2800
+    ],
+    "mode": "RGB",
+    "opaque": true,
+    "layers": 1,
+    "resized": true,
+    "resizeMethod": "Lanczos; size normalization, not a claim of native 2800 generation",
+    "centerLumaMean": 112.52,
+    "imagegenPrompt": "Use case: stylized-concept. Create a NEW full game background named Poison Swamp for a chibi fantasy action RPG, one single flattened opaque painting, square 2800x2800 export target. Reference image is STYLE ONLY, not layout: clean high quality hand-painted fantasy environment, crisp large readable shapes and soft cel-painted materials. Camera is elevated top-down 2.5D orthographic, ground fills the ENTIRE canvas, NO sky or horizon, no perspective vanishing point. The MOST IMPORTANT constraint: 80 percent of the full area is contiguous WALKABLE EMPTY FIRM GROUND in broad muted gray-olive and earthy moss-green planes with very subtle low contrast material shading; broad interconnected open combat areas through the middle, no scattered pebbles, weeds, mushrooms or roots in the central 70 percent. ALL scenery concentrated in compact clusters within the outermost 12-15 percent of edges/corners: twisted leafless swamp trees, gnarled roots, dark moss rocks and a few small emerald poison-water pools occupying only the perimeter. Clearly separate firm dry ground from luminous toxic green water; pools do not cut across the center or split the map. Sparse thin low fog near border only, no fog obscuring gameplay. Gloomy mysterious mood, cool desaturated teal shade and restrained sickly green water glows, yet ground midtones readable and lighter than border shadows. Several unobstructed gaps at edge middles to allow entrances. No characters, monsters, boss, UI, labels, text, grid, portal objects or markers. Not a poster and not an island framed by empty black. Finished square rectangular world terrain painting, edge to edge.",
+    "visualReview": "Central combat ground unobstructed; perimeter scenery; no characters, HUD, labels or portals. Collision and layer separation not performed."
+  },
+  {
+    "id": "castle",
+    "sourceSize": [
+      1254,
+      1254
+    ],
+    "exportSize": [
+      2800,
+      2800
+    ],
+    "mode": "RGB",
+    "opaque": true,
+    "layers": 1,
+    "resized": true,
+    "resizeMethod": "Lanczos; size normalization, not a claim of native 2800 generation",
+    "centerLumaMean": 104.44,
+    "imagegenPrompt": "Use case: stylized-concept. NEW Dark Castle courtyard background for a chibi fantasy action RPG, one flattened opaque square terrain painting, target 2800x2800. Reference image is painted game art STYLE ONLY, do not copy its forest or river. Elevated top-down 2.5D ORTHOGRAPHIC game view with ground filling entire frame; NO sky, NO horizon, NO visible moon disc, NO perspective vanishing point. Nighttime castle courtyard lit by broad soft cool MOONLIGHT from upper left, gloomy elegant blue-violet gray atmosphere but ground must stay clearly READABLE at mobile scale. 80-85 percent of image is a single very broad open WALKABLE stone courtyard: large low-contrast charcoal-gray and muted blue slate paving, subtle irregular wide slabs, quiet soft variation, NO tiny scattered cracks, rubble, weeds or repeated noisy motifs. Keep central 70 percent completely unobstructed for combat. Architecture clustered in ONLY the outermost 10-14 percent of edges and corners: short dark gothic ramparts, broken columns, a small castle gate structure at top edge, a few ruined stone arches and leafless vines in corners. No huge building or stairway taking up center, no fenced-in tiny arena. Clearly defined silhouettes for later object separation; shadowed castle masonry at edges contrasts gently with moonlit middle. Several clear wide entrance gaps at mid-left, mid-right and lower edge. Full color hand-painted clean fantasy game quality, crisp large shapes, restrained deep purple accents, silver rim light on masonry. No people, monsters, text, labels, UI, markers, treasure chests, magic runes or glowing portals. No vignette black border.",
+    "visualReview": "Central combat ground unobstructed; perimeter scenery; no characters, HUD, labels or portals. Collision and layer separation not performed."
+  }
+]
