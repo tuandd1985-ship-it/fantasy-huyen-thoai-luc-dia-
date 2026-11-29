@@ -1,0 +1,169 @@
+{
+ "schema": "fantasy.map-asset/1.0",
+ "id": "tree_pine_snow",
+ "sizePx": [
+  512,
+  512
+ ],
+ "anchorPx": [
+  256,
+  464
+ ],
+ "displaySizeWorld": [
+  256,
+  256
+ ],
+ "units": "asset_px for polygons/anchor; world_px for display",
+ "projection": "orthographic-topdown-2.5D",
+ "lightDirection": "upper-left",
+ "collision": {
+  "owner": "trunk",
+  "polygons": [
+   [
+    [
+     281.5,
+     458.0
+    ],
+    [
+     278.1,
+     462.0
+    ],
+    [
+     268.8,
+     464.9
+    ],
+    [
+     256.0,
+     466.0
+    ],
+    [
+     243.2,
+     464.9
+    ],
+    [
+     233.9,
+     462.0
+    ],
+    [
+     230.5,
+     458.0
+    ],
+    [
+     233.9,
+     454.0
+    ],
+    [
+     243.2,
+     451.1
+    ],
+    [
+     256.0,
+     450.0
+    ],
+    [
+     268.8,
+     451.1
+    ],
+    [
+     278.1,
+     454.0
+    ]
+   ]
+  ]
+ },
+ "occlusion": {
+  "owner": "canopy",
+  "polygons": [
+   [
+    [
+     251,
+     33
+    ],
+    [
+     266,
+     38
+    ],
+    [
+     318,
+     96
+    ],
+    [
+     399,
+     245
+    ],
+    [
+     419,
+     323
+    ],
+    [
+     421,
+     343
+    ],
+    [
+     390,
+     377
+    ],
+    [
+     338,
+     399
+    ],
+    [
+     239,
+     406
+    ],
+    [
+     189,
+     402
+    ],
+    [
+     121,
+     377
+    ],
+    [
+     90,
+     353
+    ],
+    [
+     90,
+     320
+    ],
+    [
+     106,
+     266
+    ],
+    [
+     152,
+     169
+    ],
+    [
+     194,
+     105
+    ]
+   ]
+  ],
+  "fadeAlpha": 0.35,
+  "collision": false
+ },
+ "layer": "entity",
+ "parts": [
+  {
+   "id": "shadow",
+   "image": "art-tests/map-asset-trees-v2/tree_pine_snow/shadow.png",
+   "layer": "shadow"
+  },
+  {
+   "id": "trunk",
+   "image": "art-tests/map-asset-trees-v2/tree_pine_snow/trunk.png",
+   "layer": "entity",
+   "sortY": 0
+  },
+  {
+   "id": "canopy",
+   "image": "art-tests/map-asset-trees-v2/tree_pine_snow/canopy.png",
+   "layer": "foreground",
+   "sortY": 0,
+   "fade": 0.35
+  }
+ ],
+ "source": "Codex sheet (sources/tree_pine_snow_sheet.png); separated, cleaned and registered by Claude"
+}

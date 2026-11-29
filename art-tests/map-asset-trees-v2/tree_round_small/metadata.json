@@ -1,0 +1,169 @@
+{
+ "schema": "fantasy.map-asset/1.0",
+ "id": "tree_round_small",
+ "sizePx": [
+  512,
+  512
+ ],
+ "anchorPx": [
+  256,
+  464
+ ],
+ "displaySizeWorld": [
+  256,
+  256
+ ],
+ "units": "asset_px for polygons/anchor; world_px for display",
+ "projection": "orthographic-topdown-2.5D",
+ "lightDirection": "upper-left",
+ "collision": {
+  "owner": "trunk",
+  "polygons": [
+   [
+    [
+     296.5,
+     453.5
+    ],
+    [
+     291.1,
+     459.8
+    ],
+    [
+     276.2,
+     464.3
+    ],
+    [
+     256.0,
+     466.0
+    ],
+    [
+     235.8,
+     464.3
+    ],
+    [
+     220.9,
+     459.8
+    ],
+    [
+     215.5,
+     453.5
+    ],
+    [
+     220.9,
+     447.2
+    ],
+    [
+     235.7,
+     442.7
+    ],
+    [
+     256.0,
+     441.0
+    ],
+    [
+     276.2,
+     442.7
+    ],
+    [
+     291.1,
+     447.2
+    ]
+   ]
+  ]
+ },
+ "occlusion": {
+  "owner": "canopy",
+  "polygons": [
+   [
+    [
+     336,
+     76
+    ],
+    [
+     374,
+     135
+    ],
+    [
+     440,
+     261
+    ],
+    [
+     444,
+     309
+    ],
+    [
+     439,
+     328
+    ],
+    [
+     406,
+     358
+    ],
+    [
+     312,
+     394
+    ],
+    [
+     189,
+     393
+    ],
+    [
+     116,
+     371
+    ],
+    [
+     73,
+     333
+    ],
+    [
+     66,
+     283
+    ],
+    [
+     75,
+     254
+    ],
+    [
+     156,
+     112
+    ],
+    [
+     197,
+     66
+    ],
+    [
+     257,
+     34
+    ],
+    [
+     293,
+     49
+    ]
+   ]
+  ],
+  "fadeAlpha": 0.35,
+  "collision": false
+ },
+ "layer": "entity",
+ "parts": [
+  {
+   "id": "shadow",
+   "image": "art-tests/map-asset-trees-v2/tree_round_small/shadow.png",
+   "layer": "shadow"
+  },
+  {
+   "id": "trunk",
+   "image": "art-tests/map-asset-trees-v2/tree_round_small/trunk.png",
+   "layer": "entity",
+   "sortY": 0
+  },
+  {
+   "id": "canopy",
+   "image": "art-tests/map-asset-trees-v2/tree_round_small/canopy.png",
+   "layer": "foreground",
+   "sortY": 0,
+   "fade": 0.35
+  }
+ ],
+ "source": "Codex sheet (sources/tree_round_small_sheet.png); separated, cleaned and registered by Claude"
+}

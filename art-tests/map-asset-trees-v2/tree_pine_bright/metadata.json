@@ -1,0 +1,153 @@
+{
+ "schema": "fantasy.map-asset/1.0",
+ "id": "tree_pine_bright",
+ "sizePx": [
+  512,
+  512
+ ],
+ "anchorPx": [
+  256,
+  464
+ ],
+ "displaySizeWorld": [
+  256,
+  256
+ ],
+ "units": "asset_px for polygons/anchor; world_px for display",
+ "projection": "orthographic-topdown-2.5D",
+ "lightDirection": "upper-left",
+ "collision": {
+  "owner": "trunk",
+  "polygons": [
+   [
+    [
+     284.5,
+     457.0
+    ],
+    [
+     280.7,
+     461.5
+    ],
+    [
+     270.2,
+     464.8
+    ],
+    [
+     256.0,
+     466.0
+    ],
+    [
+     241.8,
+     464.8
+    ],
+    [
+     231.3,
+     461.5
+    ],
+    [
+     227.5,
+     457.0
+    ],
+    [
+     231.3,
+     452.5
+    ],
+    [
+     241.8,
+     449.2
+    ],
+    [
+     256.0,
+     448.0
+    ],
+    [
+     270.2,
+     449.2
+    ],
+    [
+     280.7,
+     452.5
+    ]
+   ]
+  ]
+ },
+ "occlusion": {
+  "owner": "canopy",
+  "polygons": [
+   [
+    [
+     259,
+     35
+    ],
+    [
+     351,
+     153
+    ],
+    [
+     420,
+     282
+    ],
+    [
+     425,
+     325
+    ],
+    [
+     421,
+     354
+    ],
+    [
+     366,
+     389
+    ],
+    [
+     232,
+     406
+    ],
+    [
+     166,
+     394
+    ],
+    [
+     91,
+     359
+    ],
+    [
+     86,
+     354
+    ],
+    [
+     92,
+     282
+    ],
+    [
+     126,
+     207
+    ]
+   ]
+  ],
+  "fadeAlpha": 0.35,
+  "collision": false
+ },
+ "layer": "entity",
+ "parts": [
+  {
+   "id": "shadow",
+   "image": "art-tests/map-asset-trees-v2/tree_pine_bright/shadow.png",
+   "layer": "shadow"
+  },
+  {
+   "id": "trunk",
+   "image": "art-tests/map-asset-trees-v2/tree_pine_bright/trunk.png",
+   "layer": "entity",
+   "sortY": 0
+  },
+  {
+   "id": "canopy",
+   "image": "art-tests/map-asset-trees-v2/tree_pine_bright/canopy.png",
+   "layer": "foreground",
+   "sortY": 0,
+   "fade": 0.35
+  }
+ ],
+ "source": "Codex sheet (sources/tree_pine_bright_sheet.png); separated, cleaned and registered by Claude"
+}

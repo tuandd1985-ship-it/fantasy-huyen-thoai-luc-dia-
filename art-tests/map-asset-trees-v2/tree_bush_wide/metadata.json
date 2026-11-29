@@ -1,0 +1,177 @@
+{
+ "schema": "fantasy.map-asset/1.0",
+ "id": "tree_bush_wide",
+ "sizePx": [
+  512,
+  512
+ ],
+ "anchorPx": [
+  256,
+  464
+ ],
+ "displaySizeWorld": [
+  256,
+  256
+ ],
+ "units": "asset_px for polygons/anchor; world_px for display",
+ "projection": "orthographic-topdown-2.5D",
+ "lightDirection": "upper-left",
+ "collision": {
+  "owner": "trunk",
+  "polygons": [
+   [
+    [
+     302.5,
+     451.5
+    ],
+    [
+     296.3,
+     458.8
+    ],
+    [
+     279.2,
+     464.1
+    ],
+    [
+     256.0,
+     466.0
+    ],
+    [
+     232.8,
+     464.1
+    ],
+    [
+     215.7,
+     458.8
+    ],
+    [
+     209.5,
+     451.5
+    ],
+    [
+     215.7,
+     444.2
+    ],
+    [
+     232.7,
+     438.9
+    ],
+    [
+     256.0,
+     437.0
+    ],
+    [
+     279.2,
+     438.9
+    ],
+    [
+     296.3,
+     444.2
+    ]
+   ]
+  ]
+ },
+ "occlusion": {
+  "owner": "canopy",
+  "polygons": [
+   [
+    [
+     21,
+     336
+    ],
+    [
+     47,
+     295
+    ],
+    [
+     79,
+     265
+    ],
+    [
+     196,
+     181
+    ],
+    [
+     247,
+     170
+    ],
+    [
+     316,
+     186
+    ],
+    [
+     466,
+     291
+    ],
+    [
+     475,
+     301
+    ],
+    [
+     486,
+     333
+    ],
+    [
+     490,
+     366
+    ],
+    [
+     475,
+     390
+    ],
+    [
+     420,
+     420
+    ],
+    [
+     397,
+     425
+    ],
+    [
+     318,
+     431
+    ],
+    [
+     114,
+     425
+    ],
+    [
+     52,
+     406
+    ],
+    [
+     34,
+     387
+    ],
+    [
+     23,
+     365
+    ]
+   ]
+  ],
+  "fadeAlpha": 0.35,
+  "collision": false
+ },
+ "layer": "entity",
+ "parts": [
+  {
+   "id": "shadow",
+   "image": "art-tests/map-asset-trees-v2/tree_bush_wide/shadow.png",
+   "layer": "shadow"
+  },
+  {
+   "id": "trunk",
+   "image": "art-tests/map-asset-trees-v2/tree_bush_wide/trunk.png",
+   "layer": "entity",
+   "sortY": 0
+  },
+  {
+   "id": "canopy",
+   "image": "art-tests/map-asset-trees-v2/tree_bush_wide/canopy.png",
+   "layer": "foreground",
+   "sortY": 0,
+   "fade": 0.35
+  }
+ ],
+ "source": "Codex sheet (sources/tree_bush_wide_sheet.png); separated, cleaned and registered by Claude"
+}
