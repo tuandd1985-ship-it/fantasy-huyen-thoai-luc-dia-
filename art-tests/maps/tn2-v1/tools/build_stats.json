@@ -1,0 +1,97 @@
+{
+ "map": "tn2",
+ "world": [
+  3864,
+  2576
+ ],
+ "grid": [
+  138,
+  92
+ ],
+ "trees": 50,
+ "rocks": 10,
+ "blocked_pct": 17.5,
+ "regions": 1,
+ "closed_unreachable_cells": 247,
+ "safe": {
+  "x": 294,
+  "y": 1106,
+  "r": 238
+ },
+ "safe_walkable": true,
+ "portals": [
+  {
+   "exit_id": "N0",
+   "side": "N",
+   "side_key": "N",
+   "to": "tnbang",
+   "active": true,
+   "x": 2114,
+   "y": 126,
+   "landing": {
+    "x": 2170,
+    "y": 294
+   },
+   "no_spawn": {
+    "x": 2170,
+    "y": 294,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0
+  },
+  {
+   "exit_id": "S1",
+   "side": "S",
+   "side_key": "S",
+   "to": "bossxuan",
+   "active": true,
+   "x": 658,
+   "y": 2450,
+   "landing": {
+    "x": 630,
+    "y": 2422
+   },
+   "no_spawn": {
+    "x": 630,
+    "y": 2422,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0
+  },
+  {
+   "exit_id": "W2",
+   "side": "W",
+   "side_key": "W",
+   "to": "tn1",
+   "active": true,
+   "x": 126,
+   "y": 1162,
+   "landing": {
+    "x": 294,
+    "y": 1106
+   },
+   "no_spawn": {
+    "x": 294,
+    "y": 1106,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0
+  }
+ ],
+ "missing_links": [],
+ "tree_mix": {
+  "rock_01": 4,
+  "rock_02": 3,
+  "rock_03": 3,
+  "tree_bush_wide": 14,
+  "tree_cluster": 14,
+  "tree_pine_bright": 13,
+  "tree_round_small": 9
+ }
+}

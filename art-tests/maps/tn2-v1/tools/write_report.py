@@ -1,0 +1,60 @@
+"""REPORT.md for a built map from its build stats + per-map notes (notes.json)."""
+import json, sys
+REPO = r'C:/Users/Do Tuan/Desktop/fantasy-game'
+mid = sys.argv[1]; OUT = REPO + '/art-tests/maps/%s-v1' % mid
+S = json.load(open(OUT + '/tools/build_stats.json', encoding='utf-8'))
+M = json.load(open(OUT + '/objects.json', encoding='utf-8'))
+C = json.load(open(OUT + '/tools/configs.json', encoding='utf-8'))[mid]
+N = json.load(open(OUT + '/../_frames_notes.json', encoding='utf-8')).get(mid, {}) if False else json.load(open('notes.json', encoding='utf-8')).get(mid, {})
+W, H = S['world']; GW, GH = S['grid']
+side_vn = {'N': 'bắc', 'S': 'nam', 'E': 'đông', 'W': 'tây'}
+L = []
+L.append('# %s (`%s`): ghép trên khung mới (%s-v1)\n' % (C['name'], mid, mid))
+L.append('GAME-ART-CORE (Claude), 2026-11-29. Công thức của bản Làng `lang-frame-v2` (anh Do và Luna đã duyệt). Không sửa code game.')
+L.append('- Khung: `%s`.' % C['frame_rel'])
+L.append('- Vật thể: `art-tests/map-asset-trees-v2/` (cây) và `art-tests/map-asset-core-v1/` (đá).')
+L.append('- **Chờ Luna QC.**\n')
+L.append('## Khổ và nền')
+L.append('- Thế giới **%d × %d**, lưới **%d × %d** ô 28 px (khoảng 3 lần khung).' % (W, H, GW, GH))
+L.append('- Nền `ground_%dx%d.webp`: phóng Upscayl `ultramix-balanced-4x` rồi thu về khổ thế giới, giống làng.\n' % (W, H))
+L.append('## Vật thể')
+mix = S['tree_mix']
+L.append('- **%d cây**: %s.' % (S['trees'], ', '.join('`%s` %d' % (k, v) for k, v in mix.items() if k.startswith('tree'))))
+L.append('- **%d đá**: %s, đặt ở mép vách và bờ nước.' % (S['rocks'], ', '.join('`%s` %d' % (k, v) for k, v in mix.items() if k.startswith('rock'))))
+L.append('- Map săn quái nên **không có nhà**.')
+L.append('- Luật đặt vật:')
+L.append('  - gốc cây trên nền trống, cách đường ≥ 60 px;')
+L.append('  - tán đè đường ≤ 3 %, đè nước ≤ 10 %;')
+L.append('  - các gốc cách nhau ≥ %d px;' % C.get('tree_gap', 240))
+L.append('  - chừa trống quanh cổng (230 px) và điểm hạ cánh (260 px), chỗ cạn hoặc cầu.')
+L.append('- Mỗi cây có bóng (`shadow.png` đã sửa), thân là `entity`, tán là `fg` mờ 0,35. Mỗi đá có bóng do Claude tạo trong `shadows/`.\n')
+L.append('## Lưới vật cản (`collision.json`)')
+L.append('- **Chặn:** nước (sông, hồ), mặt vách đá, chân cây và chân đá, viền map 1 ô.')
+L.append('- Vùng sau vách không tới được thì khoá: **%d ô**. Cây trên các cao nguyên đó chỉ để trang trí.' % S['closed_unreachable_cells'])
+for t in N.get('collision', []): L.append('- ' + t)
+L.append('- Kết quả: **%.1f %% ô chặn, %d vùng đi được**.\n' % (S['blocked_pct'], S['regions']))
+L.append('## Zone (`objects.json` → `zones`)')
+s = S['safe']; L.append('- `safe`: tâm (%d, %d), r = %d, gần điểm hạ cánh của cổng `%s`; ô đi được: %s.' % (s['x'], s['y'], s['r'], C.get('safe_near'), 'có' if S['safe_walkable'] else 'KHÔNG'))
+L.append('- `portals`: mỗi cổng có `x`, `y` (điểm kích hoạt gần cuối đường mòn), `landing` (chỗ người chơi xuất hiện khi tới từ map kia), `no_spawn` (r = 120 quanh điểm hạ cánh) và `active`.\n')
+L.append('| Cổng | Hướng | Sang | Điểm cổng | Hạ cánh | Đường mòn chạm mép | Ghi chú |')
+L.append('|---|---|---|---|---|---|---|')
+for p in S['portals']:
+    gap = p.get('trail_end_gap_cells', 0)
+    L.append('| %s | %s | **%s** | (%d, %d) | (%d, %d) | %s | %s |' % (p['exit_id'], side_vn[p['side']], p['to'] or 'dự trữ (khoá viền)', p['x'], p['y'], p['landing']['x'], p['landing']['y'],
+             'có' if gap <= 1 else 'không: cuối đường cách mép %d ô (%s)' % (gap, 'dừng ở chân vách' if gap > 1 else ''), N.get('portal_notes', {}).get(p['exit_id'], '')))
+if S['missing_links']: L.append('\n**Chưa có lối cho:** %s. Không có đường mòn nào tới mép để đặt cổng, Luna quyết.' % ', '.join(S['missing_links']))
+L.append('')
+for t in N.get('extra', []): L.append(t)
+L.append('\n## File')
+L.append('| File | Nội dung |')
+L.append('|---|---|')
+L.append('| `ground_%dx%d.webp` | nền |' % (W, H))
+L.append('| `objects.json` | vật thể (`parts`: shadow / entity / fg, `sortY` = `anchor.y`, `fade` 0,35 cho tán), `collision`/`occlusion` theo tọa độ thế giới, `zones` |')
+L.append('| `collision.json` | lưới RLE, cùng định dạng `maps_collision.json` |')
+L.append('| `preview.jpg` | ảnh ghép thu nhỏ + hero sau tán 2 cây (không mờ / mờ 0,35) |')
+L.append('| `collision_debug.jpg` | ô chặn (đỏ), chân đế (vàng), safe (xanh lá), cổng (xanh dương = hoạt động, xám = dự trữ), vùng cấm sinh quái (cam) |')
+L.append('| `composite_%dx%d.jpg` | ảnh ghép đúng khổ |' % (W, H))
+L.append('| `tools/` | `build_map.py` + `configs.json` (chạy `python build_map.py %s`), `preview_map.py`, `classes_debug.jpg` (phân loại nền), `build_stats.json` |' % mid)
+L.append('\n**Quy tắc vẽ và mờ:** giống làng. Vẽ nền → mọi lớp `shadow` → Y-sort lớp `entity` cùng nhân vật; lớp `fg` vẽ ngay sau `entity` của chính vật đó, mờ khi chân nhân vật < `anchor.y` và thân nằm trong `occlusion`.')
+open(OUT + '/REPORT.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+print('report', mid)

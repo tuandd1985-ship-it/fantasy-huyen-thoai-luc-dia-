@@ -1,0 +1,155 @@
+{
+ "tn1": {
+  "name": "Thảo Nguyên 1",
+  "frame_file": "thao_nguyen_song.jpg",
+  "up4": "thao_nguyen_song_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_thao_nguyen_song.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      30,
+      75
+     ],
+     "s": [
+      70,
+      255
+     ],
+     "v": [
+      90,
+      255
+     ]
+    }
+   ],
+   "path": [
+    {
+     "h": [
+      8,
+      32
+     ],
+     "s": [
+      25,
+      200
+     ],
+     "v": [
+      180,
+      255
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      88,
+      115
+     ],
+     "s": [
+      70,
+      255
+     ],
+     "v": [
+      110,
+      255
+     ]
+    }
+   ]
+  },
+  "tree_set": [
+   "tree_cluster",
+   "tree_pine_bright",
+   "tree_bush_wide",
+   "tree_round_small"
+  ],
+  "n_trees": 50,
+  "n_rocks": 10,
+  "wanted_links": [
+   "lang",
+   "tn2",
+   "hangtoi"
+  ],
+  "safe_near": "lang",
+  "links": {
+   "N": "lang",
+   "E": "tn2",
+   "S": "hangtoi"
+  },
+  "exit_ring": 8,
+  "cliff_open": 3
+ },
+ "tn2": {
+  "name": "Thảo Nguyên 2",
+  "frame_file": "thao_nguyen_ho.jpg",
+  "up4": "thao_nguyen_ho_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_thao_nguyen_ho.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      30,
+      75
+     ],
+     "s": [
+      70,
+      255
+     ],
+     "v": [
+      90,
+      255
+     ]
+    }
+   ],
+   "path": [
+    {
+     "h": [
+      8,
+      32
+     ],
+     "s": [
+      25,
+      200
+     ],
+     "v": [
+      180,
+      255
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      88,
+      115
+     ],
+     "s": [
+      70,
+      255
+     ],
+     "v": [
+      110,
+      255
+     ]
+    }
+   ]
+  },
+  "tree_set": [
+   "tree_cluster",
+   "tree_pine_bright",
+   "tree_bush_wide",
+   "tree_round_small"
+  ],
+  "n_trees": 50,
+  "n_rocks": 10,
+  "wanted_links": [
+   "tn1",
+   "tnbang",
+   "bossxuan"
+  ],
+  "safe_near": "tn1",
+  "links": {
+   "W": "tn1",
+   "N": "tnbang",
+   "S": "bossxuan"
+  },
+  "cliff_open": 3
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "tn1": {"collision": ["**Chỗ cạn lội qua** giữa map (vẽ sẵn trong khung, màu đất cát trên sông) là ô đi được, nối hai bờ. Đây là lối duy nhất qua sông."],
+         "portal_notes": {"N0": "Làng → cổng nam xuống đây; nối ngược lên làng", "E1": "đường đông dừng ở chân một mỏm vách, cách mép 4 ô; cổng đặt ở cuối đường", "S2": "", "W3": "lối thứ 4, khung có đường tới mép tây; để dự trữ"}},
+ "tn2": {"collision": ["**Đường mòn cắt ngang sông** ở giữa-phải (vẽ sẵn trong khung) là ô đi được, nối bờ đông với phần còn lại."],
+         "portal_notes": {"N0": "", "S1": "đường mòn dài từ giữa map xuống mép nam", "W2": "khớp với cổng đông của tn1"},
+         "extra": ["**Ghi chú lối ra:**", "- Góc đông nam có một đuôi đất từ nền đất trống chạm mép dưới. Đó là vạt đất, không phải đường mòn, nên không đặt cổng; viền map vẫn khoá.", "- Đường mòn phía đông dừng ở nền đất trống, không chạm mép."]}
+}

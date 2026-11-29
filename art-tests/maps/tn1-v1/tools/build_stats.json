@@ -1,0 +1,118 @@
+{
+ "map": "tn1",
+ "world": [
+  3864,
+  2576
+ ],
+ "grid": [
+  138,
+  92
+ ],
+ "trees": 50,
+ "rocks": 7,
+ "blocked_pct": 16.8,
+ "regions": 1,
+ "closed_unreachable_cells": 214,
+ "safe": {
+  "x": 1218,
+  "y": 294,
+  "r": 280
+ },
+ "safe_walkable": true,
+ "portals": [
+  {
+   "exit_id": "N0",
+   "side": "N",
+   "side_key": "N",
+   "to": "lang",
+   "active": true,
+   "x": 1218,
+   "y": 126,
+   "landing": {
+    "x": 1218,
+    "y": 294
+   },
+   "no_spawn": {
+    "x": 1218,
+    "y": 294,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0
+  },
+  {
+   "exit_id": "E1",
+   "side": "E",
+   "side_key": "E",
+   "to": "tn2",
+   "active": true,
+   "x": 3682,
+   "y": 938,
+   "landing": {
+    "x": 3542,
+    "y": 966
+   },
+   "no_spawn": {
+    "x": 3542,
+    "y": 966,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": false,
+   "trail_end_gap_cells": 4
+  },
+  {
+   "exit_id": "S2",
+   "side": "S",
+   "side_key": "S",
+   "to": "hangtoi",
+   "active": true,
+   "x": 2562,
+   "y": 2450,
+   "landing": {
+    "x": 2562,
+    "y": 2282
+   },
+   "no_spawn": {
+    "x": 2562,
+    "y": 2282,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0
+  },
+  {
+   "exit_id": "W3",
+   "side": "W",
+   "side_key": "W",
+   "to": null,
+   "active": false,
+   "x": 126,
+   "y": 1582,
+   "landing": {
+    "x": 294,
+    "y": 1554
+   },
+   "no_spawn": {
+    "x": 294,
+    "y": 1554,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0
+  }
+ ],
+ "missing_links": [],
+ "tree_mix": {
+  "rock_01": 3,
+  "rock_02": 2,
+  "rock_03": 2,
+  "tree_bush_wide": 8,
+  "tree_cluster": 12,
+  "tree_pine_bright": 17,
+  "tree_round_small": 13
+ }
+}
