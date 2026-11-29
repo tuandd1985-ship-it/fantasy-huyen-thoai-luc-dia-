@@ -1,0 +1,134 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "old_map_round_tree_01",
+  "status": "style-study-awaiting-visual-review",
+  "sizePx": [
+    512,
+    512
+  ],
+  "anchorPx": [
+    256,
+    464
+  ],
+  "displaySizeWorld": [
+    256,
+    256
+  ],
+  "units": "asset_px for anchor and polygon; world_px for displaySizeWorld",
+  "projection": "top-down 2.5D",
+  "lightDirection": "upper-left",
+  "parts": [
+    {
+      "id": "shadow",
+      "image": "shadow.png",
+      "layer": "shadow",
+      "sortY": 0
+    },
+    {
+      "id": "trunk",
+      "image": "trunk.png",
+      "layer": "entity",
+      "sortY": 0
+    },
+    {
+      "id": "canopy",
+      "image": "canopy.png",
+      "layer": "foreground",
+      "sortY": 0
+    }
+  ],
+  "collision": {
+    "owner": "trunk",
+    "polygons": [
+      [
+        [
+          326,
+          464
+        ],
+        [
+          317,
+          471
+        ],
+        [
+          291,
+          476
+        ],
+        [
+          256,
+          478
+        ],
+        [
+          221,
+          476
+        ],
+        [
+          195,
+          471
+        ],
+        [
+          186,
+          464
+        ],
+        [
+          195,
+          457
+        ],
+        [
+          221,
+          452
+        ],
+        [
+          256,
+          450
+        ],
+        [
+          291,
+          452
+        ],
+        [
+          317,
+          457
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "owner": "canopy",
+    "polygons": [
+      [
+        [
+          40,
+          40
+        ],
+        [
+          472,
+          40
+        ],
+        [
+          472,
+          390
+        ],
+        [
+          40,
+          390
+        ]
+      ]
+    ],
+    "approximation": "conservative canopy bounds; refine silhouette if accepted",
+    "fadeAlpha": 0.35,
+    "collision": false
+  },
+  "engineCompat": {
+    "displayWidth": 256,
+    "displayHeight": 256,
+    "anchorX": 128,
+    "anchorY": 232,
+    "collision": {
+      "dx": 0,
+      "dy": 0,
+      "rx": 35,
+      "ry": 7
+    },
+    "note": "Static art study; manifest/polygon/group adapters not integrated."
+  }
+}

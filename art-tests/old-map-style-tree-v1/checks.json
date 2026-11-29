@@ -1,0 +1,11 @@
+{
+  "partCount": 3,
+  "canvas": [
+    512,
+    512
+  ],
+  "compositeDifferingPixels": 0,
+  "transparentBackground": true,
+  "visualAcceptance": "pending",
+  "runtimeQA": false
+}
