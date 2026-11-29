@@ -1,0 +1,716 @@
+{
+ "map": "hang4",
+ "name": "Hang Pha Lê Sâu",
+ "view": "side",
+ "world": [
+  3864,
+  2576
+ ],
+ "scale_from_frame": 2.5156,
+ "ground": "art-tests/maps/hang4-v1/ground_3864x2576.webp",
+ "source": "Desktop/map/hang4.png (1536x1024, Upscayl ultramix x4)",
+ "movement": "walk left/right along platform polylines (feet y = floor y at x); climb only on ladders; bridges are platforms",
+ "platforms": [
+  {
+   "id": "P0",
+   "kind": "ledge",
+   "pts": [
+    [
+     2576,
+     372
+    ],
+    [
+     3864,
+     372
+    ]
+   ]
+  },
+  {
+   "id": "P1",
+   "kind": "ledge",
+   "pts": [
+    [
+     75,
+     624
+    ],
+    [
+     1107,
+     624
+    ],
+    [
+     1258,
+     684
+    ],
+    [
+     2012,
+     684
+    ],
+    [
+     2063,
+     840
+    ],
+    [
+     2576,
+     840
+    ]
+   ]
+  },
+  {
+   "id": "B1",
+   "kind": "bridge",
+   "pts": [
+    [
+     2576,
+     840
+    ],
+    [
+     2767,
+     873
+    ],
+    [
+     2943,
+     840
+    ]
+   ]
+  },
+  {
+   "id": "P1b",
+   "kind": "ledge",
+   "pts": [
+    [
+     2943,
+     840
+    ],
+    [
+     2994,
+     730
+    ],
+    [
+     3864,
+     730
+    ]
+   ]
+  },
+  {
+   "id": "P2",
+   "kind": "ledge",
+   "pts": [
+    [
+     101,
+     1162
+    ],
+    [
+     1736,
+     1162
+    ]
+   ]
+  },
+  {
+   "id": "B2",
+   "kind": "bridge",
+   "pts": [
+    [
+     1736,
+     1162
+    ],
+    [
+     1874,
+     1213
+    ],
+    [
+     2012,
+     1233
+    ]
+   ]
+  },
+  {
+   "id": "P2b",
+   "kind": "ledge",
+   "pts": [
+    [
+     2012,
+     1258
+    ],
+    [
+     2163,
+     1328
+    ],
+    [
+     2918,
+     1328
+    ],
+    [
+     2994,
+     1243
+    ],
+    [
+     3864,
+     1238
+    ]
+   ]
+  },
+  {
+   "id": "P3",
+   "kind": "ledge",
+   "pts": [
+    [
+     302,
+     1680
+    ],
+    [
+     1057,
+     1680
+    ]
+   ]
+  },
+  {
+   "id": "B3",
+   "kind": "bridge",
+   "pts": [
+    [
+     1057,
+     1680
+    ],
+    [
+     1208,
+     1736
+    ],
+    [
+     1371,
+     1673
+    ]
+   ]
+  },
+  {
+   "id": "P3b",
+   "kind": "ledge",
+   "pts": [
+    [
+     1371,
+     1673
+    ],
+    [
+     2018,
+     1713
+    ]
+   ]
+  },
+  {
+   "id": "B4",
+   "kind": "bridge",
+   "pts": [
+    [
+     2018,
+     1713
+    ],
+    [
+     2264,
+     1821
+    ],
+    [
+     2543,
+     1713
+    ]
+   ]
+  },
+  {
+   "id": "P3c",
+   "kind": "ledge",
+   "pts": [
+    [
+     2543,
+     1713
+    ],
+    [
+     3773,
+     1713
+    ]
+   ]
+  },
+  {
+   "id": "P4",
+   "kind": "ledge",
+   "pts": [
+    [
+     0,
+     2214
+    ],
+    [
+     1962,
+     2226
+    ],
+    [
+     3864,
+     2277
+    ]
+   ]
+  }
+ ],
+ "ladders": [
+  {
+   "id": "L1",
+   "x": 1313,
+   "top": 684,
+   "bottom": 1162,
+   "w": 70
+  },
+  {
+   "id": "L2",
+   "x": 1338,
+   "top": 1706,
+   "bottom": 2226,
+   "w": 70
+  },
+  {
+   "id": "L3",
+   "x": 3434,
+   "top": 372,
+   "bottom": 730,
+   "w": 70
+  },
+  {
+   "id": "L4",
+   "x": 2973,
+   "top": 1258,
+   "bottom": 1713,
+   "w": 70
+  }
+ ],
+ "portals": [
+  {
+   "id": "D1",
+   "to": "hangphale",
+   "active": true,
+   "proposed": true,
+   "x": 491,
+   "y": 614,
+   "door_box": [
+    352,
+    360,
+    277,
+    264
+   ],
+   "landing": {
+    "x": 751,
+    "y": 614
+   },
+   "no_spawn": {
+    "x": 751,
+    "y": 614,
+    "r": 120
+   }
+  },
+  {
+   "id": "D2",
+   "to": null,
+   "active": false,
+   "proposed": true,
+   "x": 3502,
+   "y": 1703,
+   "door_box": [
+    3313,
+    1436,
+    377,
+    277
+   ],
+   "landing": {
+    "x": 3242,
+    "y": 1703
+   },
+   "no_spawn": {
+    "x": 3242,
+    "y": 1703,
+    "r": 120
+   }
+  }
+ ],
+ "safe": {
+  "x": 751,
+  "y": 614,
+  "r": 200
+ },
+ "spawn_slots": [
+  {
+   "x": 2666,
+   "y": 368,
+   "platform": "P0"
+  },
+  {
+   "x": 3026,
+   "y": 368,
+   "platform": "P0"
+  },
+  {
+   "x": 3746,
+   "y": 368,
+   "platform": "P0"
+  },
+  {
+   "x": 1605,
+   "y": 680,
+   "platform": "P1"
+  },
+  {
+   "x": 1965,
+   "y": 680,
+   "platform": "P1"
+  },
+  {
+   "x": 2325,
+   "y": 836,
+   "platform": "P1"
+  },
+  {
+   "x": 3033,
+   "y": 726,
+   "platform": "P1b"
+  },
+  {
+   "x": 3753,
+   "y": 726,
+   "platform": "P1b"
+  },
+  {
+   "x": 191,
+   "y": 1158,
+   "platform": "P2"
+  },
+  {
+   "x": 551,
+   "y": 1158,
+   "platform": "P2"
+  },
+  {
+   "x": 911,
+   "y": 1158,
+   "platform": "P2"
+  },
+  {
+   "x": 1631,
+   "y": 1158,
+   "platform": "P2"
+  },
+  {
+   "x": 2102,
+   "y": 1296,
+   "platform": "P2b"
+  },
+  {
+   "x": 2462,
+   "y": 1324,
+   "platform": "P2b"
+  },
+  {
+   "x": 2822,
+   "y": 1324,
+   "platform": "P2b"
+  },
+  {
+   "x": 3182,
+   "y": 1238,
+   "platform": "P2b"
+  },
+  {
+   "x": 3542,
+   "y": 1236,
+   "platform": "P2b"
+  },
+  {
+   "x": 392,
+   "y": 1676,
+   "platform": "P3"
+  },
+  {
+   "x": 752,
+   "y": 1676,
+   "platform": "P3"
+  },
+  {
+   "x": 1821,
+   "y": 1697,
+   "platform": "P3b"
+  },
+  {
+   "x": 2633,
+   "y": 1709,
+   "platform": "P3c"
+  },
+  {
+   "x": 90,
+   "y": 2211,
+   "platform": "P4"
+  },
+  {
+   "x": 450,
+   "y": 2213,
+   "platform": "P4"
+  },
+  {
+   "x": 810,
+   "y": 2215,
+   "platform": "P4"
+  },
+  {
+   "x": 1170,
+   "y": 2217,
+   "platform": "P4"
+  },
+  {
+   "x": 1530,
+   "y": 2219,
+   "platform": "P4"
+  },
+  {
+   "x": 1890,
+   "y": 2222,
+   "platform": "P4"
+  },
+  {
+   "x": 2250,
+   "y": 2230,
+   "platform": "P4"
+  },
+  {
+   "x": 2610,
+   "y": 2239,
+   "platform": "P4"
+  },
+  {
+   "x": 2970,
+   "y": 2249,
+   "platform": "P4"
+  },
+  {
+   "x": 3330,
+   "y": 2259,
+   "platform": "P4"
+  },
+  {
+   "x": 3690,
+   "y": 2268,
+   "platform": "P4"
+  }
+ ],
+ "chests": [
+  {
+   "id": "chest_00",
+   "anchor": [
+    591,
+    1680
+   ],
+   "platform": "P3",
+   "default_state": "hidden",
+   "states": {
+    "hidden": [],
+    "dug": [
+     "dig_decal"
+    ],
+    "buried": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "closed": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "open": [
+     "dig_decal",
+     "lid_open",
+     "body"
+    ]
+   },
+   "parts": {
+    "dig_decal": {
+     "part": "dig_decal",
+     "layer": "decoration",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/dig_decal.png",
+     "x": 527,
+     "y": 1572,
+     "w": 128,
+     "h": 128
+    },
+    "body": {
+     "part": "body",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/body.png",
+     "x": 527,
+     "y": 1572,
+     "w": 128,
+     "h": 128
+    },
+    "lid_closed": {
+     "part": "lid_closed",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_closed.png",
+     "x": 527,
+     "y": 1572,
+     "w": 128,
+     "h": 128
+    },
+    "lid_open": {
+     "part": "lid_open",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_open.png",
+     "x": 527,
+     "y": 1572,
+     "w": 128,
+     "h": 128
+    }
+   },
+   "interaction": {
+    "type": "dig-then-open",
+    "radius": 48,
+    "loot": null
+   }
+  },
+  {
+   "id": "chest_01",
+   "anchor": [
+    2818,
+    372
+   ],
+   "platform": "P0",
+   "default_state": "hidden",
+   "states": {
+    "hidden": [],
+    "dug": [
+     "dig_decal"
+    ],
+    "buried": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "closed": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "open": [
+     "dig_decal",
+     "lid_open",
+     "body"
+    ]
+   },
+   "parts": {
+    "dig_decal": {
+     "part": "dig_decal",
+     "layer": "decoration",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/dig_decal.png",
+     "x": 2754,
+     "y": 264,
+     "w": 128,
+     "h": 128
+    },
+    "body": {
+     "part": "body",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/body.png",
+     "x": 2754,
+     "y": 264,
+     "w": 128,
+     "h": 128
+    },
+    "lid_closed": {
+     "part": "lid_closed",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_closed.png",
+     "x": 2754,
+     "y": 264,
+     "w": 128,
+     "h": 128
+    },
+    "lid_open": {
+     "part": "lid_open",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_open.png",
+     "x": 2754,
+     "y": 264,
+     "w": 128,
+     "h": 128
+    }
+   },
+   "interaction": {
+    "type": "dig-then-open",
+    "radius": 48,
+    "loot": null
+   }
+  },
+  {
+   "id": "chest_02",
+   "anchor": [
+    3622,
+    2271
+   ],
+   "platform": "P4",
+   "default_state": "hidden",
+   "states": {
+    "hidden": [],
+    "dug": [
+     "dig_decal"
+    ],
+    "buried": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "closed": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "open": [
+     "dig_decal",
+     "lid_open",
+     "body"
+    ]
+   },
+   "parts": {
+    "dig_decal": {
+     "part": "dig_decal",
+     "layer": "decoration",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/dig_decal.png",
+     "x": 3558,
+     "y": 2163,
+     "w": 128,
+     "h": 128
+    },
+    "body": {
+     "part": "body",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/body.png",
+     "x": 3558,
+     "y": 2163,
+     "w": 128,
+     "h": 128
+    },
+    "lid_closed": {
+     "part": "lid_closed",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_closed.png",
+     "x": 3558,
+     "y": 2163,
+     "w": 128,
+     "h": 128
+    },
+    "lid_open": {
+     "part": "lid_open",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_open.png",
+     "x": 3558,
+     "y": 2163,
+     "w": 128,
+     "h": 128
+    }
+   },
+   "interaction": {
+    "type": "dig-then-open",
+    "radius": 48,
+    "loot": null
+   }
+  }
+ ],
+ "hazards": null
+}
