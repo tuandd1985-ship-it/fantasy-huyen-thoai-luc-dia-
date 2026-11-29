@@ -56,7 +56,7 @@ for (x, y), col, t in [(z['start'], (60, 255, 60), 'start'), (z['portal_south_ga
 s = z['safe']; d.ellipse([s['x'] - s['r'], s['y'] - s['r'], s['x'] + s['r'], s['y'] + s['r']], outline=(60, 255, 60, 200), width=3)
 dbg.alpha_composite(ov); dbg.convert('RGB').resize((1400, 933), Image.LANCZOS).save(OUT + '/collision_debug.jpg', quality=88)
 # hero tests
-tree = sorted([o for o in M['objects'] if o['asset'] == 'tree_oak' and 700 < o['anchor'][1] < H - 400 and 500 < o['anchor'][0] < W - 500], key=lambda o: abs(o['anchor'][0] - 1900))[0]
+tree = sorted([o for o in M['objects'] if o['asset'] in ('tree_cluster', 'tree_round_small') and 700 < o['anchor'][1] < H - 400 and 500 < o['anchor'][0] < W - 500], key=lambda o: abs(o['anchor'][0] - 1900))[0]
 house = [o for o in M['objects'] if o['id'] == 'house_P2'][0]
 def shot(o, dy):
     hx, hy = o['anchor'][0] + 10, o['anchor'][1] - dy

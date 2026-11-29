@@ -7,10 +7,14 @@ OUT = REPO + '/art-tests/maps/lang-frame-v2'; os.makedirs(OUT + '/shadows', exis
 W, H, CELL = 3864, 2576, 28; GW, GH = W // CELL, H // CELL
 cls = np.load('cls.npy'); ground = Image.open('ground.png').convert('RGB')
 rng = np.random.default_rng(7)
+TREES_V2 = 'art-tests/map-asset-trees-v2'
 def meta(a):
-    p = {'tree_oak': 'vegetation/oak', 'tree_pine': 'vegetation/pine', 'tree_birch': 'vegetation/birch'}.get(a, None)
-    if p is None: p = ('buildings/' if a in ('thatch_cottage', 'red_timber_house', 'blue_stone_house', 'orange_inn', 'wood_hut') else 'rocks/') + a
-    return p, json.load(open('%s/%s/%s/metadata.json' % (REPO, CORE, p)))
+    if a in ('tree_cluster', 'tree_pine_bright', 'tree_bush_wide', 'tree_round_small', 'tree_pine_snow'): p = TREES_V2 + '/' + a
+    else:
+        p = {'tree_oak': 'vegetation/oak', 'tree_pine': 'vegetation/pine', 'tree_birch': 'vegetation/birch'}.get(a, None)
+        if p is None: p = ('buildings/' if a in ('thatch_cottage', 'red_timber_house', 'blue_stone_house', 'orange_inn', 'wood_hut') else 'rocks/') + a
+        p = CORE + '/' + p
+    return p, json.load(open('%s/%s/metadata.json' % (REPO, p)))
 # ---------------- placements
 FX, FY = 3864 / 2800 * 2800 / 2800 * 1.38, 1.3731      # world v1 (2800x1876) -> v2 (3864x2576)
 sc = lambda b: (round(b[0] * 1.38), round(b[1] * FY), round(b[2] * 1.38), round(b[3] * FY))
@@ -51,7 +55,19 @@ bridge_m = np.zeros((H, W), bool); bridge_m[BRIDGE[1]:BRIDGE[3], BRIDGE[0]:BRIDG
 grass_far = ndi.distance_transform_edt(grass) ; tan_d = ndi.distance_transform_edt(~tan)
 # ---------------- trees / rocks: frozen positions from the QC'd v2 layout
 trunks = [f for f in FIXED if f['asset'].startswith('tree')]; rocks = [f for f in FIXED if f['asset'].startswith('rock')]
-for f in trunks + rocks: place(f['asset'], f['anchor'][0], f['anchor'][1], f['display'][0], f['id'])
+# Luna: mix the 4 temperate v2 trees into the existing tree slots 1:1 (same anchor/trunk standard, display 256); no snow pine
+SWAP = {'tree_oak': ['tree_cluster', 'tree_round_small'], 'tree_pine': ['tree_pine_bright'], 'tree_birch': ['tree_round_small', 'tree_bush_wide']}
+swapped = {}; BROAD = ['tree_cluster', 'tree_round_small', 'tree_bush_wide']; nb = 0
+for i, f in enumerate(sorted(trunks, key=lambda q: q['id'])):
+    a = f['asset']
+    if i % 2 == 1 or i % 7 == 3:                     # about half the slots, spread across the map
+        if a == 'tree_pine': a = 'tree_pine_bright'
+        else: a = BROAD[nb % 3]; nb += 1
+        swapped[f['id']] = (f['asset'], a)
+    place(a, f['anchor'][0], f['anchor'][1], f['display'][0], f['id'])
+for f in rocks: place(f['asset'], f['anchor'][0], f['anchor'][1], f['display'][0], f['id'])
+from collections import Counter
+print('tree mix:', Counter(o['asset'] for o in objs if o['asset'].startswith('tree')), 'swapped', len(swapped))
 # overlap check: bigger houses vs tree canopies / rocks
 hb = {o['id']: (o['x0'] + 0.06 * o['display'][0], o['y0'] + 0.08 * o['display'][1], o['x0'] + 0.94 * o['display'][0], o['anchor'][1] + 10) for o in objs if o['id'].startswith('house')}
 clash = []
@@ -70,7 +86,7 @@ for pid, (box, asset, _) in PADS.items():
 print('pad fit:', pad_fit)
 # ---------------- shadows for houses and rocks (light from upper-left -> shadow falls to lower-right); trees use Codex shadow.png
 def make_shadow(o):
-    p = '%s/%s/%s/' % (REPO, CORE, o['folder'])
+    p = '%s/%s/' % (REPO, o['folder'])
     sil = Image.open(p + ('assembled.png' if os.path.exists(p + 'assembled.png') else 'sprite.png')).convert('RGBA').resize(tuple(o['display']), Image.LANCZOS)
     a = np.array(sil)[..., 3].astype(np.float32) / 255
     w, h = o['display']; by = o['anchor'][1] - o['y0']
@@ -90,7 +106,7 @@ def make_shadow(o):
 def rel(path): return path.replace(REPO + '/', '')
 entries = []
 for o in objs:
-    p = '%s/%s/' % (CORE, o['folder']); md = o['md']; ay = o['anchor'][1]
+    p = '%s/' % o['folder']; md = o['md']; ay = o['anchor'][1]
     parts = []
     box = lambda f: dict(file=p + f, x=round(o['x0']), y=round(o['y0']), w=o['display'][0], h=o['display'][1])
     if o['asset'].startswith('tree'):
@@ -149,7 +165,7 @@ json.dump(dict(map='lang_khoi_dau_frame_v2', world=[W, H], cell_px=CELL, grid=[G
                grid_rle=rle(grid)), open(OUT + '/collision.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 Image.fromarray(ground_arr := np.array(ground)).save(OUT + '/ground_3864x2576.webp', 'WEBP', quality=92, method=6)
 json.dump(dict(map='lang_khoi_dau_frame_v2', world=[W, H], ground='art-tests/maps/lang-frame-v2/ground_3864x2576.webp',
-               source_frame='art-tests/maps/frames-v1/frame_lang_khoi_dau.jpg', asset_library=CORE,
+               source_frame='art-tests/maps/frames-v1/frame_lang_khoi_dau.jpg', asset_library=[CORE, TREES_V2],
                draw_order='ground -> all shadow parts -> Y-sort(entity parts + characters by sortY / feet y; fg part of an object drawn right after its own entity part, same sortY) ',
                fade_rule='fg part fades to its fade value when a character with feet y < object anchor y is inside the object occlusion polygon',
                zones=ZONES, objects=entries), open(OUT + '/objects.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
