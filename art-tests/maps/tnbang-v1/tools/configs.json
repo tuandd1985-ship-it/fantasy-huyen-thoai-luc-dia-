@@ -1,0 +1,599 @@
+{
+ "tn1": {
+  "name": "Thảo Nguyên 1",
+  "frame_file": "thao_nguyen_song.jpg",
+  "up4": "thao_nguyen_song_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_thao_nguyen_song.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      30,
+      75
+     ],
+     "s": [
+      70,
+      255
+     ],
+     "v": [
+      90,
+      255
+     ]
+    }
+   ],
+   "path": [
+    {
+     "h": [
+      8,
+      32
+     ],
+     "s": [
+      25,
+      200
+     ],
+     "v": [
+      180,
+      255
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      88,
+      115
+     ],
+     "s": [
+      70,
+      255
+     ],
+     "v": [
+      110,
+      255
+     ]
+    }
+   ]
+  },
+  "tree_set": [
+   "tree_cluster",
+   "tree_pine_bright",
+   "tree_bush_wide",
+   "tree_round_small"
+  ],
+  "n_trees": 50,
+  "n_rocks": 10,
+  "wanted_links": [
+   "lang",
+   "tn2",
+   "hangtoi"
+  ],
+  "safe_near": "lang",
+  "links": {
+   "N": "lang",
+   "E": "tn2",
+   "S": "hangtoi"
+  },
+  "exit_ring": 8,
+  "cliff_open": 3
+ },
+ "tn2": {
+  "name": "Thảo Nguyên 2",
+  "frame_file": "thao_nguyen_ho.jpg",
+  "up4": "thao_nguyen_ho_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_thao_nguyen_ho.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      30,
+      75
+     ],
+     "s": [
+      70,
+      255
+     ],
+     "v": [
+      90,
+      255
+     ]
+    }
+   ],
+   "path": [
+    {
+     "h": [
+      8,
+      32
+     ],
+     "s": [
+      25,
+      200
+     ],
+     "v": [
+      180,
+      255
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      88,
+      115
+     ],
+     "s": [
+      70,
+      255
+     ],
+     "v": [
+      110,
+      255
+     ]
+    }
+   ]
+  },
+  "tree_set": [
+   "tree_cluster",
+   "tree_pine_bright",
+   "tree_bush_wide",
+   "tree_round_small"
+  ],
+  "n_trees": 50,
+  "n_rocks": 10,
+  "wanted_links": [
+   "tn1",
+   "tnbang",
+   "bossxuan"
+  ],
+  "safe_near": "tn1",
+  "links": {
+   "W": "tn1",
+   "N": "tnbang",
+   "S": "bossxuan"
+  },
+  "cliff_open": 3
+ },
+ "tnbang": {
+  "name": "Thảo Nguyên Băng",
+  "frame_file": "bang.jpg",
+  "up4": "bang_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_bang.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      90,
+      130
+     ],
+     "s": [
+      0,
+      38
+     ],
+     "v": [
+      200,
+      255
+     ]
+    }
+   ],
+   "path": [
+    {
+     "h": [
+      90,
+      130
+     ],
+     "s": [
+      38,
+      90
+     ],
+     "v": [
+      200,
+      255
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      88,
+      104
+     ],
+     "s": [
+      85,
+      255
+     ],
+     "v": [
+      150,
+      255
+     ]
+    }
+   ]
+  },
+  "links": {},
+  "seed": 11,
+  "blur": 15,
+  "tree_set": [
+   "tree_pine_snow",
+   "tree_pine"
+  ],
+  "tree_weights": [
+   0.7,
+   0.3
+  ],
+  "n_trees": 40,
+  "n_rocks": 10,
+  "wanted_links": [
+   "tn2",
+   "bang1"
+  ],
+  "safe_near": "tn2",
+  "auto_exits": false,
+  "inner_portals": [
+   {
+    "side": "S",
+    "at": [
+     1185,
+     2790
+    ],
+    "landing": [
+     1190,
+     2620
+    ],
+    "to": "tn2",
+    "note": "cuối đường tuyết vẽ sẵn chạm mép nam (đường tuyết gần trùng màu tuyết nên đặt theo mắt, không tự dò)"
+   },
+   {
+    "side": "W",
+    "at": [
+     100,
+     1590
+    ],
+    "landing": [
+     330,
+     1560
+    ],
+    "to": "bang1",
+    "note": "cuối đường tuyết vẽ sẵn chạm mép tây (đặt theo mắt)"
+   }
+  ],
+  "tree_path_frac": 0.12,
+  "tree_path_dist": 30,
+  "tree_floor_dist": 10,
+  "tree_gap": 190,
+  "rock_path_dist": 20,
+  "rock_path_frac": 0.15
+ },
+ "hangtoi": {
+  "name": "Hang Tối",
+  "frame_file": "hang.jpg",
+  "up4": "hang_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_hang.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      4,
+      22
+     ],
+     "s": [
+      85,
+      175
+     ],
+     "v": [
+      120,
+      255
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      88,
+      104
+     ],
+     "s": [
+      160,
+      255
+     ],
+     "v": [
+      100,
+      255
+     ]
+    }
+   ]
+  },
+  "links": {},
+  "seed": 11,
+  "wanted_links": [
+   "tn1",
+   "hangphale"
+  ],
+  "safe_near": "tn1",
+  "tree_set": [
+   "tree_pine"
+  ],
+  "n_trees": 0,
+  "n_rocks": 18,
+  "rock_ring": [
+   6,
+   20
+  ],
+  "rock_gap": 260,
+  "exit_class": "floor",
+  "exit_ring": 4,
+  "cliff_min_px": 1500,
+  "inner_portals": [
+   {
+    "side": "NW",
+    "at": [
+     450,
+     420
+    ],
+    "landing": [
+     640,
+     620
+    ],
+    "to": "tn1",
+    "note": "đầu ngách tây bắc trong hang"
+   },
+   {
+    "side": "SE",
+    "at": [
+     3420,
+     1900
+    ],
+    "landing": [
+     3150,
+     1850
+    ],
+    "to": "hangphale",
+    "note": "đầu ngách đông nam trong hang"
+   }
+  ],
+  "auto_exits": false
+ },
+ "hangphale": {
+  "name": "Hang Pha Lê",
+  "frame_file": "hang_ho_trung_tam.jpg",
+  "up4": "hang_ho_trung_tam_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_hang_ho_trung_tam.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      4,
+      24
+     ],
+     "s": [
+      60,
+      165
+     ],
+     "v": [
+      128,
+      255
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      88,
+      104
+     ],
+     "s": [
+      150,
+      255
+     ],
+     "v": [
+      80,
+      255
+     ]
+    }
+   ]
+  },
+  "links": {
+   "S": "damlay"
+  },
+  "seed": 11,
+  "wanted_links": [
+   "hangtoi",
+   "damlay"
+  ],
+  "safe_near": "hangtoi",
+  "tree_set": [
+   "tree_pine"
+  ],
+  "n_trees": 0,
+  "n_rocks": 18,
+  "rock_ring": [
+   6,
+   20
+  ],
+  "rock_gap": 260,
+  "exit_class": "floor",
+  "exit_ring": 4,
+  "cliff_min_px": 1500,
+  "inner_portals": [
+   {
+    "side": "NW",
+    "at": [
+     400,
+     400
+    ],
+    "landing": [
+     620,
+     580
+    ],
+    "to": "hangtoi",
+    "note": "đầu ngách tây bắc trong hang"
+   }
+  ],
+  "max_edge_gap": 0
+ },
+ "hanglua": {
+  "name": "Hang Lửa",
+  "frame_file": "hang_lua.jpg",
+  "up4": "hang_lua_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_hang_lua.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      0,
+      16
+     ],
+     "s": [
+      18,
+      135
+     ],
+     "v": [
+      100,
+      235
+     ]
+    },
+    {
+     "h": [
+      160,
+      180
+     ],
+     "s": [
+      18,
+      135
+     ],
+     "v": [
+      100,
+      235
+     ]
+    },
+    {
+     "h": [
+      110,
+      160
+     ],
+     "s": [
+      0,
+      60
+     ],
+     "v": [
+      100,
+      235
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      0,
+      25
+     ],
+     "s": [
+      170,
+      255
+     ],
+     "v": [
+      170,
+      255
+     ]
+    }
+   ]
+  },
+  "links": {
+   "N": "nuilua",
+   "S": "laudai"
+  },
+  "seed": 11,
+  "wanted_links": [
+   "nuilua",
+   "laudai"
+  ],
+  "safe_near": "nuilua",
+  "tree_set": [
+   "tree_pine"
+  ],
+  "n_trees": 0,
+  "n_rocks": 18,
+  "rock_ring": [
+   6,
+   20
+  ],
+  "rock_gap": 260,
+  "exit_class": "floor",
+  "exit_ring": 4,
+  "cliff_min_px": 1500,
+  "max_edge_gap": 0
+ },
+ "hangbang": {
+  "name": "Hang Băng",
+  "frame_file": "hang_bang.jpg",
+  "up4": "hang_bang_up4.png",
+  "frame_rel": "art-tests/maps/frames-v1/frame_hang_bang.jpg",
+  "terrain": {
+   "floor": [
+    {
+     "h": [
+      98,
+      114
+     ],
+     "s": [
+      45,
+      132
+     ],
+     "v": [
+      172,
+      250
+     ]
+    }
+   ],
+   "water": [
+    {
+     "h": [
+      94,
+      103
+     ],
+     "s": [
+      150,
+      255
+     ],
+     "v": [
+      140,
+      255
+     ]
+    }
+   ]
+  },
+  "links": {},
+  "seed": 11,
+  "wanted_links": [
+   "bang1"
+  ],
+  "safe_near": "bang1",
+  "blur": 9,
+  "tree_set": [
+   "tree_pine"
+  ],
+  "n_trees": 0,
+  "n_rocks": 18,
+  "rock_ring": [
+   6,
+   20
+  ],
+  "rock_gap": 260,
+  "exit_class": "floor",
+  "exit_ring": 4,
+  "cliff_min_px": 1500,
+  "inner_portals": [
+   {
+    "side": "NE",
+    "at": [
+     3420,
+     420
+    ],
+    "landing": [
+     3200,
+     620
+    ],
+    "to": "bang1",
+    "note": "đầu ngách đông bắc trong hang"
+   }
+  ],
+  "auto_exits": false
+ }
+}

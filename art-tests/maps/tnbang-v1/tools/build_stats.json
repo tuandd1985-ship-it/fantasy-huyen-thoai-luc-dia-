@@ -1,0 +1,75 @@
+{
+ "map": "tnbang",
+ "world": [
+  3864,
+  2912
+ ],
+ "grid": [
+  138,
+  104
+ ],
+ "trees": 16,
+ "rocks": 0,
+ "blocked_pct": 54.6,
+ "regions": 1,
+ "closed_unreachable_cells": 3325,
+ "safe": {
+  "x": 1162,
+  "y": 2562,
+  "r": 239
+ },
+ "safe_walkable": true,
+ "portals": [
+  {
+   "exit_id": "I0",
+   "side": "S",
+   "side_key": "inner",
+   "to": "tn2",
+   "active": true,
+   "x": 1185,
+   "y": 2790,
+   "landing": {
+    "x": 1190,
+    "y": 2620
+   },
+   "no_spawn": {
+    "x": 1190,
+    "y": 2620,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": false,
+   "trail_end_gap_cells": 99,
+   "inner_alcove": true,
+   "note": "cuối đường tuyết vẽ sẵn chạm mép nam (đường tuyết gần trùng màu tuyết nên đặt theo mắt, không tự dò)"
+  },
+  {
+   "exit_id": "I1",
+   "side": "W",
+   "side_key": "inner",
+   "to": "bang1",
+   "active": true,
+   "x": 100,
+   "y": 1590,
+   "landing": {
+    "x": 330,
+    "y": 1560
+   },
+   "no_spawn": {
+    "x": 330,
+    "y": 1560,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": false,
+   "trail_end_gap_cells": 99,
+   "inner_alcove": true,
+   "note": "cuối đường tuyết vẽ sẵn chạm mép tây (đặt theo mắt)"
+  }
+ ],
+ "missing_links": [],
+ "tree_mix": {
+  "tree_pine": 3,
+  "tree_pine_snow": 13
+ }
+}
