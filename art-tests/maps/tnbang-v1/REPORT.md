@@ -25,10 +25,10 @@ GAME-ART-CORE (Claude), 2026-11-29. Công thức của bản Làng `lang-frame-v
 - Vùng sau vách không tới được thì khoá: **886 ô**. Cây trên các cao nguyên đó chỉ để trang trí.
 - Khung 1290×968 → thế giới **3864×2912** (lưới 138×104).
 - **Cầu gỗ** (`map-asset-core-v1/water/wood_bridge`, cỡ gốc 384×192) bắc qua khúc sông băng hẹp nhất nối bãi tuyết tây với bờ đông, neo (2646, 1582).
--   - Mặt cầu (`deck`, layer `ground`) là vùng đi được đè lên nước; 2 lan can chặn.
--   - `rail_back` sortY = neo − 34, `rail_front` sortY = neo + 46 (theo metadata Codex), nên hero trên cầu bị lan can trước che chân (`bridge_test.jpg`).
--   - Nhờ cầu, **bờ đông đã đi được**: ô chặn 54,5 % → 37,6 %. Phần còn khoá (886 ô) là các mỏm sau vách băng.
--   - Lưu ý engine: chưa đọc được `walkable` override và lan can tách lớp; cần adapter như MAP_ASSET_SPEC.
+  - Mặt cầu (`deck`, layer `ground`) là vùng đi được đè lên nước; 2 lan can chặn.
+  - `rail_back` sortY = neo − 34, `rail_front` sortY = neo + 46 (theo metadata Codex), nên hero trên cầu bị lan can trước che chân (`bridge_test.jpg`).
+  - Nhờ cầu, **bờ đông đã đi được**: ô chặn 54,5 % → 37,6 %. Phần còn khoá (886 ô) là các mỏm sau vách băng.
+  - Lưu ý engine: chưa đọc được `walkable` override và lan can tách lớp; cần adapter như MAP_ASSET_SPEC.
 - Kết quả: **37.6 % ô chặn, 1 vùng đi được**.
 
 ## Zone (`objects.json` → `zones`)
