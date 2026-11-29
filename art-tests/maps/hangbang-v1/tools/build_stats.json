@@ -1,0 +1,53 @@
+{
+ "map": "hangbang",
+ "world": [
+  3864,
+  2576
+ ],
+ "grid": [
+  138,
+  92
+ ],
+ "trees": 0,
+ "rocks": 18,
+ "blocked_pct": 63.6,
+ "regions": 1,
+ "closed_unreachable_cells": 160,
+ "safe": {
+  "x": 3206,
+  "y": 630,
+  "r": 319
+ },
+ "safe_walkable": true,
+ "portals": [
+  {
+   "exit_id": "I0",
+   "side": "NE",
+   "side_key": "inner",
+   "to": "bang1",
+   "active": true,
+   "x": 3420,
+   "y": 420,
+   "landing": {
+    "x": 3200,
+    "y": 620
+   },
+   "no_spawn": {
+    "x": 3200,
+    "y": 620,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": false,
+   "trail_end_gap_cells": 99,
+   "inner_alcove": true,
+   "note": "đầu ngách đông bắc trong hang"
+  }
+ ],
+ "missing_links": [],
+ "tree_mix": {
+  "rock_01": 6,
+  "rock_02": 6,
+  "rock_03": 6
+ }
+}

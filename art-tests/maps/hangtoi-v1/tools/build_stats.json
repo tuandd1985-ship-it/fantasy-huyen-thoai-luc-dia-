@@ -1,0 +1,76 @@
+{
+ "map": "hangtoi",
+ "world": [
+  3864,
+  2576
+ ],
+ "grid": [
+  138,
+  92
+ ],
+ "trees": 0,
+ "rocks": 18,
+ "blocked_pct": 69.4,
+ "regions": 1,
+ "closed_unreachable_cells": 63,
+ "safe": {
+  "x": 630,
+  "y": 630,
+  "r": 238
+ },
+ "safe_walkable": true,
+ "portals": [
+  {
+   "exit_id": "I0",
+   "side": "NW",
+   "side_key": "inner",
+   "to": "tn1",
+   "active": true,
+   "x": 450,
+   "y": 420,
+   "landing": {
+    "x": 640,
+    "y": 620
+   },
+   "no_spawn": {
+    "x": 640,
+    "y": 620,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": false,
+   "trail_end_gap_cells": 99,
+   "inner_alcove": true,
+   "note": "đầu ngách tây bắc trong hang"
+  },
+  {
+   "exit_id": "I1",
+   "side": "SE",
+   "side_key": "inner",
+   "to": "hangphale",
+   "active": true,
+   "x": 3420,
+   "y": 1900,
+   "landing": {
+    "x": 3150,
+    "y": 1850
+   },
+   "no_spawn": {
+    "x": 3150,
+    "y": 1850,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": false,
+   "trail_end_gap_cells": 99,
+   "inner_alcove": true,
+   "note": "đầu ngách đông nam trong hang"
+  }
+ ],
+ "missing_links": [],
+ "tree_mix": {
+  "rock_01": 6,
+  "rock_02": 6,
+  "rock_03": 6
+ }
+}

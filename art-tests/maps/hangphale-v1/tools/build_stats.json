@@ -1,0 +1,76 @@
+{
+ "map": "hangphale",
+ "world": [
+  3864,
+  2576
+ ],
+ "grid": [
+  138,
+  92
+ ],
+ "trees": 0,
+ "rocks": 18,
+ "blocked_pct": 65.9,
+ "regions": 1,
+ "closed_unreachable_cells": 62,
+ "safe": {
+  "x": 546,
+  "y": 490,
+  "r": 226
+ },
+ "safe_walkable": true,
+ "portals": [
+  {
+   "exit_id": "S0",
+   "side": "S",
+   "side_key": "S",
+   "to": "damlay",
+   "active": true,
+   "x": 2030,
+   "y": 2450,
+   "landing": {
+    "x": 2030,
+    "y": 2282
+   },
+   "no_spawn": {
+    "x": 2030,
+    "y": 2282,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0,
+   "inner_alcove": false,
+   "note": ""
+  },
+  {
+   "exit_id": "I0",
+   "side": "NW",
+   "side_key": "inner",
+   "to": "hangtoi",
+   "active": true,
+   "x": 400,
+   "y": 400,
+   "landing": {
+    "x": 620,
+    "y": 580
+   },
+   "no_spawn": {
+    "x": 620,
+    "y": 580,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": false,
+   "trail_end_gap_cells": 99,
+   "inner_alcove": true,
+   "note": "đầu ngách tây bắc trong hang"
+  }
+ ],
+ "missing_links": [],
+ "tree_mix": {
+  "rock_01": 6,
+  "rock_02": 6,
+  "rock_03": 6
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "tn1": {
+  "collision": [
+   "**Chỗ cạn lội qua** giữa map (vẽ sẵn trong khung, màu đất cát trên sông) là ô đi được, nối hai bờ. Đây là lối duy nhất qua sông."
+  ],
+  "portal_notes": {
+   "N0": "Làng → cổng nam xuống đây; nối ngược lên làng",
+   "E1": "đường đông dừng ở chân một mỏm vách, cách mép 4 ô; cổng đặt ở cuối đường",
+   "S2": "",
+   "W3": "lối thứ 4, khung có đường tới mép tây; để dự trữ"
+  }
+ },
+ "tn2": {
+  "collision": [
+   "**Đường mòn cắt ngang sông** ở giữa-phải (vẽ sẵn trong khung) là ô đi được, nối bờ đông với phần còn lại."
+  ],
+  "portal_notes": {
+   "N0": "",
+   "S1": "đường mòn dài từ giữa map xuống mép nam",
+   "W2": "khớp với cổng đông của tn1"
+  },
+  "extra": [
+   "**Ghi chú lối ra:**",
+   "- Góc đông nam có một đuôi đất từ nền đất trống chạm mép dưới. Đó là vạt đất, không phải đường mòn, nên không đặt cổng; viền map vẫn khoá.",
+   "- Đường mòn phía đông dừng ở nền đất trống, không chạm mép."
+  ]
+ },
+ "tnbang": {
+  "collision": [
+   "Khung 1290×968 → thế giới **3864×2912** (lưới 138×104).",
+   "**Bờ đông bên kia sông băng không có cầu hay chỗ cạn** trong khung, nên toàn bộ dải đông (khoảng 3 300 ô) không tới được và bị khoá. Map chơi được là nửa tây (đường tuyết + các bãi tuyết). Muốn mở bờ đông thì cần vẽ thêm cầu: Luna quyết."
+  ],
+  "extra": [
+   "**Ghi chú:**",
+   "- Đường tuyết vẽ trong khung gần trùng màu với tuyết, nên bộ tự dò lối ra không bắt được. **2 cổng đặt theo mắt** đúng chỗ đường tuyết chạm mép nam và mép tây.",
+   "- Cây: `tree_pine_snow` chính, xen ít thông core (đúng lệnh). Cây đặt trên các bãi tuyết phẳng, không đè đường tuyết, không đặt trên mép vách.",
+   "- Không đặt đá (thư viện chỉ có đá xám ấm, lệch tông tuyết)."
+  ]
+ },
+ "hangtoi": {
+  "collision": [
+   "Sàn hang đi được; vách đá, vực tối và hồ nước bị chặn."
+  ],
+  "extra": [
+   "**Ghi chú cổng:** khung hang này **kín bốn phía, không có ngách nào chạm mép map**. Cổng sang tn1 và hangphale đặt **trong ngách cụt** của hang (cổng hang kiểu dịch chuyển). Không vẽ thêm lối đi. Luna quyết có giữ cách này không.",
+   "- Hang không đặt cây. Đá thư viện (18 tảng) dựa sát vách, cách nhau ≥ 260 px, không chắn ngách."
+  ]
+ },
+ "hangbang": {
+  "collision": [
+   "Sàn hang đi được; vách đá, vực tối và hồ nước bị chặn."
+  ],
+  "extra": [
+   "**Ghi chú cổng:** khung hang này **kín bốn phía, không có ngách nào chạm mép map**. Cổng sang bang1 đặt **trong ngách cụt** của hang (cổng hang kiểu dịch chuyển). Không vẽ thêm lối đi. Luna quyết có giữ cách này không.",
+   "- Hang không đặt cây. Đá thư viện (18 tảng) dựa sát vách, cách nhau ≥ 260 px, không chắn ngách."
+  ]
+ },
+ "hangphale": {
+  "collision": [
+   "Sàn hang đi được; vách đá, vực tối và hồ trung tâm bị chặn. Đảo nhỏ giữa hồ không tới được nên khoá."
+  ],
+  "extra": [
+   "**Ghi chú cổng:**",
+   "- `damlay`: ngách nam là ngách duy nhất chạm mép map, đặt cổng ở cuối ngách.",
+   "- `hangtoi`: không có ngách nào khác chạm mép, nên đặt **trong ngách cụt tây bắc**. Luna quyết.",
+   "- Ngách nam-tây (giữa dưới-trái) dừng cách mép 2 ô, không dùng."
+  ]
+ },
+ "hanglua": {
+  "collision": [
+   "Sàn đá đi được; vách, vực và **sông/hồ dung nham bị chặn**. Phần sàn kẹt giữa các khe dung nham mà không nối được thì khoá."
+  ],
+  "extra": [
+   "**Ghi chú cổng:** hai ngách bắc và nam đều chạm mép map, khớp đúng 2 kết nối (`nuilua` phía bắc, `laudai` phía nam).",
+   "- Hang không đặt cây; đá thư viện dựa sát vách."
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "map": "hanglua",
+ "world": [
+  3864,
+  2576
+ ],
+ "grid": [
+  138,
+  92
+ ],
+ "trees": 0,
+ "rocks": 18,
+ "blocked_pct": 54.2,
+ "regions": 1,
+ "closed_unreachable_cells": 327,
+ "safe": {
+  "x": 1750,
+  "y": 994,
+  "r": 224
+ },
+ "safe_walkable": true,
+ "portals": [
+  {
+   "exit_id": "N0",
+   "side": "N",
+   "side_key": "N",
+   "to": "nuilua",
+   "active": true,
+   "x": 1778,
+   "y": 126,
+   "landing": {
+    "x": 1778,
+    "y": 294
+   },
+   "no_spawn": {
+    "x": 1778,
+    "y": 294,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0,
+   "inner_alcove": false,
+   "note": ""
+  },
+  {
+   "exit_id": "S1",
+   "side": "S",
+   "side_key": "S",
+   "to": "laudai",
+   "active": true,
+   "x": 1722,
+   "y": 2450,
+   "landing": {
+    "x": 1722,
+    "y": 2282
+   },
+   "no_spawn": {
+    "x": 1722,
+    "y": 2282,
+    "r": 120
+   },
+   "walkable": true,
+   "trail_reaches_edge": true,
+   "trail_end_gap_cells": 0,
+   "inner_alcove": false,
+   "note": ""
+  }
+ ],
+ "missing_links": [],
+ "tree_mix": {
+  "rock_01": 6,
+  "rock_02": 6,
+  "rock_03": 6
+ }
+}
