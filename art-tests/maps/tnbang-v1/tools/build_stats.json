@@ -1,4 +1,18 @@
 {
+ "bridges": [
+  {
+   "id": "bridge_0",
+   "anchor": [
+    2646,
+    1582
+   ],
+   "display": [
+    384,
+    192
+   ],
+   "deck_walkable": true
+  }
+ ],
  "map": "tnbang",
  "world": [
   3864,
@@ -10,9 +24,9 @@
  ],
  "trees": 16,
  "rocks": 0,
- "blocked_pct": 54.6,
+ "blocked_pct": 37.6,
  "regions": 1,
- "closed_unreachable_cells": 3325,
+ "closed_unreachable_cells": 886,
  "safe": {
   "x": 1162,
   "y": 2562,

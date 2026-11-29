@@ -22,13 +22,22 @@ def render(chars=(), box=None, fade=True):
     c = ground.copy()
     for o in M['objects']:
         for p in o['parts']:
+            if p['layer'] == 'ground': c.alpha_composite(img(p['file'], p['w'], p['h']), (p['x'], p['y']))
+    for o in M['objects']:
+        for p in o['parts']:
             if p['layer'] == 'shadow': c.alpha_composite(img(p['file'], p['w'], p['h']), (p['x'], p['y']))
-    items = [(o['anchor'][1], 0, o) for o in M['objects']] + [(ch[1], 1, ch) for ch in chars]
+    items = []
+    for o in M['objects']:
+        if o['asset'] == 'wood_bridge':
+            for p in o['parts']:
+                if p['layer'] == 'entity': items.append((p['sortY'], 0, dict(o, parts=[p], anchor=[o['anchor'][0], p['sortY']])))
+        else: items.append((o['anchor'][1], 0, o))
+    items += [(ch[1], 1, ch) for ch in chars]
     items.sort(key=lambda t: (t[0], t[1]))
     for _, kind, it in items:
         if kind == 1: c.alpha_composite(hero, (int(it[0] - hero.width / 2), int(it[1] - HH))); continue
         for p in it['parts']:
-            if p['layer'] == 'shadow': continue
+            if p['layer'] in ('shadow', 'ground'): continue
             im = img(p['file'], p['w'], p['h'])
             if fade and p['fade'] and any(ch[1] < it['anchor'][1] and any(inside((ch[0], ch[1] - HH * 0.4), pl) for pl in it['occlusion']) for ch in chars):
                 a = np.array(im); a[..., 3] = (a[..., 3] * p['fade']).astype(np.uint8); im = Image.fromarray(a)

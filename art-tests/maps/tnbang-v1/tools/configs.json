@@ -259,7 +259,14 @@
   "tree_floor_dist": 10,
   "tree_gap": 190,
   "rock_path_dist": 20,
-  "rock_path_frac": 0.15
+  "rock_path_frac": 0.15,
+  "bridges": [
+   {
+    "x": 2646,
+    "y": 1582,
+    "display": 384
+   }
+  ]
  },
  "hangtoi": {
   "name": "Hang Tối",

@@ -22,10 +22,14 @@ GAME-ART-CORE (Claude), 2026-11-29. Công thức của bản Làng `lang-frame-v
 
 ## Lưới vật cản (`collision.json`)
 - **Chặn:** nước (sông, hồ), mặt vách đá, chân cây và chân đá, viền map 1 ô.
-- Vùng sau vách không tới được thì khoá: **3325 ô**. Cây trên các cao nguyên đó chỉ để trang trí.
+- Vùng sau vách không tới được thì khoá: **886 ô**. Cây trên các cao nguyên đó chỉ để trang trí.
 - Khung 1290×968 → thế giới **3864×2912** (lưới 138×104).
-- **Bờ đông bên kia sông băng không có cầu hay chỗ cạn** trong khung, nên toàn bộ dải đông (khoảng 3 300 ô) không tới được và bị khoá. Map chơi được là nửa tây (đường tuyết + các bãi tuyết). Muốn mở bờ đông thì cần vẽ thêm cầu: Luna quyết.
-- Kết quả: **54.6 % ô chặn, 1 vùng đi được**.
+- **Cầu gỗ** (`map-asset-core-v1/water/wood_bridge`, cỡ gốc 384×192) bắc qua khúc sông băng hẹp nhất nối bãi tuyết tây với bờ đông, neo (2646, 1582).
+-   - Mặt cầu (`deck`, layer `ground`) là vùng đi được đè lên nước; 2 lan can chặn.
+-   - `rail_back` sortY = neo − 34, `rail_front` sortY = neo + 46 (theo metadata Codex), nên hero trên cầu bị lan can trước che chân (`bridge_test.jpg`).
+-   - Nhờ cầu, **bờ đông đã đi được**: ô chặn 54,5 % → 37,6 %. Phần còn khoá (886 ô) là các mỏm sau vách băng.
+-   - Lưu ý engine: chưa đọc được `walkable` override và lan can tách lớp; cần adapter như MAP_ASSET_SPEC.
+- Kết quả: **37.6 % ô chặn, 1 vùng đi được**.
 
 ## Zone (`objects.json` → `zones`)
 - `safe`: tâm (1162, 2562), r = 239, gần điểm hạ cánh của cổng `tn2`; ô đi được: có.
@@ -48,6 +52,7 @@ GAME-ART-CORE (Claude), 2026-11-29. Công thức của bản Làng `lang-frame-v
 | `objects.json` | vật thể (`parts`: shadow / entity / fg, `sortY` = `anchor.y`, `fade` 0,35 cho tán), `collision`/`occlusion` theo tọa độ thế giới, `zones` |
 | `collision.json` | lưới RLE, cùng định dạng `maps_collision.json` |
 | `preview.jpg` | ảnh ghép thu nhỏ + hero sau tán 2 cây (không mờ / mờ 0,35) |
+| `bridge_test.jpg` | hero đi trên cầu (lan can trước che chân) |
 | `collision_debug.jpg` | ô chặn (đỏ), chân đế (vàng), safe (xanh lá), cổng (xanh dương = hoạt động, xám = dự trữ), vùng cấm sinh quái (cam) |
 | `composite_3864x2912.jpg` | ảnh ghép đúng khổ |
 | `tools/` | `build_map.py` + `configs.json` (chạy `python build_map.py tnbang`), `preview_map.py`, `classes_debug.jpg` (phân loại nền), `build_stats.json` |

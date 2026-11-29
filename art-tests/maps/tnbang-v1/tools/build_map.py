@@ -42,6 +42,17 @@ wl, wn = ndi.label(ndi.binary_opening(water, iterations=2)); wsz = ndi.sum(np.on
 water_b = np.isin(wl, 1 + np.nonzero(wsz > 3000)[0])
 terrain = water_b | cliff
 for x0, y0, x1, y1 in C.get('open_boxes', []): terrain[y0:y1, x0:x1] = False   # bridges / fords painted in the frame
+BR = CORE + '/water/wood_bridge'; BRMD = json.load(open('%s/%s/metadata.json' % (REPO, BR)))
+bridges = []
+for bi, b in enumerate(C.get('bridges', [])):
+    k = b.get('display', 384) / BRMD['sizePx'][0]; ax, ay = b['x'], b['y']
+    x0b, y0b = ax - BRMD['anchorPx'][0] * k, ay - BRMD['anchorPx'][1] * k
+    tw = lambda poly: [[round(x0b + u * k, 1), round(y0b + vv * k, 1)] for u, vv in poly]
+    deck = tw(BRMD['walkableOverride']['polygons'][0]); rails = [tw(pp) for pp in BRMD['collision']['polygons']]
+    dm = Image.new('L', (W, H), 0); ImageDraw.Draw(dm).polygon([tuple(p) for p in deck], fill=255); dm = np.array(dm) > 0
+    terrain[dm] = False
+    bridges.append(dict(id='bridge_%d' % bi, x0=x0b, y0=y0b, k=k, anchor=[ax, ay], w=round(BRMD['sizePx'][0] * k), h=round(BRMD['sizePx'][1] * k),
+                        deck=deck, rails=rails, occ=[tw(pp) for pp in BRMD.get('occlusion', {}).get('polygons', [])]))
 Image.fromarray(g).save(OUT + '/ground_%dx%d.webp' % (W, H), 'WEBP', quality=92, method=6)
 dbgc = (g * 0.4 + np.array([[90, 200, 60], [230, 200, 140], [40, 120, 255], [200, 40, 40]], np.uint8)[cls] * 0.6).astype(np.uint8)
 Image.fromarray(dbgc).resize((1400, round(1400 * H / W))).save(OUT + '/tools/classes_debug.jpg', quality=82)
@@ -52,6 +63,7 @@ tgrid = cov(terrain) >= 0.35
 tgrid[0, :] = tgrid[-1, :] = tgrid[:, 0] = tgrid[:, -1] = True
 lab, n = ndi.label(~tgrid); sz = ndi.sum(np.ones_like(lab), lab, range(1, n + 1)); main = 1 + int(np.argmax(sz))
 main_cells = lab == main
+if os.environ.get('SAVE'): np.savez_compressed('dbg_%s.npz' % mid, water=water_b, floor=floor, path=path, cliff=cliff, main=main_cells); sys.exit(0)
 if os.environ.get('DBG'):
     print('terrain regions', n, sorted(sz.astype(int).tolist())[-5:])
     Image.fromarray(((lab % 7) * 36).astype(np.uint8)).resize((GW * 8, GH * 8), Image.NEAREST).save('dbg_regions_%s.png' % mid)
@@ -146,6 +158,7 @@ keep = np.zeros((H, W), bool); yy, xx = np.ogrid[:H, :W]
 for e in exits:
     for pt, r in ((e['portal'], 230), (e['landing'], 260)): keep |= (xx - pt[0]) ** 2 + (yy - pt[1]) ** 2 < r ** 2
 for x0, y0, x1, y1 in C.get('open_boxes', []): keep[max(0, y0 - 120):y1 + 120, max(0, x0 - 160):x1 + 160] = True
+for b in bridges: keep[max(0, int(b['y0']) - 140):int(b['y0'] + b['h']) + 140, max(0, int(b['x0']) - 220):int(b['x0'] + b['w']) + 220] = True
 main_px = np.repeat(np.repeat(main_cells, CELL, 0), CELL, 1)[:H, :W]
 pathish = path | ndi.binary_dilation(path, iterations=4)
 path_d = ndi.distance_transform_edt(~path) if path.any() else np.full((H, W), 1e6); far = ndi.distance_transform_edt(floor)
@@ -196,12 +209,20 @@ for o in objs:
         parts = [dict(part='shadow', layer='shadow', file=sf, x=round(o['x0']), y=round(o['y0']), w=sw_, h=sh_, sortY=None, fade=None),
                  dict(part='sprite', layer='entity', sortY=ay, fade=None, **box('sprite.png'))]
     entries.append(dict(id=o['id'], asset=o['asset'], anchor=o['anchor'], display=o['display'], parts=parts, collision=o['collision'], occlusion=o['occlusion']))
+for b in bridges:
+    bx, by = round(b['x0']), round(b['y0']); ay = b['anchor'][1]; f = lambda n: BR + '/' + n
+    entries.append(dict(id=b['id'], asset='wood_bridge', anchor=b['anchor'], display=[b['w'], b['h']],
+        parts=[dict(part='deck', layer='ground', file=f('deck.png'), x=bx, y=by, w=b['w'], h=b['h'], sortY=None, fade=None),
+               dict(part='rail_back', layer='entity', file=f('rail_back.png'), x=bx, y=by, w=b['w'], h=b['h'], sortY=round(ay - 34 * b['w'] / 384), fade=None),
+               dict(part='rail_front', layer='entity', file=f('rail_front.png'), x=bx, y=by, w=b['w'], h=b['h'], sortY=round(ay + 46 * b['w'] / 384), fade=None)],
+        collision=b['rails'], walkable=[b['deck']], occlusion=[],
+        note='deck = ground layer (drawn after ground, before shadows), walkable override over water; rails block; rail_back/rail_front Y-sorted separately'))
 # ---------------------------------------------------------------- collision
 def raster(polys):
     m = Image.new('L', (W, H), 0); d = ImageDraw.Draw(m)
     for pp in polys: d.polygon([tuple(vv) for vv in pp], fill=255)
     return np.array(m) > 0
-foot = raster([pp for o in objs for pp in o['collision']])
+foot = raster([pp for o in objs for pp in o['collision']] + [pp for b in bridges for pp in b['rails']])
 grid = tgrid | (cov(foot) >= 0.25)
 for o in objs: grid[min(GH - 1, int(o['anchor'][1] - 2) // CELL), min(GW - 1, int(o['anchor'][0]) // CELL)] = True
 grid[0, :] = grid[-1, :] = grid[:, 0] = grid[:, -1] = True
@@ -247,7 +268,7 @@ json.dump(dict(map=mid, name=C['name'], world=[W, H], ground=OUTREL + '/ground_%
                draw_order='ground -> all shadow parts -> Y-sort(entity parts + characters by sortY / feet y); fg part drawn right after its own entity part (same sortY)',
                fade_rule='fg part fades to its fade value when a character with feet y < object anchor y is inside the object occlusion polygon',
                zones=zones, objects=entries), open(OUT + '/objects.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-stats = dict(map=mid, world=[W, H], grid=[GW, GH], trees=len(trees), rocks=len(rocks), blocked_pct=round(100 * float(grid.mean()), 1), regions=int(n),
+stats = dict(bridges=[dict(id=b['id'], anchor=b['anchor'], display=[b['w'], b['h']], deck_walkable=all(walk(p) for p in [[ (b['deck'][0][0]+b['deck'][1][0])/2, (b['deck'][0][1]+b['deck'][2][1])/2 ]])) for b in bridges], map=mid, world=[W, H], grid=[GW, GH], trees=len(trees), rocks=len(rocks), blocked_pct=round(100 * float(grid.mean()), 1), regions=int(n),
              closed_unreachable_cells=closed, safe=safe, safe_walkable=walk([safe['x'], safe['y']]), portals=portals, missing_links=missing,
              tree_mix={a: sum(1 for o in objs if o['asset'] == a) for a in sorted(set(o['asset'] for o in objs))})
 json.dump(stats, open(OUT + '/tools/build_stats.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
