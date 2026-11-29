@@ -1,0 +1,931 @@
+{
+ "buildings\\blue_stone_house": {
+  "sizes": [
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ]
+  ],
+  "composite_max_diff": 0.4998359680175781,
+  "composite_px_diff_gt8": 0,
+  "gap_px": 0,
+  "body_px_under_roof": 30098,
+  "roof_overlap_min_max": [
+   41,
+   134
+  ],
+  "cols_roof_not_reaching_body": 0,
+  "anchor": [
+   256,
+   448
+  ],
+  "body_bottom_y": 455,
+  "collision_bbox": [
+   98,
+   346,
+   414,
+   454
+  ],
+  "collision_outside_body_px": 2360,
+  "collision_px": 32153,
+  "roof_px_outside_occlusion": 244,
+  "roof_px": 84534,
+  "occlusion_on_body_only_px": 12256,
+  "fringe_body": {
+   "edge_px": 1816,
+   "edge_L": 33.1,
+   "inner_L": 154.4,
+   "white_edge_px": 7,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "fringe_roof": {
+   "edge_px": 3248,
+   "edge_L": 30.5,
+   "inner_L": 109.4,
+   "white_edge_px": 1,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  }
+ },
+ "buildings\\orange_inn": {
+  "sizes": [
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ]
+  ],
+  "composite_max_diff": 0.49803924560546875,
+  "composite_px_diff_gt8": 0,
+  "gap_px": 349,
+  "body_px_under_roof": 34059,
+  "roof_overlap_min_max": [
+   -18,
+   134
+  ],
+  "cols_roof_not_reaching_body": 15,
+  "anchor": [
+   256,
+   448
+  ],
+  "body_bottom_y": 455,
+  "collision_bbox": [
+   98,
+   346,
+   414,
+   454
+  ],
+  "collision_outside_body_px": 4704,
+  "collision_px": 32153,
+  "roof_px_outside_occlusion": 206,
+  "roof_px": 94129,
+  "occlusion_on_body_only_px": 7364,
+  "fringe_body": {
+   "edge_px": 2225,
+   "edge_L": 26.3,
+   "inner_L": 120.8,
+   "white_edge_px": 3,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "fringe_roof": {
+   "edge_px": 2947,
+   "edge_L": 30.5,
+   "inner_L": 118.2,
+   "white_edge_px": 1,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  }
+ },
+ "buildings\\red_timber_house": {
+  "sizes": [
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ]
+  ],
+  "composite_max_diff": 0.49803924560546875,
+  "composite_px_diff_gt8": 0,
+  "gap_px": 0,
+  "body_px_under_roof": 29388,
+  "roof_overlap_min_max": [
+   55,
+   134
+  ],
+  "cols_roof_not_reaching_body": 0,
+  "anchor": [
+   256,
+   448
+  ],
+  "body_bottom_y": 455,
+  "collision_bbox": [
+   98,
+   346,
+   414,
+   454
+  ],
+  "collision_outside_body_px": 2540,
+  "collision_px": 32153,
+  "roof_px_outside_occlusion": 261,
+  "roof_px": 84012,
+  "occlusion_on_body_only_px": 12412,
+  "fringe_body": {
+   "edge_px": 1972,
+   "edge_L": 30.2,
+   "inner_L": 124.1,
+   "white_edge_px": 3,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "fringe_roof": {
+   "edge_px": 3081,
+   "edge_L": 30.3,
+   "inner_L": 107.6,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  }
+ },
+ "buildings\\thatch_cottage": {
+  "sizes": [
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ]
+  ],
+  "composite_max_diff": 0.49803924560546875,
+  "composite_px_diff_gt8": 0,
+  "gap_px": 0,
+  "body_px_under_roof": 36430,
+  "roof_overlap_min_max": [
+   61,
+   140
+  ],
+  "cols_roof_not_reaching_body": 0,
+  "anchor": [
+   256,
+   448
+  ],
+  "body_bottom_y": 455,
+  "collision_bbox": [
+   98,
+   346,
+   414,
+   454
+  ],
+  "collision_outside_body_px": 4526,
+  "collision_px": 32153,
+  "roof_px_outside_occlusion": 272,
+  "roof_px": 86243,
+  "occlusion_on_body_only_px": 4197,
+  "fringe_body": {
+   "edge_px": 1681,
+   "edge_L": 34.3,
+   "inner_L": 128.0,
+   "white_edge_px": 6,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "fringe_roof": {
+   "edge_px": 3218,
+   "edge_L": 37.5,
+   "inner_L": 112.4,
+   "white_edge_px": 5,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  }
+ },
+ "buildings\\wood_hut": {
+  "sizes": [
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ],
+   [
+    512,
+    512
+   ]
+  ],
+  "composite_max_diff": 0.49803924560546875,
+  "composite_px_diff_gt8": 0,
+  "gap_px": 0,
+  "body_px_under_roof": 25051,
+  "roof_overlap_min_max": [
+   35,
+   122
+  ],
+  "cols_roof_not_reaching_body": 0,
+  "anchor": [
+   256,
+   448
+  ],
+  "body_bottom_y": 455,
+  "collision_bbox": [
+   98,
+   346,
+   414,
+   454
+  ],
+  "collision_outside_body_px": 6468,
+  "collision_px": 32153,
+  "roof_px_outside_occlusion": 326,
+  "roof_px": 82562,
+  "occlusion_on_body_only_px": 10993,
+  "fringe_body": {
+   "edge_px": 1824,
+   "edge_L": 33.8,
+   "inner_L": 121.1,
+   "white_edge_px": 1,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 2
+  },
+  "fringe_roof": {
+   "edge_px": 4005,
+   "edge_L": 30.0,
+   "inner_L": 93.8,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  }
+ },
+ "vegetation\\birch": {
+  "parts_order": [
+   "shadow",
+   "trunk",
+   "canopy"
+  ],
+  "composite_max_diff": 0.5022659301757812,
+  "composite_px_diff_gt8": 0,
+  "gap_px": 1431,
+  "trunk_top": 210,
+  "canopy_bottom": 322,
+  "trunk_hidden_under_canopy_rows": 112,
+  "trunk_bottom": 477,
+  "anchor": [
+   256,
+   464
+  ],
+  "root_span_x": [
+   209,
+   306
+  ],
+  "trunk_base_center": 255.5,
+  "collision_bbox": [
+   190,
+   450,
+   322,
+   478
+  ],
+  "canopy_px_outside_occlusion": 348,
+  "canopy_px": 83673,
+  "trunk_px_in_occlusion": 2314,
+  "shadow_rows": [
+   420,
+   492
+  ],
+  "shadow_max_alpha": 41.0,
+  "shadow_rgb": [
+   0,
+   0,
+   0
+  ],
+  "fringe_trunk": {
+   "edge_px": 2855,
+   "edge_L": 47.7,
+   "inner_L": 152.2,
+   "white_edge_px": 7,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "fringe_canopy": {
+   "edge_px": 5564,
+   "edge_L": 60.4,
+   "inner_L": 104.8,
+   "white_edge_px": 1,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  }
+ },
+ "vegetation\\oak": {
+  "parts_order": [
+   "shadow",
+   "trunk",
+   "canopy"
+  ],
+  "composite_max_diff": 0.50115966796875,
+  "composite_px_diff_gt8": 0,
+  "gap_px": 643,
+  "trunk_top": 225,
+  "canopy_bottom": 319,
+  "trunk_hidden_under_canopy_rows": 94,
+  "trunk_bottom": 477,
+  "anchor": [
+   256,
+   464
+  ],
+  "root_span_x": [
+   206,
+   322
+  ],
+  "trunk_base_center": 255.5,
+  "collision_bbox": [
+   180,
+   448,
+   332,
+   480
+  ],
+  "canopy_px_outside_occlusion": 241,
+  "canopy_px": 93025,
+  "trunk_px_in_occlusion": 2738,
+  "shadow_rows": [
+   421,
+   491
+  ],
+  "shadow_max_alpha": 51.0,
+  "shadow_rgb": [
+   0,
+   0,
+   0
+  ],
+  "fringe_trunk": {
+   "edge_px": 3503,
+   "edge_L": 30.0,
+   "inner_L": 88.4,
+   "white_edge_px": 4,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "fringe_canopy": {
+   "edge_px": 3435,
+   "edge_L": 37.9,
+   "inner_L": 71.3,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  }
+ },
+ "vegetation\\pine": {
+  "parts_order": [
+   "shadow",
+   "trunk",
+   "canopy"
+  ],
+  "composite_max_diff": 0.5017638206481934,
+  "composite_px_diff_gt8": 0,
+  "gap_px": 7,
+  "trunk_top": 250,
+  "canopy_bottom": 401,
+  "trunk_hidden_under_canopy_rows": 151,
+  "trunk_bottom": 477,
+  "anchor": [
+   256,
+   464
+  ],
+  "root_span_x": [
+   206,
+   321
+  ],
+  "trunk_base_center": 254.5,
+  "collision_bbox": [
+   198,
+   450,
+   314,
+   478
+  ],
+  "canopy_px_outside_occlusion": 318,
+  "canopy_px": 76218,
+  "trunk_px_in_occlusion": 121,
+  "shadow_rows": [
+   421,
+   492
+  ],
+  "shadow_max_alpha": 39.0,
+  "shadow_rgb": [
+   0,
+   0,
+   0
+  ],
+  "fringe_trunk": {
+   "edge_px": 2031,
+   "edge_L": 19.9,
+   "inner_L": 91.9,
+   "white_edge_px": 3,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "fringe_canopy": {
+   "edge_px": 3910,
+   "edge_L": 25.9,
+   "inner_L": 65.0,
+   "white_edge_px": 1,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  }
+ },
+ "rocks\\rock_01": {
+  "anchor": [
+   128,
+   216
+  ],
+  "size": [
+   256,
+   256
+  ],
+  "display": [
+   128,
+   128
+  ],
+  "sprite.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 1045,
+   "edge_L": 48.5,
+   "inner_L": 102.0,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "collision_outside_sprite_px": 1052,
+  "collision_px": 2999,
+  "sprite_bottom": 223
+ },
+ "rocks\\rock_02": {
+  "anchor": [
+   128,
+   216
+  ],
+  "size": [
+   256,
+   256
+  ],
+  "display": [
+   128,
+   128
+  ],
+  "sprite.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 1094,
+   "edge_L": 58.9,
+   "inner_L": 131.5,
+   "white_edge_px": 1,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "collision_outside_sprite_px": 846,
+  "collision_px": 2629,
+  "sprite_bottom": 223
+ },
+ "rocks\\rock_03": {
+  "anchor": [
+   128,
+   216
+  ],
+  "size": [
+   256,
+   256
+  ],
+  "display": [
+   128,
+   128
+  ],
+  "sprite.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 904,
+   "edge_L": 55.8,
+   "inner_L": 120.3,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "collision_outside_sprite_px": 1079,
+  "collision_px": 3649,
+  "sprite_bottom": 223
+ },
+ "water/wood_bridge": {
+  "anchor": [
+   256,
+   155
+  ],
+  "size": [
+   512,
+   256
+  ],
+  "display": [
+   384,
+   192
+  ],
+  "assembled.png": {
+   "size": [
+    256,
+    512
+   ],
+   "edge_px": 3098,
+   "edge_L": 28.1,
+   "inner_L": 104.0,
+   "white_edge_px": 3,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "deck.png": {
+   "size": [
+    256,
+    512
+   ],
+   "edge_px": 1824,
+   "edge_L": 35.9,
+   "inner_L": 112.4,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "rail_back.png": {
+   "size": [
+    256,
+    512
+   ],
+   "edge_px": 3366,
+   "edge_L": 24.9,
+   "inner_L": 106.1,
+   "white_edge_px": 4,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "rail_front.png": {
+   "size": [
+    256,
+    512
+   ],
+   "edge_px": 3312,
+   "edge_L": 23.4,
+   "inner_L": 109.2,
+   "white_edge_px": 2,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "composite_max_diff(rail_back,deck,rail_front)": 226.0,
+  "parts": [
+   {
+    "id": "deck",
+    "image": "water/wood_bridge/deck.png",
+    "layer": "ground",
+    "engineLayer": "ground",
+    "sortY": 0
+   },
+   {
+    "id": "rail_back",
+    "image": "water/wood_bridge/rail_back.png",
+    "layer": "entity",
+    "engineLayer": "sorted",
+    "sortY": -34
+   },
+   {
+    "id": "rail_front",
+    "image": "water/wood_bridge/rail_front.png",
+    "layer": "entity",
+    "engineLayer": "sorted",
+    "sortY": 46
+   }
+  ],
+  "collision": {
+   "polygons": [
+    [
+     [
+      24,
+      102
+     ],
+     [
+      488,
+      102
+     ],
+     [
+      488,
+      114
+     ],
+     [
+      24,
+      114
+     ]
+    ],
+    [
+     [
+      24,
+      205
+     ],
+     [
+      488,
+      205
+     ],
+     [
+      488,
+      219
+     ],
+     [
+      24,
+      219
+     ]
+    ]
+   ]
+  },
+  "walkable": {
+   "polygons": [
+    [
+     [
+      24,
+      116
+     ],
+     [
+      488,
+      116
+     ],
+     [
+      488,
+      201
+     ],
+     [
+      24,
+      201
+     ]
+    ]
+   ],
+   "priority": "after water, before prop colliders"
+  }
+ },
+ "decorations/dig_chest": {
+  "anchor": [
+   128,
+   216
+  ],
+  "size": [
+   256,
+   256
+  ],
+  "display": [
+   128,
+   128
+  ],
+  "body.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 805,
+   "edge_L": 27.3,
+   "inner_L": 95.0,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "buried-reference.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 1208,
+   "edge_L": 60.4,
+   "inner_L": 94.3,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 4
+  },
+  "closed-reference.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 1405,
+   "edge_L": 57.7,
+   "inner_L": 93.7,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 4
+  },
+  "dig_decal.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 1061,
+   "edge_L": 87.7,
+   "inner_L": 91.8,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 4
+  },
+  "dug-reference.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 1061,
+   "edge_L": 87.7,
+   "inner_L": 91.8,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 4
+  },
+  "lid_closed.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 897,
+   "edge_L": 20.9,
+   "inner_L": 85.6,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "lid_open.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 899,
+   "edge_L": 26.7,
+   "inner_L": 100.2,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 1
+  },
+  "open-reference.png": {
+   "size": [
+    256,
+    256
+   ],
+   "edge_px": 2010,
+   "edge_L": 49.6,
+   "inner_L": 103.8,
+   "white_edge_px": 0,
+   "rgb_under_alpha0": [
+    0,
+    0,
+    0
+   ],
+   "stray_islands": 4
+  }
+ }
+}
