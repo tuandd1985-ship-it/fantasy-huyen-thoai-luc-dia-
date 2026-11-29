@@ -43,15 +43,21 @@ GAME-ART-CORE (Claude), 2026-11-29. Làm theo brief bổ sung của anh Do: đ�
 | `collision_debug.jpg` | ô chặn (đỏ), chân đế (vàng), zone |
 | `tools/` | `step1_ground.py` → `step2_build.py` → `step3_preview.py` (step3 là bản vẽ mẫu đúng quy tắc engine) |
 
-## Nhà
-| Nền | Nhà | Neo chân (x, y) |
-|---|---|---|
-| P1 trên trái | orange_inn | (1249, 684) |
-| P2 trên phải | red_timber_house | (2250, 698) |
-| P3 giữa trái | wood_hut | (690, 1261) |
-| P4 giữa phải | thatch_cottage | (2780, 1261) |
-| P5 dưới trái | blue_stone_house | (1063, 1782) |
-| P6 dưới phải | orange_inn (lặp, chéo góc P1; không lật vì sai hướng sáng) | (2394, 1796) |
+## Nhà: cỡ theo từng nền (Luna QC 2026-11-29, ĐẠT, chốt dùng gói này)
+Neo giữ nguyên, chỉ đổi cỡ hiển thị. Đa giác va chạm và vùng che được tính lại theo cỡ mới. Cây, đá và khổ map giữ nguyên: vị trí đọc lại từ `tools/v2_layout_frozen.json`.
+
+| Nền | Nhà | Neo chân (x, y) | Cỡ hiển thị | Chân tường / rộng nền |
+|---|---|---|---|---|
+| P1 trên trái | orange_inn | (1249, 684) | **460** | 284 / 566 |
+| P2 trên phải | red_timber_house | (2250, 698) | **460** | 284 / 579 |
+| P3 giữa trái | wood_hut | (690, 1261) | 320 | 198 / 398 |
+| P4 giữa phải | thatch_cottage | (2780, 1261) | 320 | 198 / 373 |
+| P5 dưới trái | blue_stone_house | (1063, 1782) | **440** | 272 / 552 |
+| P6 dưới phải | orange_inn (lặp, chéo góc P1; không lật vì sai hướng sáng) | (2394, 1796) | **350** | 216 / 538 |
+
+- Chân tường cả 6 nhà đều nằm trọn trong nền đất.
+- Mái chiếm 61–81 % bề rộng nền.
+- Không nhà nào đè cây hay đá. Khung ước lượng của P2 chạm `tree_05`, nhưng soi ảnh thì cây đứng phía trên bên phải, cách mái rõ ràng.
 
 ## Lưới vật cản (`collision.json`)
 - **Chặn:**
@@ -64,7 +70,7 @@ GAME-ART-CORE (Claude), 2026-11-29. Làm theo brief bổ sung của anh Do: đ�
   - mặt cầu (lan can chặn);
   - dưới tán cây, sau nhà.
 - Cao nguyên sau vách không tới được nên khoá.
-- Kết quả: **19,5 % ô bị chặn, 1 vùng đi được**.
+- Kết quả: **20,0 % ô bị chặn, 1 vùng đi được**.
 
 ## Zone đề xuất (đều nằm trên ô đi được, chừa trống bán kính 200 px)
 | Zone | Tọa độ | Ghi chú |
@@ -75,7 +81,7 @@ GAME-ART-CORE (Claude), 2026-11-29. Làm theo brief bổ sung của anh Do: đ�
 | `npc` × 4 | (1532, 1016), (1918, 1016), (1532, 1243), (1918, 1243) | 4 góc quanh hoa văn quảng trường |
 
 ## Cần anh Do / Luna quyết
-1. **Nhà nhỏ so với nền đất.** Nền vẽ trong khung rộng khoảng 570 px ở khổ mới, nhà 320 chỉ chiếm hơn nửa, quanh nhà còn nhiều sân đất (xem `preview.jpg`). Do khung vẽ nền cho nhà to. Cách xử lý:
+1. ~~Nhà nhỏ so với nền đất~~: **đã xử lý** bằng cỡ nhà theo nền (Luna chốt). Nền vẽ trong khung rộng khoảng 570 px ở khổ mới, nhà 320 chỉ chiếm hơn nửa, quanh nhà còn nhiều sân đất (xem `preview.jpg`). Do khung vẽ nền cho nhà to. Cách xử lý:
    - (a) giữ nguyên, sân đất là sân nhà;
    - (b) mỗi nền đặt thêm đồ trang trí (giếng, thùng, hàng rào, sạp chợ) khi Codex vẽ xong. Các món này đã có trong danh sách việc còn lại của Codex;
    - (c) cho riêng nhà to lên khoảng 420.
@@ -95,3 +101,8 @@ Mỗi vật có:
 - `occlusion`: đa giác vùng che, thế giới.
 
 **Quy tắc mờ:** `fg` mờ 0,35 khi nhân vật có y chân < `anchor.y` và thân nằm trong `occlusion`.
+
+## Cổng (Luna chốt khi gắn link test)
+- **Cổng nam** (`portal_south_gate`) → Thảo Nguyên 1, hoạt động.
+- Hai lối **bắc** và **đông** (sau cầu) giữ khoá bằng viền map. Sẽ mở thành cổng sau khi ghép xong các khung thảo nguyên.
+- Đường mòn phía tây cũng chạm mép trái và cũng đang khoá bằng viền.

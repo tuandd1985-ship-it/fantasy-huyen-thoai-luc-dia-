@@ -30,9 +30,12 @@ def place(asset, ax, ay, disp, oid):
     o['collision'] = [tw(pp) for pp in md['collision']['polygons']]
     o['occlusion'] = [tw(pp) for pp in md.get('occlusion', {}).get('polygons', [])]
     objs.append(o); return o
-for pid, (box, asset, disp) in PADS.items():
-    x0, y0, x1, y1 = box
-    place(asset, (x0 + x1) / 2, y1 - 30, disp, 'house_' + pid)
+# Luna QC 2026-11-29: layout frozen; house display per pad (anchors unchanged)
+HOUSE_DISP = {'P1': 460, 'P2': 460, 'P3': 320, 'P4': 320, 'P5': 440, 'P6': 350}
+FIXED = json.load(open('v2_layout_frozen.json', encoding='utf-8'))['objects']
+for f in FIXED:
+    if f['id'].startswith('house_'):
+        place(f['asset'], f['anchor'][0], f['anchor'][1], HOUSE_DISP[f['id'][6:]], f['id'])
 def raster(polys):
     m = Image.new('L', (W, H), 0); d = ImageDraw.Draw(m)
     for pp in polys: d.polygon([tuple(v) for v in pp], fill=255)
@@ -46,37 +49,25 @@ yy, xx = np.ogrid[:H, :W]
 for (zx, zy) in [ZONES['start'], ZONES['portal_south_gate']] + ZONES['npc']: plaza_keep |= (xx - zx) ** 2 + (yy - zy) ** 2 < 200 ** 2
 bridge_m = np.zeros((H, W), bool); bridge_m[BRIDGE[1]:BRIDGE[3], BRIDGE[0]:BRIDGE[2]] = True
 grass_far = ndi.distance_transform_edt(grass) ; tan_d = ndi.distance_transform_edt(~tan)
-# ---------------- trees (Poisson-ish scatter on grass, canopies off paths/houses/gate)
-kinds = ['tree_oak'] * 4 + ['tree_pine'] * 4 + ['tree_birch'] * 3
-trunks = []
-cands = np.argwhere(grass_far[::8, ::8] > 18) * 8
-rng.shuffle(cands)
-for (y, x) in cands:
-    if len(trunks) >= 60: break
-    if y < 200 or y > H - 20 or x < 40 or x > W - 40: continue
-    if any((x - tx) ** 2 + (y - ty) ** 2 < 240 ** 2 for tx, ty, _ in trunks): continue
-    s = 1.0; disp = 256
-    cx0, cx1, cy0, cy1 = int(x - 0.42 * disp), int(x + 0.42 * disp), int(y - 0.86 * disp), int(y - 0.3 * disp)
-    cx0c, cy0c = max(0, cx0), max(0, cy0)
-    reg = (slice(cy0c, min(H, cy1)), slice(cx0c, min(W, cx1)))
-    if (house_box[reg].any() or gate_corr[reg].any() or plaza_keep[reg].any() or bridge_m[reg].any()): continue
-    if tan[reg].mean() > 0.03 or water[reg].mean() > 0.10 or tan_d[y, x] < 60: continue
-    if house_box[max(0, y - 40):y + 80, max(0, x - 90):x + 90].any(): continue
-    trunks.append((x, y, s))
-trunks.sort(key=lambda t: t[1])
-for i, (x, y, s) in enumerate(trunks):
-    kind = kinds[rng.integers(len(kinds))]
-    place(kind, x, y, 256, 'tree_%02d' % i)
-# rocks: on grass near cliffs / river banks
-rock_near = ndi.binary_dilation(rock | water, iterations=26) & ~ndi.binary_dilation(rock | water, iterations=10) & grass
-rc = np.argwhere(rock_near[::10, ::10]) * 10; rng.shuffle(rc); rocks = []
-for (y, x) in rc:
-    if len(rocks) >= 12: break
-    if any((x - a) ** 2 + (y - b) ** 2 < 160 ** 2 for a, b in rocks + [(t[0], t[1]) for t in trunks]): continue
-    if house_box[max(0, y - 80):y + 20, max(0, x - 70):x + 70].any() or gate_corr[y, x] or bridge_m[max(0, y - 60):y + 60, max(0, x - 120):x + 120].any(): continue
-    if tan_d[y, x] < 50 or plaza_keep[y, x] or tan[max(0, y - 70):y + 10, max(0, x - 70):x + 70].mean() > 0.0: continue
-    rocks.append((x, y))
-for i, (x, y) in enumerate(rocks): place(['rock_01', 'rock_02', 'rock_03'][i % 3], x, y, 128, 'rock_%02d' % i)
+# ---------------- trees / rocks: frozen positions from the QC'd v2 layout
+trunks = [f for f in FIXED if f['asset'].startswith('tree')]; rocks = [f for f in FIXED if f['asset'].startswith('rock')]
+for f in trunks + rocks: place(f['asset'], f['anchor'][0], f['anchor'][1], f['display'][0], f['id'])
+# overlap check: bigger houses vs tree canopies / rocks
+hb = {o['id']: (o['x0'] + 0.06 * o['display'][0], o['y0'] + 0.08 * o['display'][1], o['x0'] + 0.94 * o['display'][0], o['anchor'][1] + 10) for o in objs if o['id'].startswith('house')}
+clash = []
+for o in objs:
+    if o['id'].startswith('house'): continue
+    ax, ay = o['anchor']; w = o['display'][0]
+    ob = (ax - 0.42 * w, ay - 0.86 * w, ax + 0.42 * w, ay) if o['asset'].startswith('tree') else (ax - 0.4 * w, ay - 0.5 * w, ax + 0.4 * w, ay)
+    for hid, h in hb.items():
+        if ob[0] < h[2] and ob[2] > h[0] and ob[1] < h[3] and ob[3] > h[1]: clash.append((hid, o['id']))
+print('house/object overlaps:', clash)
+pad_fit = {}
+for pid, (box, asset, _) in PADS.items():
+    o = [q for q in objs if q['id'] == 'house_' + pid][0]
+    body = [p for p in o['collision'][0]]; xs = [p[0] for p in body]
+    pad_fit[pid] = dict(pad_w=box[2] - box[0], house_disp=o['display'][0], foundation_w=round(max(xs) - min(xs)), foundation_in_pad=bool(min(xs) >= box[0] - 4 and max(xs) <= box[2] + 4), roof_w_over_pad=round(o['display'][0] * 0.94 / (box[2] - box[0]), 2))
+print('pad fit:', pad_fit)
 # ---------------- shadows for houses and rocks (light from upper-left -> shadow falls to lower-right); trees use Codex shadow.png
 def make_shadow(o):
     p = '%s/%s/%s/' % (REPO, CORE, o['folder'])
