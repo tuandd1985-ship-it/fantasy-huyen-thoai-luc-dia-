@@ -96,3 +96,5 @@ Tất cả đều đã kiểm là ô đi được.
 3. Đường mòn phía trên và phía phải (sau cầu) chạy ra mép map. Hiện mép bị chặn 1 ô; nếu muốn làm lối sang map khác thì thêm portal ở đó.
 4. Bóng nhà và đá do em tạo bằng cách chiếu bóng theo hướng sáng trên-trái, alpha 0,33, làm mềm. Cây dùng bóng có sẵn của Codex.
 5. Nền phóng từ ảnh 1290 px nên nét nền hơi mềm hơn nhà và cây (vẽ ở 512 px). Nhìn ở cỡ game vẫn ổn, nhưng nếu soi kỹ thì cần khung gốc độ phân giải cao hơn.
+
+> **ĐÃ THAY bằng `../lang-frame-v2/`** (nền đẹp hơn, map 3864×2576, vật thể giữ cỡ gốc, luật đặt vật chặt hơn). Thư mục này giữ để so sánh.
