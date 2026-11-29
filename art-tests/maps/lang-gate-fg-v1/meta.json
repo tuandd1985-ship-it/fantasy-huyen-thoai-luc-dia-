@@ -1,0 +1,160 @@
+{
+  "map": "lang_khoi_dau",
+  "source": "art-tests/maps-desktop-v2/game/lang_khoi_dau_2800.webp",
+  "world_size": [
+    2800,
+    2800
+  ],
+  "world_size_unchanged": true,
+  "scale": 1,
+  "layers": {
+    "ground": {
+      "file": "lang_khoi_dau_2800_ground.webp",
+      "size": [
+        2800,
+        2800
+      ],
+      "encoding": "webp lossless (exact)",
+      "replaces": "art-tests/maps-desktop-v2/game/lang_khoi_dau_2800.webp",
+      "repaint_zone_bbox": {
+        "x": 1164,
+        "y": 2268,
+        "w": 474,
+        "h": 319
+      },
+      "pixels_repainted": 60422,
+      "pixels_changed_outside_zone": 0,
+      "kept": "the 4 gate bases (ground-contact obstacles) stay painted in the ground"
+    },
+    "gate_fg": {
+      "file": "lang_gate_fg.webp",
+      "x": 1166,
+      "y": 2270,
+      "w": 470,
+      "h": 315,
+      "anchor": "top-left in world px, draw 1:1",
+      "encoding": "webp lossless RGBA, straight alpha",
+      "contains": "whole gate: arch, keystone, 2 pillars, 2 banner poles + banners, bases"
+    }
+  },
+  "obstacles_world_px": {
+    "left_banner_base": [
+      1178,
+      2512,
+      1280,
+      2568
+    ],
+    "left_pillar_base": [
+      1272,
+      2510,
+      1340,
+      2546
+    ],
+    "right_pillar_base": [
+      1465,
+      2510,
+      1525,
+      2545
+    ],
+    "right_banner_base": [
+      1526,
+      2520,
+      1624,
+      2576
+    ]
+  },
+  "collision_fix": {
+    "file": "art-tests/maps-desktop-v2/maps_collision.json",
+    "map": "lang_khoi_dau",
+    "rows_changed": [
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "cols_scope": [
+      42,
+      57
+    ],
+    "rows": {
+      "82": {
+        "old": "0-21,25-29,42-45,55-57,63-69,72,74-75,83-99",
+        "new": "0-21,25-29,63-69,72,74-75,83-99"
+      },
+      "83": {
+        "old": "0-21,24-29,42-45,54-57,62,65-68,82-99",
+        "new": "0-21,24-29,62,65-68,82-99"
+      },
+      "84": {
+        "old": "0-9,13-20,24-30,42-45,51,53-57,61,66,80-83,85,88-99",
+        "new": "0-9,13-20,24-30,61,66,80-83,85,88-99"
+      },
+      "85": {
+        "old": "0-7,14-20,23-33,35-37,43-46,49-57,82,89-99",
+        "new": "0-7,14-20,23-33,35-37,82,89-99"
+      },
+      "86": {
+        "old": "0-6,15-19,23-38,42-48,51-57,71,76,83,88-99",
+        "new": "0-6,15-19,23-38,71,76,83,88-99"
+      },
+      "87": {
+        "old": "0-7,14-18,22-29,32,34-44,46-47,52-58,64-67,77-80,88-99",
+        "new": "0-7,14-18,22-29,32,34-41,58,64-67,77-80,88-99"
+      },
+      "88": {
+        "old": "0-10,16,24-28,36-43,53-59,61,63-68,78-79,87-99",
+        "new": "0-10,16,24-28,36-41,58-59,61,63-68,78-79,87-99"
+      },
+      "89": {
+        "old": "0-10,25-29,32,37-38,41-43,52-55,57-58,61-62,64-67,78-79,86-99",
+        "new": "0-10,25-29,32,37-38,41,45-47,53,58,61-62,64-67,78-79,86-99"
+      },
+      "90": {
+        "old": "0-11,26-32,42,47,52-54,65-66,70,74,79-80,84-99",
+        "new": "0-11,26-32,42-47,52-57,65-66,70,74,79-80,84-99"
+      },
+      "91": {
+        "old": "0-11,20-21,25-33,38,41-42,53,57-58,66,71-75,79-81,83-99",
+        "new": "0-11,20-21,25-33,38,41-45,54-58,66,71-75,79-81,83-99"
+      },
+      "92": {
+        "old": "0-11,15,18-22,26-35,39-42,54,57-60,62-63,65-67,71-76,78-99",
+        "new": "0-11,15,18-22,26-35,39-41,58-60,62-63,65-67,71-76,78-99"
+      }
+    },
+    "walkable_gap_cols": [
+      48,
+      51
+    ],
+    "walkable_regions_after": 1,
+    "blocked_pct_after": 69.9
+  },
+  "draw_rule": {
+    "baseY": 2546,
+    "order": "ground -> (hero if hero.feetY >= baseY) -> gate_fg -> (hero if hero.feetY < baseY handled by Y-sort)",
+    "simple": "Y-sort gate_fg as one sprite with baseY 2546",
+    "fade": {
+      "opacity": 0.35,
+      "when": "hero.feetY < 2546 and hero sprite box overlaps gate_fg box"
+    }
+  },
+  "check": {
+    "fg_over_ground_max_err_inside_gate": 0.0,
+    "fg_edge_mean_err": 27.84
+  },
+  "gate_center_ref": [
+    1389,
+    2476
+  ],
+  "gate_functional_ref": [
+    1389,
+    2531
+  ]
+}
