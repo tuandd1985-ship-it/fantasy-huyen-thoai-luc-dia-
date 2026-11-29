@@ -45,7 +45,27 @@
    }
   ],
   "unassigned_links": [],
-  "note": "portal = trigger point near the path end; landing = where a player arriving from that map appears; no_spawn r 120 around landing"
+  "note": "portal = trigger point near the path end; landing = where a player arriving from that map appears; no_spawn r 120 around landing",
+  "chests": [
+   {
+    "id": "chest_00",
+    "x": 1834,
+    "y": 2254,
+    "r": 48
+   },
+   {
+    "id": "chest_01",
+    "x": 1554,
+    "y": 322,
+    "r": 48
+   },
+   {
+    "id": "chest_02",
+    "x": 574,
+    "y": 1974,
+    "r": 48
+   }
+  ]
  },
  "objects": [
   {
@@ -3599,6 +3619,425 @@
      ]
     ]
    ]
+  }
+ ],
+ "chests": [
+  {
+   "id": "chest_00",
+   "asset": "dig_chest",
+   "anchor": [
+    1834,
+    2254
+   ],
+   "display": [
+    128,
+    128
+   ],
+   "default_state": "hidden",
+   "states": {
+    "hidden": [],
+    "dug": [
+     "dig_decal"
+    ],
+    "buried": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "closed": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "open": [
+     "dig_decal",
+     "lid_open",
+     "body"
+    ]
+   },
+   "parts": {
+    "dig_decal": {
+     "part": "dig_decal",
+     "layer": "decoration",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/dig_decal.png",
+     "x": 1770,
+     "y": 2146,
+     "w": 128,
+     "h": 128,
+     "sortY": null
+    },
+    "body": {
+     "part": "body",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/body.png",
+     "x": 1770,
+     "y": 2146,
+     "w": 128,
+     "h": 128,
+     "sortY": 2254
+    },
+    "lid_closed": {
+     "part": "lid_closed",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_closed.png",
+     "x": 1770,
+     "y": 2146,
+     "w": 128,
+     "h": 128,
+     "sortY": 2254
+    },
+    "lid_open": {
+     "part": "lid_open",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_open.png",
+     "x": 1770,
+     "y": 2146,
+     "w": 128,
+     "h": 128,
+     "sortY": 2254
+    }
+   },
+   "draw_order_in_state": "dig_decal -> body -> lid_closed (closed/buried) | dig_decal -> lid_open -> body (open)",
+   "collision": [
+    [
+     1876.0,
+     2254.0
+    ],
+    [
+     1870.4,
+     2257.0
+    ],
+    [
+     1855.0,
+     2259.2
+    ],
+    [
+     1834.0,
+     2260.0
+    ],
+    [
+     1813.0,
+     2259.2
+    ],
+    [
+     1797.6,
+     2257.0
+    ],
+    [
+     1792.0,
+     2254.0
+    ],
+    [
+     1797.6,
+     2251.0
+    ],
+    [
+     1813.0,
+     2248.8
+    ],
+    [
+     1834.0,
+     2248.0
+    ],
+    [
+     1855.0,
+     2248.8
+    ],
+    [
+     1870.4,
+     2251.0
+    ]
+   ],
+   "collision_states": [
+    "closed",
+    "open"
+   ],
+   "interaction": {
+    "type": "dig-then-open",
+    "radius": 48,
+    "loot": null,
+    "note": "Luna: thời gian đào, phần thưởng, lưu trạng thái"
+   },
+   "walkable_spot": true,
+   "clearance_cells": 2.8
+  },
+  {
+   "id": "chest_01",
+   "asset": "dig_chest",
+   "anchor": [
+    1554,
+    322
+   ],
+   "display": [
+    128,
+    128
+   ],
+   "default_state": "hidden",
+   "states": {
+    "hidden": [],
+    "dug": [
+     "dig_decal"
+    ],
+    "buried": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "closed": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "open": [
+     "dig_decal",
+     "lid_open",
+     "body"
+    ]
+   },
+   "parts": {
+    "dig_decal": {
+     "part": "dig_decal",
+     "layer": "decoration",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/dig_decal.png",
+     "x": 1490,
+     "y": 214,
+     "w": 128,
+     "h": 128,
+     "sortY": null
+    },
+    "body": {
+     "part": "body",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/body.png",
+     "x": 1490,
+     "y": 214,
+     "w": 128,
+     "h": 128,
+     "sortY": 322
+    },
+    "lid_closed": {
+     "part": "lid_closed",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_closed.png",
+     "x": 1490,
+     "y": 214,
+     "w": 128,
+     "h": 128,
+     "sortY": 322
+    },
+    "lid_open": {
+     "part": "lid_open",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_open.png",
+     "x": 1490,
+     "y": 214,
+     "w": 128,
+     "h": 128,
+     "sortY": 322
+    }
+   },
+   "draw_order_in_state": "dig_decal -> body -> lid_closed (closed/buried) | dig_decal -> lid_open -> body (open)",
+   "collision": [
+    [
+     1596.0,
+     322.0
+    ],
+    [
+     1590.4,
+     325.0
+    ],
+    [
+     1575.0,
+     327.2
+    ],
+    [
+     1554.0,
+     328.0
+    ],
+    [
+     1533.0,
+     327.2
+    ],
+    [
+     1517.6,
+     325.0
+    ],
+    [
+     1512.0,
+     322.0
+    ],
+    [
+     1517.6,
+     319.0
+    ],
+    [
+     1533.0,
+     316.8
+    ],
+    [
+     1554.0,
+     316.0
+    ],
+    [
+     1575.0,
+     316.8
+    ],
+    [
+     1590.4,
+     319.0
+    ]
+   ],
+   "collision_states": [
+    "closed",
+    "open"
+   ],
+   "interaction": {
+    "type": "dig-then-open",
+    "radius": 48,
+    "loot": null,
+    "note": "Luna: thời gian đào, phần thưởng, lưu trạng thái"
+   },
+   "walkable_spot": true,
+   "clearance_cells": 2.8
+  },
+  {
+   "id": "chest_02",
+   "asset": "dig_chest",
+   "anchor": [
+    574,
+    1974
+   ],
+   "display": [
+    128,
+    128
+   ],
+   "default_state": "hidden",
+   "states": {
+    "hidden": [],
+    "dug": [
+     "dig_decal"
+    ],
+    "buried": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "closed": [
+     "dig_decal",
+     "body",
+     "lid_closed"
+    ],
+    "open": [
+     "dig_decal",
+     "lid_open",
+     "body"
+    ]
+   },
+   "parts": {
+    "dig_decal": {
+     "part": "dig_decal",
+     "layer": "decoration",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/dig_decal.png",
+     "x": 510,
+     "y": 1866,
+     "w": 128,
+     "h": 128,
+     "sortY": null
+    },
+    "body": {
+     "part": "body",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/body.png",
+     "x": 510,
+     "y": 1866,
+     "w": 128,
+     "h": 128,
+     "sortY": 1974
+    },
+    "lid_closed": {
+     "part": "lid_closed",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_closed.png",
+     "x": 510,
+     "y": 1866,
+     "w": 128,
+     "h": 128,
+     "sortY": 1974
+    },
+    "lid_open": {
+     "part": "lid_open",
+     "layer": "entity",
+     "file": "art-tests/map-asset-core-v1/decorations/dig_chest/lid_open.png",
+     "x": 510,
+     "y": 1866,
+     "w": 128,
+     "h": 128,
+     "sortY": 1974
+    }
+   },
+   "draw_order_in_state": "dig_decal -> body -> lid_closed (closed/buried) | dig_decal -> lid_open -> body (open)",
+   "collision": [
+    [
+     616.0,
+     1974.0
+    ],
+    [
+     610.4,
+     1977.0
+    ],
+    [
+     595.0,
+     1979.2
+    ],
+    [
+     574.0,
+     1980.0
+    ],
+    [
+     553.0,
+     1979.2
+    ],
+    [
+     537.6,
+     1977.0
+    ],
+    [
+     532.0,
+     1974.0
+    ],
+    [
+     537.6,
+     1971.0
+    ],
+    [
+     553.0,
+     1968.8
+    ],
+    [
+     574.0,
+     1968.0
+    ],
+    [
+     595.0,
+     1968.8
+    ],
+    [
+     610.4,
+     1971.0
+    ]
+   ],
+   "collision_states": [
+    "closed",
+    "open"
+   ],
+   "interaction": {
+    "type": "dig-then-open",
+    "radius": 48,
+    "loot": null,
+    "note": "Luna: thời gian đào, phần thưởng, lưu trạng thái"
+   },
+   "walkable_spot": true,
+   "clearance_cells": 2.8
   }
  ]
 }

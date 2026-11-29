@@ -50,3 +50,16 @@ GAME-ART-CORE (Claude), 2026-11-29. Công thức của bản Làng `lang-frame-v
 | `tools/` | `build_map.py` + `configs.json` (chạy `python build_map.py hanglua`), `preview_map.py`, `classes_debug.jpg` (phân loại nền), `build_stats.json` |
 
 **Quy tắc vẽ và mờ:** giống làng. Vẽ nền → mọi lớp `shadow` → Y-sort lớp `entity` cùng nhân vật; lớp `fg` vẽ ngay sau `entity` của chính vật đó, mờ khi chân nhân vật < `anchor.y` và thân nằm trong `occlusion`.
+
+## Rương đào (`objects.json` → `chests`, `zones.chests`)
+- Dùng `map-asset-core-v1/decorations/dig_chest` (cỡ 128). Mặc định `default_state: "hidden"` (chôn, người chơi đào lên).
+- Chỗ đặt: ô đi được có khoảng trống ≥ 2,5 ô, ưu tiên ngách cụt, góc kẹt vách/cây; cách cổng và điểm hạ cánh ≥ 520 px, cách vùng safe ≥ 350 px ngoài bán kính, các rương cách nhau ≥ 900 px; không đè gốc cây/đá.
+- Mỗi rương có `states` (hidden / dug / buried / closed / open → danh sách lớp), `parts` (dig_decal, body, lid_closed, lid_open), `collision` chỉ bật ở trạng thái `closed`/`open` nên **không** ghi vào `collision.json`, `interaction` r = 48.
+- Phần thưởng, thời gian đào, lưu trạng thái: chưa làm (việc của Luna).
+- Ảnh: `chests.jpg` (rương vẽ ở trạng thái đóng, vòng vàng).
+
+| Rương | Tọa độ |
+|---|---|
+| chest_00 | (3374, 1778) |
+| chest_01 | (434, 378) |
+| chest_02 | (3570, 574) |
