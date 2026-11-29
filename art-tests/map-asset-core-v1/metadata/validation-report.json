@@ -1,0 +1,20 @@
+{
+  "logicalAssets": 49,
+  "imageReferencesChecked": 177,
+  "alignedCompositesChecked": 8,
+  "legalEdgePairsChecked": 1152,
+  "pngFilesByFolder": {
+    "ground": 18,
+    "previews": 11,
+    "sources": 14,
+    "water": 124,
+    "vegetation": 12,
+    "rocks": 3,
+    "decorations": 8,
+    "buildings": 15
+  },
+  "pngTotal": 205,
+  "samplePaths": 3,
+  "visualAcceptance": "PENDING owner/Luna",
+  "runtimeQA": false
+}

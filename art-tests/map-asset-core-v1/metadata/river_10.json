@@ -1,0 +1,92 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "river_10",
+  "sizePx": [
+    64,
+    64
+  ],
+  "anchorPx": [
+    0,
+    0
+  ],
+  "displaySizeWorld": [
+    64,
+    64
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "mode": "blocked-water",
+    "polygons": [
+      [
+        [
+          0,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      [
+        [
+          32,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          32
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "polygons": []
+  },
+  "frames": [
+    "water/frames/bank_10_00.png",
+    "water/frames/bank_10_01.png",
+    "water/frames/bank_10_02.png",
+    "water/frames/bank_10_03.png",
+    "water/frames/bank_10_04.png",
+    "water/frames/bank_10_05.png",
+    "water/frames/bank_10_06.png",
+    "water/frames/bank_10_07.png"
+  ],
+  "durationsMs": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "loop": true,
+  "layer": "ground",
+  "wangCorners": {
+    "NW": false,
+    "NE": true,
+    "SE": false,
+    "SW": true
+  },
+  "meaning": "1=water, 0=land; combine matching corners for straight/curved/inner/outer/T river arrangements"
+}

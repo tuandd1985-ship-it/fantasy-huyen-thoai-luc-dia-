@@ -1,0 +1,189 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "wood_bridge",
+  "sizePx": [
+    512,
+    256
+  ],
+  "anchorPx": [
+    256,
+    155
+  ],
+  "displaySizeWorld": [
+    384,
+    192
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "polygons": [
+      [
+        [
+          24,
+          102
+        ],
+        [
+          488,
+          102
+        ],
+        [
+          488,
+          114
+        ],
+        [
+          24,
+          114
+        ]
+      ],
+      [
+        [
+          24,
+          205
+        ],
+        [
+          488,
+          205
+        ],
+        [
+          488,
+          219
+        ],
+        [
+          24,
+          219
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "owners": [
+      "rail_back",
+      "rail_front"
+    ],
+    "polygons": [
+      [
+        [
+          16,
+          48
+        ],
+        [
+          17,
+          42
+        ],
+        [
+          19,
+          36
+        ],
+        [
+          492,
+          36
+        ],
+        [
+          495,
+          42
+        ],
+        [
+          495,
+          102
+        ],
+        [
+          494,
+          108
+        ],
+        [
+          17,
+          108
+        ]
+      ],
+      [
+        [
+          16,
+          144
+        ],
+        [
+          27,
+          138
+        ],
+        [
+          41,
+          138
+        ],
+        [
+          494,
+          144
+        ],
+        [
+          495,
+          156
+        ],
+        [
+          494,
+          210
+        ],
+        [
+          493,
+          216
+        ],
+        [
+          18,
+          216
+        ],
+        [
+          16,
+          204
+        ]
+      ]
+    ]
+  },
+  "layer": "ground",
+  "parts": [
+    {
+      "id": "deck",
+      "image": "water/wood_bridge/deck.png",
+      "layer": "ground",
+      "engineLayer": "ground",
+      "sortY": 0
+    },
+    {
+      "id": "rail_back",
+      "image": "water/wood_bridge/rail_back.png",
+      "layer": "entity",
+      "engineLayer": "sorted",
+      "sortY": -34
+    },
+    {
+      "id": "rail_front",
+      "image": "water/wood_bridge/rail_front.png",
+      "layer": "entity",
+      "engineLayer": "sorted",
+      "sortY": 46
+    }
+  ],
+  "walkableOverride": {
+    "polygons": [
+      [
+        [
+          24,
+          116
+        ],
+        [
+          488,
+          116
+        ],
+        [
+          488,
+          201
+        ],
+        [
+          24,
+          201
+        ]
+      ]
+    ],
+    "priority": "after water, before prop colliders"
+  },
+  "engineCompat": {
+    "note": "Deck image can be ground, rails can use sorted passes. Polygon rails and bridge override need adapter; not wired into game."
+  }
+}

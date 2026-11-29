@@ -1,0 +1,234 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "tree_birch",
+  "sizePx": [
+    512,
+    512
+  ],
+  "anchorPx": [
+    256,
+    464
+  ],
+  "displaySizeWorld": [
+    256,
+    256
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "owner": "trunk",
+    "polygons": [
+      [
+        [
+          322.0,
+          464.0
+        ],
+        [
+          313.16,
+          471.0
+        ],
+        [
+          289.0,
+          476.12
+        ],
+        [
+          256.0,
+          478.0
+        ],
+        [
+          223.0,
+          476.12
+        ],
+        [
+          198.84,
+          471.0
+        ],
+        [
+          190.0,
+          464.0
+        ],
+        [
+          198.84,
+          457.0
+        ],
+        [
+          223.0,
+          451.88
+        ],
+        [
+          256.0,
+          450.0
+        ],
+        [
+          289.0,
+          451.88
+        ],
+        [
+          313.16,
+          457.0
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "owner": "canopy",
+    "polygons": [
+      [
+        [
+          51,
+          246
+        ],
+        [
+          54,
+          192
+        ],
+        [
+          56,
+          186
+        ],
+        [
+          75,
+          138
+        ],
+        [
+          91,
+          120
+        ],
+        [
+          186,
+          36
+        ],
+        [
+          224,
+          24
+        ],
+        [
+          262,
+          18
+        ],
+        [
+          268,
+          18
+        ],
+        [
+          302,
+          24
+        ],
+        [
+          331,
+          30
+        ],
+        [
+          367,
+          54
+        ],
+        [
+          373,
+          60
+        ],
+        [
+          390,
+          78
+        ],
+        [
+          401,
+          90
+        ],
+        [
+          445,
+          156
+        ],
+        [
+          460,
+          204
+        ],
+        [
+          461,
+          210
+        ],
+        [
+          460,
+          234
+        ],
+        [
+          455,
+          252
+        ],
+        [
+          451,
+          258
+        ],
+        [
+          415,
+          294
+        ],
+        [
+          356,
+          318
+        ],
+        [
+          147,
+          318
+        ],
+        [
+          99,
+          306
+        ],
+        [
+          67,
+          294
+        ],
+        [
+          53,
+          276
+        ]
+      ]
+    ],
+    "fadeAlpha": 0.35,
+    "collision": false
+  },
+  "layer": "entity",
+  "parts": [
+    {
+      "id": "shadow",
+      "image": "vegetation/birch/shadow.png",
+      "layer": "shadow",
+      "engineLayer": "ground",
+      "sortY": 0
+    },
+    {
+      "id": "trunk",
+      "image": "vegetation/birch/trunk.png",
+      "layer": "entity",
+      "engineLayer": "sorted",
+      "sortY": 0
+    },
+    {
+      "id": "canopy",
+      "image": "vegetation/birch/canopy.png",
+      "layer": "foreground",
+      "engineLayer": "sorted",
+      "sortY": 0,
+      "sorting": "same group root Y; fade only when occluding an entity"
+    }
+  ],
+  "assemblyReference": "vegetation/birch/assembled.png",
+  "engineCompat": {
+    "displayWidth": 256,
+    "displayHeight": 256,
+    "anchorX": 128,
+    "anchorY": 232,
+    "layer": "sorted",
+    "sortY": 0,
+    "collision": [
+      {
+        "dx": 0,
+        "dy": 0,
+        "rx": 33.0,
+        "ry": 7.0
+      }
+    ],
+    "note": "Ellipse compatible fields; pack manifest, separate shadows, canopy group and polygons need integration adapter."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "edgeMatchingErrors": [],
+  "waterLoopFrames": 8,
+  "waterLoopStepMeanAbsRGB": [
+    6.9035,
+    6.8548,
+    6.8804,
+    6.8647,
+    6.9011,
+    6.8011,
+    6.8009,
+    6.9127
+  ],
+  "loopMethod": "Periodic 64px source translated 8px per frame; frame 8 is exactly frame 0. Edge-normalized each phase.",
+  "sourceImages": 10,
+  "renderer": "standalone previews only; no runtime game changes",
+  "acceptance": "PENDING Luna/owner visual review"
+}

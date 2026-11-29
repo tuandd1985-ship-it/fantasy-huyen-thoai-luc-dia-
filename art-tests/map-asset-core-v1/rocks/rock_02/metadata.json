@@ -1,0 +1,191 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "rock_02",
+  "sizePx": [
+    256,
+    256
+  ],
+  "anchorPx": [
+    128,
+    216
+  ],
+  "displaySizeWorld": [
+    128,
+    128
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "polygons": [
+      [
+        [
+          200.0,
+          216.0
+        ],
+        [
+          190.35,
+          222.0
+        ],
+        [
+          164.0,
+          226.39
+        ],
+        [
+          128.0,
+          228.0
+        ],
+        [
+          92.0,
+          226.39
+        ],
+        [
+          65.65,
+          222.0
+        ],
+        [
+          56.0,
+          216.0
+        ],
+        [
+          65.65,
+          210.0
+        ],
+        [
+          92.0,
+          205.61
+        ],
+        [
+          128.0,
+          204.0
+        ],
+        [
+          164.0,
+          205.61
+        ],
+        [
+          190.35,
+          210.0
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "polygons": [
+      [
+        [
+          40,
+          198
+        ],
+        [
+          48,
+          138
+        ],
+        [
+          52,
+          126
+        ],
+        [
+          67,
+          84
+        ],
+        [
+          70,
+          78
+        ],
+        [
+          96,
+          54
+        ],
+        [
+          108,
+          48
+        ],
+        [
+          124,
+          42
+        ],
+        [
+          146,
+          42
+        ],
+        [
+          152,
+          48
+        ],
+        [
+          196,
+          102
+        ],
+        [
+          200,
+          108
+        ],
+        [
+          203,
+          114
+        ],
+        [
+          205,
+          120
+        ],
+        [
+          215,
+          186
+        ],
+        [
+          214,
+          192
+        ],
+        [
+          208,
+          204
+        ],
+        [
+          199,
+          210
+        ],
+        [
+          183,
+          216
+        ],
+        [
+          135,
+          222
+        ],
+        [
+          109,
+          222
+        ],
+        [
+          49,
+          210
+        ],
+        [
+          44,
+          204
+        ]
+      ]
+    ],
+    "fadeAlpha": 1,
+    "collision": false
+  },
+  "image": "rocks/rock_02/sprite.png",
+  "layer": "entity",
+  "shadow": null,
+  "engineCompat": {
+    "displayWidth": 128,
+    "displayHeight": 128,
+    "anchorX": 64,
+    "anchorY": 108,
+    "layer": "sorted",
+    "collision": [
+      {
+        "dx": 0,
+        "dy": 0,
+        "rx": 36.0,
+        "ry": 6.0
+      }
+    ]
+  }
+}

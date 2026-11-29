@@ -1,0 +1,230 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "tree_oak",
+  "sizePx": [
+    512,
+    512
+  ],
+  "anchorPx": [
+    256,
+    464
+  ],
+  "displaySizeWorld": [
+    256,
+    256
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "owner": "trunk",
+    "polygons": [
+      [
+        [
+          332.0,
+          464.0
+        ],
+        [
+          321.82,
+          472.0
+        ],
+        [
+          294.0,
+          477.86
+        ],
+        [
+          256.0,
+          480.0
+        ],
+        [
+          218.0,
+          477.86
+        ],
+        [
+          190.18,
+          472.0
+        ],
+        [
+          180.0,
+          464.0
+        ],
+        [
+          190.18,
+          456.0
+        ],
+        [
+          218.0,
+          450.14
+        ],
+        [
+          256.0,
+          448.0
+        ],
+        [
+          294.0,
+          450.14
+        ],
+        [
+          321.82,
+          456.0
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "owner": "canopy",
+    "polygons": [
+      [
+        [
+          40,
+          246
+        ],
+        [
+          41,
+          210
+        ],
+        [
+          68,
+          126
+        ],
+        [
+          123,
+          60
+        ],
+        [
+          131,
+          54
+        ],
+        [
+          231,
+          24
+        ],
+        [
+          297,
+          24
+        ],
+        [
+          339,
+          36
+        ],
+        [
+          373,
+          48
+        ],
+        [
+          383,
+          54
+        ],
+        [
+          414,
+          90
+        ],
+        [
+          440,
+          126
+        ],
+        [
+          461,
+          168
+        ],
+        [
+          471,
+          198
+        ],
+        [
+          465,
+          246
+        ],
+        [
+          460,
+          276
+        ],
+        [
+          457,
+          288
+        ],
+        [
+          453,
+          294
+        ],
+        [
+          426,
+          306
+        ],
+        [
+          394,
+          318
+        ],
+        [
+          386,
+          318
+        ],
+        [
+          102,
+          306
+        ],
+        [
+          57,
+          294
+        ],
+        [
+          51,
+          288
+        ],
+        [
+          42,
+          264
+        ],
+        [
+          41,
+          258
+        ]
+      ]
+    ],
+    "fadeAlpha": 0.35,
+    "collision": false
+  },
+  "layer": "entity",
+  "parts": [
+    {
+      "id": "shadow",
+      "image": "vegetation/oak/shadow.png",
+      "layer": "shadow",
+      "engineLayer": "ground",
+      "sortY": 0
+    },
+    {
+      "id": "trunk",
+      "image": "vegetation/oak/trunk.png",
+      "layer": "entity",
+      "engineLayer": "sorted",
+      "sortY": 0
+    },
+    {
+      "id": "canopy",
+      "image": "vegetation/oak/canopy.png",
+      "layer": "foreground",
+      "engineLayer": "sorted",
+      "sortY": 0,
+      "sorting": "same group root Y; fade only when occluding an entity"
+    }
+  ],
+  "assemblyReference": "vegetation/oak/assembled.png",
+  "engineCompat": {
+    "displayWidth": 256,
+    "displayHeight": 256,
+    "anchorX": 128,
+    "anchorY": 232,
+    "layer": "sorted",
+    "sortY": 0,
+    "collision": [
+      {
+        "dx": 0,
+        "dy": 0,
+        "rx": 38.0,
+        "ry": 8.0
+      }
+    ],
+    "note": "Ellipse compatible fields; pack manifest, separate shadows, canopy group and polygons need integration adapter."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "dirt_01",
+  "sizePx": [
+    64,
+    64
+  ],
+  "anchorPx": [
+    0,
+    0
+  ],
+  "displaySizeWorld": [
+    64,
+    64
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "polygons": []
+  },
+  "occlusion": {
+    "polygons": []
+  },
+  "image": "ground/dirt_01.png",
+  "layer": "ground",
+  "repeat": true,
+  "walkable": true
+}

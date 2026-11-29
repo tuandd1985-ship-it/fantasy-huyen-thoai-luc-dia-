@@ -1,0 +1,151 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "blue_stone_house",
+  "sizePx": [
+    512,
+    512
+  ],
+  "anchorPx": [
+    256,
+    448
+  ],
+  "displaySizeWorld": [
+    320,
+    320
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "owner": "foundation",
+    "polygons": [
+      [
+        [
+          120,
+          346
+        ],
+        [
+          392,
+          346
+        ],
+        [
+          414,
+          454
+        ],
+        [
+          98,
+          454
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "owner": "roof",
+    "polygons": [
+      [
+        [
+          32,
+          336
+        ],
+        [
+          33,
+          330
+        ],
+        [
+          63,
+          198
+        ],
+        [
+          70,
+          180
+        ],
+        [
+          76,
+          174
+        ],
+        [
+          241,
+          72
+        ],
+        [
+          273,
+          72
+        ],
+        [
+          439,
+          174
+        ],
+        [
+          448,
+          180
+        ],
+        [
+          452,
+          192
+        ],
+        [
+          477,
+          318
+        ],
+        [
+          479,
+          330
+        ],
+        [
+          479,
+          336
+        ],
+        [
+          476,
+          342
+        ],
+        [
+          470,
+          348
+        ],
+        [
+          444,
+          366
+        ],
+        [
+          69,
+          366
+        ],
+        [
+          37,
+          342
+        ]
+      ]
+    ],
+    "fadeAlpha": 0.35,
+    "collision": false
+  },
+  "layer": "entity",
+  "parts": [
+    {
+      "id": "body",
+      "image": "buildings/blue_stone_house/body.png",
+      "layer": "entity",
+      "engineLayer": "sorted",
+      "sortY": 0
+    },
+    {
+      "id": "roof",
+      "image": "buildings/blue_stone_house/roof.png",
+      "layer": "foreground",
+      "engineLayer": "sorted",
+      "sortY": 0,
+      "sorting": "group foundation Y; roof may fade to reveal rear entity"
+    }
+  ],
+  "doors": {
+    "entrancePx": [
+      256,
+      448
+    ],
+    "interiorGameplay": false
+  },
+  "engineCompat": {
+    "note": "Group sorted anchors supported; foundation polygon and roof fade need integration adapter. No interior gameplay included."
+  }
+}

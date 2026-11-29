@@ -1,0 +1,253 @@
+{
+  "schema": "fantasy.map-core-manifest/1.0",
+  "stage": "pilot-plus-user-requested-chest-and-five-houses",
+  "tileSize": 64,
+  "engineReadCommit": "225bb7adf2f880068eb258306b077913c11c4540",
+  "assets": [
+    {
+      "id": "grass_01",
+      "kind": "ground",
+      "metadata": "metadata/grass_01.json"
+    },
+    {
+      "id": "grass_02",
+      "kind": "ground",
+      "metadata": "metadata/grass_02.json"
+    },
+    {
+      "id": "dirt_01",
+      "kind": "ground",
+      "metadata": "metadata/dirt_01.json"
+    },
+    {
+      "id": "dirt_02",
+      "kind": "ground",
+      "metadata": "metadata/dirt_02.json"
+    },
+    {
+      "id": "grass_dirt_00",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_00.json"
+    },
+    {
+      "id": "grass_dirt_01",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_01.json"
+    },
+    {
+      "id": "grass_dirt_02",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_02.json"
+    },
+    {
+      "id": "grass_dirt_03",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_03.json"
+    },
+    {
+      "id": "grass_dirt_04",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_04.json"
+    },
+    {
+      "id": "grass_dirt_05",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_05.json"
+    },
+    {
+      "id": "grass_dirt_06",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_06.json"
+    },
+    {
+      "id": "grass_dirt_07",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_07.json"
+    },
+    {
+      "id": "grass_dirt_08",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_08.json"
+    },
+    {
+      "id": "grass_dirt_09",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_09.json"
+    },
+    {
+      "id": "grass_dirt_10",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_10.json"
+    },
+    {
+      "id": "grass_dirt_11",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_11.json"
+    },
+    {
+      "id": "grass_dirt_12",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_12.json"
+    },
+    {
+      "id": "grass_dirt_13",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_13.json"
+    },
+    {
+      "id": "grass_dirt_14",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_14.json"
+    },
+    {
+      "id": "grass_dirt_15",
+      "kind": "ground-transition",
+      "metadata": "metadata/grass_dirt_15.json"
+    },
+    {
+      "id": "river_00",
+      "kind": "river-tile",
+      "metadata": "metadata/river_00.json"
+    },
+    {
+      "id": "river_01",
+      "kind": "river-tile",
+      "metadata": "metadata/river_01.json"
+    },
+    {
+      "id": "river_02",
+      "kind": "river-tile",
+      "metadata": "metadata/river_02.json"
+    },
+    {
+      "id": "river_03",
+      "kind": "river-tile",
+      "metadata": "metadata/river_03.json"
+    },
+    {
+      "id": "river_04",
+      "kind": "river-tile",
+      "metadata": "metadata/river_04.json"
+    },
+    {
+      "id": "river_05",
+      "kind": "river-tile",
+      "metadata": "metadata/river_05.json"
+    },
+    {
+      "id": "river_06",
+      "kind": "river-tile",
+      "metadata": "metadata/river_06.json"
+    },
+    {
+      "id": "river_07",
+      "kind": "river-tile",
+      "metadata": "metadata/river_07.json"
+    },
+    {
+      "id": "river_08",
+      "kind": "river-tile",
+      "metadata": "metadata/river_08.json"
+    },
+    {
+      "id": "river_09",
+      "kind": "river-tile",
+      "metadata": "metadata/river_09.json"
+    },
+    {
+      "id": "river_10",
+      "kind": "river-tile",
+      "metadata": "metadata/river_10.json"
+    },
+    {
+      "id": "river_11",
+      "kind": "river-tile",
+      "metadata": "metadata/river_11.json"
+    },
+    {
+      "id": "river_12",
+      "kind": "river-tile",
+      "metadata": "metadata/river_12.json"
+    },
+    {
+      "id": "river_13",
+      "kind": "river-tile",
+      "metadata": "metadata/river_13.json"
+    },
+    {
+      "id": "river_14",
+      "kind": "river-tile",
+      "metadata": "metadata/river_14.json"
+    },
+    {
+      "id": "river_15",
+      "kind": "river-tile",
+      "metadata": "metadata/river_15.json"
+    },
+    {
+      "id": "tree_oak",
+      "kind": "tree",
+      "metadata": "vegetation/oak/metadata.json"
+    },
+    {
+      "id": "tree_pine",
+      "kind": "tree",
+      "metadata": "vegetation/pine/metadata.json"
+    },
+    {
+      "id": "tree_birch",
+      "kind": "tree",
+      "metadata": "vegetation/birch/metadata.json"
+    },
+    {
+      "id": "rock_01",
+      "kind": "rock",
+      "metadata": "rocks/rock_01/metadata.json"
+    },
+    {
+      "id": "rock_02",
+      "kind": "rock",
+      "metadata": "rocks/rock_02/metadata.json"
+    },
+    {
+      "id": "rock_03",
+      "kind": "rock",
+      "metadata": "rocks/rock_03/metadata.json"
+    },
+    {
+      "id": "wood_bridge",
+      "kind": "bridge",
+      "metadata": "water/wood_bridge/metadata.json"
+    },
+    {
+      "id": "dig_chest",
+      "kind": "interactive-prop-art",
+      "metadata": "decorations/dig_chest/metadata.json"
+    },
+    {
+      "id": "thatch_cottage",
+      "kind": "building",
+      "metadata": "buildings/thatch_cottage/metadata.json"
+    },
+    {
+      "id": "red_timber_house",
+      "kind": "building",
+      "metadata": "buildings/red_timber_house/metadata.json"
+    },
+    {
+      "id": "blue_stone_house",
+      "kind": "building",
+      "metadata": "buildings/blue_stone_house/metadata.json"
+    },
+    {
+      "id": "orange_inn",
+      "kind": "building",
+      "metadata": "buildings/orange_inn/metadata.json"
+    },
+    {
+      "id": "wood_hut",
+      "kind": "building",
+      "metadata": "buildings/wood_hut/metadata.json"
+    }
+  ]
+}

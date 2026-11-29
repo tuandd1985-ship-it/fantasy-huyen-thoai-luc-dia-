@@ -1,0 +1,116 @@
+{
+  "samples": [
+    {
+      "id": "village",
+      "objects": 9,
+      "blockedAreaPct": 4.19,
+      "pathFound": true,
+      "routePoints": 85,
+      "spawnSlots": [
+        {
+          "kind": "npc",
+          "x": 260,
+          "y": 340,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "npc",
+          "x": 755,
+          "y": 340,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "npc",
+          "x": 1255,
+          "y": 340,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "npc",
+          "x": 300,
+          "y": 780,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "npc",
+          "x": 1230,
+          "y": 780,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "monster-authoring-slot-not-spawn-rule",
+          "x": 128,
+          "y": 640,
+          "clearForRadius14": true
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "objects": 18,
+      "blockedAreaPct": 0.9,
+      "pathFound": true,
+      "routePoints": 85,
+      "spawnSlots": [
+        {
+          "kind": "npc",
+          "x": 440,
+          "y": 690,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "monster",
+          "x": 450,
+          "y": 520,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "monster",
+          "x": 1100,
+          "y": 680,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "monster",
+          "x": 950,
+          "y": 480,
+          "clearForRadius14": true
+        }
+      ]
+    },
+    {
+      "id": "meadow_river",
+      "objects": 15,
+      "blockedAreaPct": 11.32,
+      "pathFound": true,
+      "routePoints": 85,
+      "spawnSlots": [
+        {
+          "kind": "npc",
+          "x": 440,
+          "y": 690,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "monster",
+          "x": 450,
+          "y": 520,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "monster",
+          "x": 1100,
+          "y": 680,
+          "clearForRadius14": true
+        },
+        {
+          "kind": "monster",
+          "x": 950,
+          "y": 480,
+          "clearForRadius14": true
+        }
+      ]
+    }
+  ],
+  "scope": "Standalone authoring raster checks only; not iPhone, AUTO, projectiles, runtime import or full gameplay QA."
+}

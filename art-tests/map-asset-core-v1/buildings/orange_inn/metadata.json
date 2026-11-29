@@ -1,0 +1,135 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "orange_inn",
+  "sizePx": [
+    512,
+    512
+  ],
+  "anchorPx": [
+    256,
+    448
+  ],
+  "displaySizeWorld": [
+    320,
+    320
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "owner": "foundation",
+    "polygons": [
+      [
+        [
+          120,
+          346
+        ],
+        [
+          392,
+          346
+        ],
+        [
+          414,
+          454
+        ],
+        [
+          98,
+          454
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "owner": "roof",
+    "polygons": [
+      [
+        [
+          32,
+          288
+        ],
+        [
+          63,
+          126
+        ],
+        [
+          69,
+          108
+        ],
+        [
+          81,
+          102
+        ],
+        [
+          238,
+          24
+        ],
+        [
+          272,
+          24
+        ],
+        [
+          446,
+          102
+        ],
+        [
+          452,
+          120
+        ],
+        [
+          479,
+          282
+        ],
+        [
+          478,
+          288
+        ],
+        [
+          474,
+          294
+        ],
+        [
+          442,
+          318
+        ],
+        [
+          70,
+          318
+        ],
+        [
+          34,
+          294
+        ]
+      ]
+    ],
+    "fadeAlpha": 0.35,
+    "collision": false
+  },
+  "layer": "entity",
+  "parts": [
+    {
+      "id": "body",
+      "image": "buildings/orange_inn/body.png",
+      "layer": "entity",
+      "engineLayer": "sorted",
+      "sortY": 0
+    },
+    {
+      "id": "roof",
+      "image": "buildings/orange_inn/roof.png",
+      "layer": "foreground",
+      "engineLayer": "sorted",
+      "sortY": 0,
+      "sorting": "group foundation Y; roof may fade to reveal rear entity"
+    }
+  ],
+  "doors": {
+    "entrancePx": [
+      256,
+      448
+    ],
+    "interiorGameplay": false
+  },
+  "engineCompat": {
+    "note": "Group sorted anchors supported; foundation polygon and roof fade need integration adapter. No interior gameplay included."
+  }
+}

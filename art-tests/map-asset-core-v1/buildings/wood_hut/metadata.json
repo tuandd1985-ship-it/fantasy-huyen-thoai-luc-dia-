@@ -1,0 +1,167 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "wood_hut",
+  "sizePx": [
+    512,
+    512
+  ],
+  "anchorPx": [
+    256,
+    448
+  ],
+  "displaySizeWorld": [
+    320,
+    320
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "owner": "foundation",
+    "polygons": [
+      [
+        [
+          120,
+          346
+        ],
+        [
+          392,
+          346
+        ],
+        [
+          414,
+          454
+        ],
+        [
+          98,
+          454
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "owner": "roof",
+    "polygons": [
+      [
+        [
+          32,
+          330
+        ],
+        [
+          33,
+          324
+        ],
+        [
+          46,
+          264
+        ],
+        [
+          63,
+          210
+        ],
+        [
+          71,
+          192
+        ],
+        [
+          78,
+          186
+        ],
+        [
+          116,
+          156
+        ],
+        [
+          219,
+          78
+        ],
+        [
+          229,
+          72
+        ],
+        [
+          293,
+          72
+        ],
+        [
+          302,
+          78
+        ],
+        [
+          447,
+          186
+        ],
+        [
+          455,
+          204
+        ],
+        [
+          467,
+          258
+        ],
+        [
+          479,
+          318
+        ],
+        [
+          473,
+          330
+        ],
+        [
+          459,
+          342
+        ],
+        [
+          450,
+          348
+        ],
+        [
+          418,
+          366
+        ],
+        [
+          90,
+          366
+        ],
+        [
+          58,
+          348
+        ],
+        [
+          49,
+          342
+        ]
+      ]
+    ],
+    "fadeAlpha": 0.35,
+    "collision": false
+  },
+  "layer": "entity",
+  "parts": [
+    {
+      "id": "body",
+      "image": "buildings/wood_hut/body.png",
+      "layer": "entity",
+      "engineLayer": "sorted",
+      "sortY": 0
+    },
+    {
+      "id": "roof",
+      "image": "buildings/wood_hut/roof.png",
+      "layer": "foreground",
+      "engineLayer": "sorted",
+      "sortY": 0,
+      "sorting": "group foundation Y; roof may fade to reveal rear entity"
+    }
+  ],
+  "doors": {
+    "entrancePx": [
+      256,
+      448
+    ],
+    "interiorGameplay": false
+  },
+  "engineCompat": {
+    "note": "Group sorted anchors supported; foundation polygon and roof fade need integration adapter. No interior gameplay included."
+  }
+}

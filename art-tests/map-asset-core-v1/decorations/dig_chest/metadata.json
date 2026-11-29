@@ -1,0 +1,189 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "dig_chest",
+  "sizePx": [
+    256,
+    256
+  ],
+  "anchorPx": [
+    128,
+    216
+  ],
+  "displaySizeWorld": [
+    128,
+    128
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "polygons": [
+      [
+        [
+          212.0,
+          216.0
+        ],
+        [
+          200.75,
+          222.0
+        ],
+        [
+          170.0,
+          226.39
+        ],
+        [
+          128.0,
+          228.0
+        ],
+        [
+          86.0,
+          226.39
+        ],
+        [
+          55.25,
+          222.0
+        ],
+        [
+          44.0,
+          216.0
+        ],
+        [
+          55.25,
+          210.0
+        ],
+        [
+          86.0,
+          205.61
+        ],
+        [
+          128.0,
+          204.0
+        ],
+        [
+          170.0,
+          205.61
+        ],
+        [
+          200.75,
+          210.0
+        ]
+      ]
+    ],
+    "enabledStates": [
+      "closed",
+      "open"
+    ]
+  },
+  "occlusion": {
+    "polygons": [
+      [
+        [
+          36,
+          174
+        ],
+        [
+          37,
+          168
+        ],
+        [
+          51,
+          126
+        ],
+        [
+          73,
+          120
+        ],
+        [
+          185,
+          120
+        ],
+        [
+          206,
+          126
+        ],
+        [
+          218,
+          168
+        ],
+        [
+          219,
+          174
+        ],
+        [
+          213,
+          216
+        ],
+        [
+          208,
+          222
+        ],
+        [
+          48,
+          222
+        ],
+        [
+          43,
+          216
+        ]
+      ]
+    ],
+    "fadeAlpha": 1
+  },
+  "layer": "entity",
+  "parts": [
+    {
+      "id": "body",
+      "image": "decorations/dig_chest/body.png",
+      "layer": "entity"
+    },
+    {
+      "id": "lid_closed",
+      "image": "decorations/dig_chest/lid_closed.png",
+      "layer": "entity"
+    },
+    {
+      "id": "lid_open",
+      "image": "decorations/dig_chest/lid_open.png",
+      "layer": "entity"
+    },
+    {
+      "id": "dig_decal",
+      "image": "decorations/dig_chest/dig_decal.png",
+      "layer": "decoration"
+    }
+  ],
+  "states": {
+    "hidden": [],
+    "dug": [
+      "dig_decal"
+    ],
+    "buried": [
+      "dig_decal",
+      "body",
+      "lid_closed"
+    ],
+    "closed": [
+      "dig_decal",
+      "body",
+      "lid_closed"
+    ],
+    "open": [
+      "dig_decal",
+      "lid_open",
+      "body"
+    ]
+  },
+  "stateNotes": {
+    "buried": "Reference clips lower portion at ground and offsets chest 50px; engine interaction/animation not implemented."
+  },
+  "interaction": {
+    "type": "dig-then-open",
+    "anchorPx": [
+      128,
+      216
+    ],
+    "radiusWorld": 48,
+    "loot": null,
+    "implementation": "Luna owns digging time, input, rewards and persistence"
+  }
+}

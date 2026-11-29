@@ -1,0 +1,191 @@
+{
+  "schema": "fantasy.map-asset/1.0",
+  "id": "thatch_cottage",
+  "sizePx": [
+    512,
+    512
+  ],
+  "anchorPx": [
+    256,
+    448
+  ],
+  "displaySizeWorld": [
+    320,
+    320
+  ],
+  "units": "asset_px for polygons/anchor; world_px for display and engineCompat",
+  "projection": "orthographic-topdown-2.5D",
+  "lightDirection": "upper-left",
+  "collision": {
+    "owner": "foundation",
+    "polygons": [
+      [
+        [
+          120,
+          346
+        ],
+        [
+          392,
+          346
+        ],
+        [
+          414,
+          454
+        ],
+        [
+          98,
+          454
+        ]
+      ]
+    ]
+  },
+  "occlusion": {
+    "owner": "roof",
+    "polygons": [
+      [
+        [
+          32,
+          294
+        ],
+        [
+          37,
+          264
+        ],
+        [
+          39,
+          258
+        ],
+        [
+          42,
+          252
+        ],
+        [
+          57,
+          228
+        ],
+        [
+          81,
+          198
+        ],
+        [
+          91,
+          186
+        ],
+        [
+          97,
+          180
+        ],
+        [
+          215,
+          78
+        ],
+        [
+          244,
+          72
+        ],
+        [
+          284,
+          72
+        ],
+        [
+          306,
+          78
+        ],
+        [
+          319,
+          90
+        ],
+        [
+          403,
+          168
+        ],
+        [
+          421,
+          186
+        ],
+        [
+          450,
+          222
+        ],
+        [
+          458,
+          234
+        ],
+        [
+          472,
+          258
+        ],
+        [
+          474,
+          264
+        ],
+        [
+          479,
+          294
+        ],
+        [
+          478,
+          300
+        ],
+        [
+          446,
+          336
+        ],
+        [
+          439,
+          342
+        ],
+        [
+          386,
+          366
+        ],
+        [
+          126,
+          366
+        ],
+        [
+          70,
+          342
+        ],
+        [
+          62,
+          336
+        ],
+        [
+          32,
+          300
+        ]
+      ]
+    ],
+    "fadeAlpha": 0.35,
+    "collision": false
+  },
+  "layer": "entity",
+  "parts": [
+    {
+      "id": "body",
+      "image": "buildings/thatch_cottage/body.png",
+      "layer": "entity",
+      "engineLayer": "sorted",
+      "sortY": 0
+    },
+    {
+      "id": "roof",
+      "image": "buildings/thatch_cottage/roof.png",
+      "layer": "foreground",
+      "engineLayer": "sorted",
+      "sortY": 0,
+      "sorting": "group foundation Y; roof may fade to reveal rear entity"
+    }
+  ],
+  "doors": {
+    "entrancePx": [
+      256,
+      448
+    ],
+    "interiorGameplay": false
+  },
+  "engineCompat": {
+    "note": "Group sorted anchors supported; foundation polygon and roof fade need integration adapter. No interior gameplay included."
+  }
+}

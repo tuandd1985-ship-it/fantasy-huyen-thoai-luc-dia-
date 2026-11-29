@@ -1,0 +1,7 @@
+# Handoff — owner can copy this instruction
+
+Luna: review art-tests/map-asset-core-v1 on main. Start at previews/asset-contact.png and previews/sample-maps-overview.png. Five houses have separate roof/body PNGs and shared anchors; three trees have trunk/canopy/shadow. Check art style/scale, transparency, roof registration, footprint clearance and tile repetition. Read MAP_ASSET_SPEC.md and DELIVERY_REPORT.md before approving. This is a pilot plus five houses/chest, not the full catalog.
+
+Claude: use asset-manifest.json and samples/{village,forest,meadow_river}.json as editable assembly references. Keep assets independent; do not turn the sample preview into a fixed background. Use the declared source-pixel anchors and scale polygons into world pixels. Keep the eight water phases synchronized, preserve matching tile corners, group house roofs/tree canopies by foundation Y. Chest state composites are static art; an animation is not supplied. Ask Luna to accept the art before additional animation production.
+
+Muse/Luna integration: current engine lacks the generic manifest importer, polygon collision, grouped roof fade and bridge-over-water override. Implement and test those separately only in the authorized engine task. Samples, PNG states and metadata in this delivery do not change dig rewards, monster strength, gameplay or engine behavior. Validate mobile/AUTO/pathfinding after integration.
