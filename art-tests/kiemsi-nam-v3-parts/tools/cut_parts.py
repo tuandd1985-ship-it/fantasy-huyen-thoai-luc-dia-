@@ -4,8 +4,9 @@ catalog.json (bbox on sheet, size) and contact_<sheet>.jpg with ids."""
 import sys, json, os, numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
-src = {'s1': sys.argv[1], 's2': sys.argv[2]}; OUT = sys.argv[3]; os.makedirs(OUT + '/raw', exist_ok=True)
-cat = {}
+src = dict(a.split('=') for a in sys.argv[1:-1]); OUT = sys.argv[-1]; os.makedirs(OUT + '/raw', exist_ok=True)
+import os.path
+cat = json.load(open(OUT + '/catalog.json')) if os.path.exists(OUT + '/catalog.json') else {}
 for sid, f in src.items():
     a = np.array(Image.open(f).convert('RGBA')); al = a[..., 3].astype(np.float32)
     core = al >= 200

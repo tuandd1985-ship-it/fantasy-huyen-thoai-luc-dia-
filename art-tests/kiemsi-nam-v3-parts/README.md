@@ -18,3 +18,12 @@ GAME-ART-CORE (Claude). Không vẽ mới, không sửa code game.
    - Tấm 1 chỉ có mặt nhìn thẳng (s1_04) và các mảnh tóc. Không có mặt nghiêng, mũ nghiêng chỉ có ở dạng nhìn thẳng.
    - Muốn có rig nghiêng hoàn chỉnh thì cần vẽ thêm **mặt và mũ nhìn nghiêng**.
 3. Rig nhìn trước (tấm 2) ghép đủ được: mũ, mặt, thân, vai, tay 3 đoạn, quần, ống giáp, giày, áo choàng, kiếm.
+
+## Tấm 3 (mảnh nghiêng bổ sung, 2026-11-30)
+- `raw/s3_00..07.png`: mặt trọc nghiêng, tóc mái, tóc gáy, mũ nghiêng, chân, hông + vạt, nắm tay, tay xòe. Ảnh số hiệu: `contact_s3.jpg`.
+- Mảnh sạch, nhưng có 4 điểm cần biết:
+  - Cả tấm nhìn sang **trái**; em lật ngang được.
+  - **Chân là một khối liền** (đùi + gối + ống chân + giày), không gập gối được.
+  - **Tỉ lệ to gấp khoảng 1,8 lần tấm 1**, nên thân, tay, áo choàng nghiêng lấy từ tấm 1 phải phóng to, bị mờ.
+  - Chưa có thân, tay, áo choàng nghiêng cùng cỡ tấm 3.
+- Ghép thử: `test_side_v2.jpg`.
