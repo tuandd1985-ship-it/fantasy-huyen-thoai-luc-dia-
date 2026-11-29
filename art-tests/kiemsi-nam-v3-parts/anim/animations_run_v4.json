@@ -1,0 +1,302 @@
+{
+ "version": "run-v4-side",
+ "rig": "art-tests/kiemsi-nam-v3-parts/rig_side",
+ "cell": [
+  768,
+  640
+ ],
+ "feet_y": 620,
+ "fit_scale": 0.95,
+ "actions": {
+  "run_side": {
+   "file": "kiemsi_nam_v4_run_side_8f.png",
+   "frames": 8,
+   "durations_ms": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "hit_frame": null,
+   "loop": true,
+   "metrics": {
+    "hero_height_cell_px": 575.7,
+    "cell_px_per_world_px": 5.483,
+    "r_foot_range_x_world": 38.3,
+    "r_foot_range_y_world": 13.9,
+    "r_foot_stance_sweep_x_world": 35.3,
+    "r_foot_stance_sweep_y_world": 0.7,
+    "r_foot_max_lift_world": 10.0,
+    "body_bob_pct": 4.62,
+    "stance_frames_r": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "per_frame": [
+    {
+     "pose": {
+      "rot": {
+       "torso": 5,
+       "head": -2,
+       "cape": 14,
+       "leg_r_thigh": -45,
+       "leg_r_shin": 6,
+       "leg_r_foot": 30,
+       "leg_l_thigh": 31,
+       "leg_l_shin": 62,
+       "leg_l_foot": -12,
+       "arm_l_upper": -30,
+       "arm_l_forearm": -30,
+       "arm_r_upper": -3.0,
+       "arm_r_forearm": -28
+      },
+      "off": {}
+     },
+     "stance": "r",
+     "r_foot_cx": 518.4,
+     "r_foot_cy": 598.6,
+     "r_foot_bottom": 620.0,
+     "l_foot_bottom": 583.0,
+     "torso_top": 310.3,
+     "qc": {
+      "edge_alpha_pct": 0.0,
+      "opaque_components": 1,
+      "islands_ge30": 0,
+      "feet_y": 620
+     }
+    },
+    {
+     "pose": {
+      "rot": {
+       "torso": 5,
+       "head": -2,
+       "cape": 18,
+       "leg_r_thigh": -23,
+       "leg_r_shin": 38,
+       "leg_r_foot": -14,
+       "leg_l_thigh": 3,
+       "leg_l_shin": 88,
+       "leg_l_foot": -22,
+       "arm_l_upper": -14,
+       "arm_l_forearm": -30,
+       "arm_r_upper": -7.8,
+       "arm_r_forearm": -28
+      },
+      "off": {}
+     },
+     "stance": "r",
+     "r_foot_cx": 428.6,
+     "r_foot_cy": 595.8,
+     "r_foot_bottom": 620.0,
+     "l_foot_bottom": 568.7,
+     "torso_top": 285.6,
+     "qc": {
+      "edge_alpha_pct": 0.0,
+      "opaque_components": 1,
+      "islands_ge30": 0,
+      "feet_y": 620
+     }
+    },
+    {
+     "pose": {
+      "rot": {
+       "torso": 5,
+       "head": -2,
+       "cape": 22,
+       "leg_r_thigh": 7,
+       "leg_r_shin": 32,
+       "leg_r_foot": -36,
+       "leg_l_thigh": -31,
+       "leg_l_shin": 92,
+       "leg_l_foot": -18,
+       "arm_l_upper": 6,
+       "arm_l_forearm": -30,
+       "arm_r_upper": -13.8,
+       "arm_r_forearm": -28
+      },
+      "off": {}
+     },
+     "stance": "r",
+     "r_foot_cx": 366.0,
+     "r_foot_cy": 595.3,
+     "r_foot_bottom": 620.0,
+     "l_foot_bottom": 595.3,
+     "torso_top": 291.3,
+     "qc": {
+      "edge_alpha_pct": 0.0,
+      "opaque_components": 1,
+      "islands_ge30": 0,
+      "feet_y": 620
+     }
+    },
+    {
+     "pose": {
+      "rot": {
+       "torso": 5,
+       "head": -2,
+       "cape": 18,
+       "leg_r_thigh": 35,
+       "leg_r_shin": 10,
+       "leg_r_foot": -42,
+       "leg_l_thigh": -47,
+       "leg_l_shin": 100,
+       "leg_l_foot": -28,
+       "arm_l_upper": 26,
+       "arm_l_forearm": -30,
+       "arm_r_upper": -19.8,
+       "arm_r_forearm": -28
+      },
+      "off": {}
+     },
+     "stance": "r",
+     "r_foot_cx": 325.1,
+     "r_foot_cy": 594.8,
+     "r_foot_bottom": 620.0,
+     "l_foot_bottom": 596.2,
+     "torso_top": 303.7,
+     "qc": {
+      "edge_alpha_pct": 0.0,
+      "opaque_components": 1,
+      "islands_ge30": 0,
+      "feet_y": 620
+     }
+    },
+    {
+     "pose": {
+      "rot": {
+       "torso": 5,
+       "head": -2,
+       "cape": 14,
+       "leg_l_thigh": -45,
+       "leg_l_shin": 6,
+       "leg_l_foot": 30,
+       "leg_r_thigh": 31,
+       "leg_r_shin": 62,
+       "leg_r_foot": -12,
+       "arm_l_upper": 30,
+       "arm_l_forearm": -30,
+       "arm_r_upper": 3.0,
+       "arm_r_forearm": -28
+      },
+      "off": {}
+     },
+     "stance": "l",
+     "r_foot_cx": 308.5,
+     "r_foot_cy": 537.4,
+     "r_foot_bottom": 579.2,
+     "l_foot_bottom": 620.0,
+     "torso_top": 308.4,
+     "qc": {
+      "edge_alpha_pct": 0.0,
+      "opaque_components": 1,
+      "islands_ge30": 0,
+      "feet_y": 620
+     }
+    },
+    {
+     "pose": {
+      "rot": {
+       "torso": 5,
+       "head": -2,
+       "cape": 18,
+       "leg_l_thigh": -23,
+       "leg_l_shin": 38,
+       "leg_l_foot": -14,
+       "leg_r_thigh": 3,
+       "leg_r_shin": 88,
+       "leg_r_foot": -22,
+       "arm_l_upper": 14,
+       "arm_l_forearm": -30,
+       "arm_r_upper": 7.8,
+       "arm_r_forearm": -28
+      },
+      "off": {}
+     },
+     "stance": "l",
+     "r_foot_cx": 346.0,
+     "r_foot_cy": 522.2,
+     "r_foot_bottom": 564.9,
+     "l_foot_bottom": 620.0,
+     "torso_top": 283.7,
+     "qc": {
+      "edge_alpha_pct": 0.0,
+      "opaque_components": 1,
+      "islands_ge30": 0,
+      "feet_y": 620
+     }
+    },
+    {
+     "pose": {
+      "rot": {
+       "torso": 5,
+       "head": -2,
+       "cape": 22,
+       "leg_l_thigh": 7,
+       "leg_l_shin": 32,
+       "leg_l_foot": -36,
+       "leg_r_thigh": -31,
+       "leg_r_shin": 87,
+       "leg_r_foot": -15,
+       "arm_l_upper": -6,
+       "arm_l_forearm": -30,
+       "arm_r_upper": 13.8,
+       "arm_r_forearm": -28
+      },
+      "off": {}
+     },
+     "stance": "l",
+     "r_foot_cx": 389.7,
+     "r_foot_cy": 555.4,
+     "r_foot_bottom": 595.3,
+     "l_foot_bottom": 620.0,
+     "torso_top": 288.4,
+     "qc": {
+      "edge_alpha_pct": 0.0,
+      "opaque_components": 1,
+      "islands_ge30": 0,
+      "feet_y": 620
+     }
+    },
+    {
+     "pose": {
+      "rot": {
+       "torso": 5,
+       "head": -2,
+       "cape": 18,
+       "leg_l_thigh": 35,
+       "leg_l_shin": 10,
+       "leg_l_foot": -42,
+       "leg_r_thigh": -47,
+       "leg_r_shin": 95,
+       "leg_r_foot": -25,
+       "arm_l_upper": -26,
+       "arm_l_forearm": -30,
+       "arm_r_upper": 19.8,
+       "arm_r_forearm": -28
+      },
+      "off": {}
+     },
+     "stance": "l",
+     "r_foot_cx": 413.0,
+     "r_foot_cy": 562.0,
+     "r_foot_bottom": 596.2,
+     "l_foot_bottom": 620.0,
+     "torso_top": 301.8,
+     "qc": {
+      "edge_alpha_pct": 0.0,
+      "opaque_components": 1,
+      "islands_ge30": 0,
+      "feet_y": 634
+     }
+    }
+   ]
+  }
+ }
+}
