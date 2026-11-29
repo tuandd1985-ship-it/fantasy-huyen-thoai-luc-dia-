@@ -1,0 +1,409 @@
+{
+ "prefix": "goblinArcher",
+ "native": true,
+ "fit_scale": 0.95,
+ "ground_parts": [
+  "leg_l",
+  "leg_r"
+ ],
+ "actions": {
+  "idle": {
+   "loop": true,
+   "frames_ms": [
+    260,
+    260,
+    260,
+    260
+   ],
+   "hit_frame": null,
+   "keys": [
+    {
+     "t": 0,
+     "rot": {
+      "cape": 1.9,
+      "quiver": 1.3
+     },
+     "root": [
+      0,
+      0.0
+     ]
+    },
+    {
+     "t": 260,
+     "rot": {
+      "head": 1.5,
+      "cape": 2.3,
+      "hood": -1.0,
+      "bow": 1.5,
+      "arrow": -2.0,
+      "quiver": 0.8
+     },
+     "root": [
+      0,
+      -1.5
+     ]
+    },
+    {
+     "t": 520,
+     "rot": {
+      "cape": -1.9,
+      "quiver": -1.3
+     },
+     "root": [
+      0,
+      -3.0
+     ]
+    },
+    {
+     "t": 780,
+     "rot": {
+      "head": -1.5,
+      "cape": -2.3,
+      "hood": 1.0,
+      "bow": -1.5,
+      "arrow": 2.0,
+      "quiver": -0.8
+     },
+     "root": [
+      0,
+      -1.5
+     ]
+    },
+    {
+     "t": 1040,
+     "rot": {
+      "cape": 1.9,
+      "quiver": 1.3
+     },
+     "root": [
+      0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "move": {
+   "loop": true,
+   "frames_ms": [
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95
+   ],
+   "hit_frame": null,
+   "keys": [
+    {
+     "t": 0,
+     "rot": {
+      "cape": 4.2
+     },
+     "root": [
+      0,
+      -0.0
+     ]
+    },
+    {
+     "t": 95,
+     "rot": {
+      "torso": -4.2,
+      "head": 2.5,
+      "leg_l": -0.7,
+      "leg_r": 4.2,
+      "arm_r_upper": 3.5,
+      "arm_l_upper": 3.5,
+      "cape": 4.9,
+      "quiver": 2.8,
+      "bow": -2.8,
+      "arrow": 2.8,
+      "hood": -1.4
+     },
+     "root": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "t": 190,
+     "rot": {
+      "torso": -6.0,
+      "head": 3.6,
+      "leg_l": -1.0,
+      "leg_r": 6.0,
+      "arm_r_upper": 5.0,
+      "arm_l_upper": 5.0,
+      "cape": 2.7,
+      "quiver": 4.0,
+      "bow": -4.0,
+      "arrow": 4.0,
+      "hood": -2.0
+     },
+     "root": [
+      0,
+      -5.0
+     ]
+    },
+    {
+     "t": 285,
+     "rot": {
+      "torso": -4.2,
+      "head": 2.5,
+      "leg_l": -0.7,
+      "leg_r": 4.2,
+      "arm_r_upper": 3.5,
+      "arm_l_upper": 3.5,
+      "cape": -1.1,
+      "quiver": 2.8,
+      "bow": -2.8,
+      "arrow": 2.8,
+      "hood": -1.4
+     },
+     "root": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "t": 380,
+     "rot": {
+      "cape": -4.2
+     },
+     "root": [
+      0,
+      -0.0
+     ]
+    },
+    {
+     "t": 475,
+     "rot": {
+      "torso": 4.2,
+      "head": -2.5,
+      "leg_l": -4.2,
+      "leg_r": 0.7,
+      "arm_r_upper": -3.5,
+      "arm_l_upper": -3.5,
+      "cape": -4.9,
+      "quiver": -2.8,
+      "bow": 2.8,
+      "arrow": -2.8,
+      "hood": 1.4
+     },
+     "root": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "t": 570,
+     "rot": {
+      "torso": 6.0,
+      "head": -3.6,
+      "leg_l": -6.0,
+      "leg_r": 1.0,
+      "arm_r_upper": -5.0,
+      "arm_l_upper": -5.0,
+      "cape": -2.7,
+      "quiver": -4.0,
+      "bow": 4.0,
+      "arrow": -4.0,
+      "hood": 2.0
+     },
+     "root": [
+      0,
+      -5.0
+     ]
+    },
+    {
+     "t": 665,
+     "rot": {
+      "torso": 4.2,
+      "head": -2.5,
+      "leg_l": -4.2,
+      "leg_r": 0.7,
+      "arm_r_upper": -3.5,
+      "arm_l_upper": -3.5,
+      "cape": 1.1,
+      "quiver": -2.8,
+      "bow": 2.8,
+      "arrow": -2.8,
+      "hood": 1.4
+     },
+     "root": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "t": 760,
+     "rot": {
+      "cape": 4.2
+     },
+     "root": [
+      0,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "attack": {
+   "loop": false,
+   "frames_ms": [
+    90,
+    110,
+    110,
+    160,
+    70,
+    120,
+    100
+   ],
+   "hit_frame": 4,
+   "keys": [
+    {
+     "t": 0,
+     "rot": {}
+    },
+    {
+     "t": 90,
+     "rot": {
+      "arm_r_upper": 60,
+      "arm_r_forearm": 30,
+      "bow": -90,
+      "head": -3
+     }
+    },
+    {
+     "t": 200,
+     "rot": {
+      "arm_r_upper": 60,
+      "arm_r_forearm": 30,
+      "bow": -90,
+      "head": -3,
+      "arm_l_upper": 50,
+      "arm_l_forearm": 40,
+      "arrow": -20
+     }
+    },
+    {
+     "t": 310,
+     "rot": {
+      "arm_r_upper": 60,
+      "arm_r_forearm": 30,
+      "bow": -90,
+      "head": -4,
+      "arm_l_upper": 70,
+      "arm_l_forearm": 50,
+      "arrow": -30,
+      "cape": 3
+     }
+    },
+    {
+     "t": 470,
+     "rot": {
+      "arm_r_upper": 60,
+      "arm_r_forearm": 30,
+      "bow": -90,
+      "head": -2,
+      "arm_l_upper": 40,
+      "arm_l_forearm": 10,
+      "cape": -3
+     },
+     "z": {
+      "arrow": -1000000000.0
+     }
+    },
+    {
+     "t": 540,
+     "rot": {
+      "arm_r_upper": 30,
+      "arm_r_forearm": 14,
+      "bow": -44,
+      "arm_l_upper": 14
+     },
+     "z": {
+      "arrow": -1000000000.0
+     }
+    },
+    {
+     "t": 660,
+     "rot": {
+      "arm_r_upper": 8,
+      "bow": -10
+     }
+    },
+    {
+     "t": 760,
+     "rot": {}
+    }
+   ],
+   "event_frame": 4
+  },
+  "hurt": {
+   "loop": false,
+   "frames_ms": [
+    80,
+    110,
+    110,
+    100
+   ],
+   "hit_frame": null,
+   "keys": [
+    {
+     "t": 0,
+     "rot": {}
+    },
+    {
+     "t": 80,
+     "rot": {
+      "head": -12,
+      "torso": -5,
+      "arm_r_upper": 12,
+      "arm_l_upper": -12,
+      "cape": 8,
+      "hood": -4
+     },
+     "root": [
+      -14,
+      -4
+     ]
+    },
+    {
+     "t": 190,
+     "rot": {
+      "head": -5.4,
+      "torso": -2.2,
+      "arm_r_upper": 5.4,
+      "arm_l_upper": -5.4,
+      "cape": 3.6,
+      "hood": -1.8
+     },
+     "root": [
+      -7,
+      0
+     ]
+    },
+    {
+     "t": 300,
+     "rot": {
+      "head": -1.8,
+      "torso": -0.8,
+      "arm_r_upper": 1.8,
+      "arm_l_upper": -1.8,
+      "cape": 1.2,
+      "hood": -0.6
+     },
+     "root": [
+      -2,
+      0
+     ]
+    },
+    {
+     "t": 400,
+     "rot": {}
+    }
+   ]
+  }
+ }
+}

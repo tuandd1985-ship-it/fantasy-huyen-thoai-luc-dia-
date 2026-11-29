@@ -1,0 +1,406 @@
+{
+ "prefix": "goblinShaman",
+ "native": true,
+ "fit_scale": 0.95,
+ "ground_parts": [
+  "leg_l",
+  "leg_r"
+ ],
+ "actions": {
+  "idle": {
+   "loop": true,
+   "frames_ms": [
+    300,
+    300,
+    300,
+    300
+   ],
+   "hit_frame": null,
+   "keys": [
+    {
+     "t": 0,
+     "rot": {
+      "cape": 1.9,
+      "collar": 0.6
+     },
+     "root": [
+      0,
+      0.0
+     ]
+    },
+    {
+     "t": 300,
+     "rot": {
+      "head": 1.5,
+      "hat": -1.0,
+      "cape": 2.3,
+      "staff": 1.5,
+      "arm_l_forearm": -4.0,
+      "collar": 1.4
+     },
+     "root": [
+      0,
+      -1.5
+     ]
+    },
+    {
+     "t": 600,
+     "rot": {
+      "cape": -1.9,
+      "collar": -0.6
+     },
+     "root": [
+      0,
+      -3.0
+     ]
+    },
+    {
+     "t": 900,
+     "rot": {
+      "head": -1.5,
+      "hat": 1.0,
+      "cape": -2.3,
+      "staff": -1.5,
+      "arm_l_forearm": 4.0,
+      "collar": -1.4
+     },
+     "root": [
+      0,
+      -1.5
+     ]
+    },
+    {
+     "t": 1200,
+     "rot": {
+      "cape": 1.9,
+      "collar": 0.6
+     },
+     "root": [
+      0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "move": {
+   "loop": true,
+   "frames_ms": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+   ],
+   "hit_frame": null,
+   "keys": [
+    {
+     "t": 0,
+     "rot": {
+      "cape": 3.4,
+      "collar": 1.0
+     },
+     "root": [
+      0,
+      -0.0
+     ]
+    },
+    {
+     "t": 120,
+     "rot": {
+      "torso": -3.5,
+      "head": 2.1,
+      "leg_l": -0.7,
+      "leg_r": 3.5,
+      "arm_r_upper": 2.8,
+      "arm_l_upper": 2.8,
+      "cape": 3.9,
+      "staff": -2.1,
+      "hat": -1.1,
+      "collar": 1.9
+     },
+     "root": [
+      0,
+      -2.8
+     ]
+    },
+    {
+     "t": 240,
+     "rot": {
+      "torso": -5.0,
+      "head": 3.0,
+      "leg_l": -1.0,
+      "leg_r": 5.0,
+      "arm_r_upper": 4.0,
+      "arm_l_upper": 4.0,
+      "cape": 2.2,
+      "staff": -3.0,
+      "hat": -1.5,
+      "collar": 1.8
+     },
+     "root": [
+      0,
+      -4.0
+     ]
+    },
+    {
+     "t": 360,
+     "rot": {
+      "torso": -3.5,
+      "head": 2.1,
+      "leg_l": -0.7,
+      "leg_r": 3.5,
+      "arm_r_upper": 2.8,
+      "arm_l_upper": 2.8,
+      "cape": -0.9,
+      "staff": -2.1,
+      "hat": -1.1,
+      "collar": 0.6
+     },
+     "root": [
+      0,
+      -2.8
+     ]
+    },
+    {
+     "t": 480,
+     "rot": {
+      "cape": -3.4,
+      "collar": -1.0
+     },
+     "root": [
+      0,
+      -0.0
+     ]
+    },
+    {
+     "t": 600,
+     "rot": {
+      "torso": 3.5,
+      "head": -2.1,
+      "leg_l": -3.5,
+      "leg_r": 0.7,
+      "arm_r_upper": -2.8,
+      "arm_l_upper": -2.8,
+      "cape": -3.9,
+      "staff": 2.1,
+      "hat": 1.1,
+      "collar": -1.9
+     },
+     "root": [
+      0,
+      -2.8
+     ]
+    },
+    {
+     "t": 720,
+     "rot": {
+      "torso": 5.0,
+      "head": -3.0,
+      "leg_l": -5.0,
+      "leg_r": 1.0,
+      "arm_r_upper": -4.0,
+      "arm_l_upper": -4.0,
+      "cape": -2.2,
+      "staff": 3.0,
+      "hat": 1.5,
+      "collar": -1.8
+     },
+     "root": [
+      0,
+      -4.0
+     ]
+    },
+    {
+     "t": 840,
+     "rot": {
+      "torso": 3.5,
+      "head": -2.1,
+      "leg_l": -3.5,
+      "leg_r": 0.7,
+      "arm_r_upper": -2.8,
+      "arm_l_upper": -2.8,
+      "cape": 0.9,
+      "staff": 2.1,
+      "hat": 1.1,
+      "collar": -0.6
+     },
+     "root": [
+      0,
+      -2.8
+     ]
+    },
+    {
+     "t": 960,
+     "rot": {
+      "cape": 3.4,
+      "collar": 1.0
+     },
+     "root": [
+      0,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "attack": {
+   "loop": false,
+   "frames_ms": [
+    100,
+    130,
+    140,
+    90,
+    130,
+    120,
+    110
+   ],
+   "hit_frame": 4,
+   "keys": [
+    {
+     "t": 0,
+     "rot": {}
+    },
+    {
+     "t": 100,
+     "rot": {
+      "arm_l_upper": -40,
+      "arm_l_forearm": -35,
+      "head": -2
+     }
+    },
+    {
+     "t": 230,
+     "rot": {
+      "arm_l_upper": -55,
+      "arm_l_forearm": -45,
+      "arm_r_upper": 6,
+      "arm_r_forearm": 3,
+      "staff": 8,
+      "head": -3,
+      "cape": 3
+     }
+    },
+    {
+     "t": 370,
+     "rot": {
+      "arm_l_upper": -58,
+      "arm_l_forearm": -48,
+      "arm_r_upper": 10,
+      "arm_r_forearm": 5,
+      "staff": 12,
+      "torso": -2,
+      "head": -4,
+      "cape": 4
+     }
+    },
+    {
+     "t": 460,
+     "rot": {
+      "arm_l_upper": -30,
+      "arm_l_forearm": -30,
+      "arm_r_upper": 30,
+      "arm_r_forearm": 10,
+      "staff": -70,
+      "torso": 4,
+      "head": 3,
+      "cape": -4
+     }
+    },
+    {
+     "t": 590,
+     "rot": {
+      "arm_l_upper": -20,
+      "arm_l_forearm": -20,
+      "arm_r_upper": 24,
+      "arm_r_forearm": 8,
+      "staff": -54,
+      "torso": 3,
+      "head": 2,
+      "cape": -3
+     }
+    },
+    {
+     "t": 710,
+     "rot": {
+      "arm_r_upper": 8,
+      "arm_r_forearm": 2,
+      "staff": -16,
+      "torso": 1
+     }
+    },
+    {
+     "t": 820,
+     "rot": {}
+    }
+   ],
+   "event_frame": 4
+  },
+  "hurt": {
+   "loop": false,
+   "frames_ms": [
+    80,
+    110,
+    110,
+    100
+   ],
+   "hit_frame": null,
+   "keys": [
+    {
+     "t": 0,
+     "rot": {}
+    },
+    {
+     "t": 80,
+     "rot": {
+      "head": -12,
+      "torso": -5,
+      "arm_r_upper": 10,
+      "arm_l_upper": -12,
+      "cape": 8,
+      "hat": -4
+     },
+     "root": [
+      -14,
+      -4
+     ]
+    },
+    {
+     "t": 190,
+     "rot": {
+      "head": -5.4,
+      "torso": -2.2,
+      "arm_r_upper": 4.5,
+      "arm_l_upper": -5.4,
+      "cape": 3.6,
+      "hat": -1.8
+     },
+     "root": [
+      -7,
+      0
+     ]
+    },
+    {
+     "t": 300,
+     "rot": {
+      "head": -1.8,
+      "torso": -0.8,
+      "arm_r_upper": 1.5,
+      "arm_l_upper": -1.8,
+      "cape": 1.2,
+      "hat": -0.6
+     },
+     "root": [
+      -2,
+      0
+     ]
+    },
+    {
+     "t": 400,
+     "rot": {}
+    }
+   ]
+  }
+ }
+}
