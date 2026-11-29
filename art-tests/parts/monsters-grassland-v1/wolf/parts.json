@@ -1,0 +1,142 @@
+{
+  "canvas": {
+    "width": 768,
+    "height": 640,
+    "baselineY": 620,
+    "origin": "top-left"
+  },
+  "rig": {
+    "sides": "anatomical; humanoid left is viewer-right, right is viewer-left; wolf far legs labelled left and near legs right",
+    "coordinates": "integer pixels on shared 768x640 rest canvas",
+    "composition": "source-over ascending z; every layer at (0,0)",
+    "pivotApplication": "rotate about rest-canvas pivot and propagate parent transforms; attach accessories through parent, not fixed screen coordinates",
+    "bbox": "half-open [left,top,right,bottom]"
+  },
+  "reference": {
+    "file": "reference.png",
+    "assetKey": "k104",
+    "sha256": "71c04a55f7a91ed4c41dc69d88ceb8fc944914a93e74263fab8b692aff087b30",
+    "sourceAssetSHA256": "35490ac29a5f46760b45b2e46e9d3abf9adc073e55f2fe89869bb5cc4d792953",
+    "repositoryRef": "d780433"
+  },
+  "assembled": "assembled.png",
+  "parts": [
+    {
+      "id": "front_l",
+      "file": "front_l.png",
+      "z": 0,
+      "parent": "body",
+      "pivot": {
+        "x": 535,
+        "y": 411
+      },
+      "bbox": [
+        500,
+        370,
+        575,
+        621
+      ]
+    },
+    {
+      "id": "rear_l",
+      "file": "rear_l.png",
+      "z": 1,
+      "parent": "body",
+      "pivot": {
+        "x": 234,
+        "y": 419
+      },
+      "bbox": [
+        200,
+        390,
+        275,
+        621
+      ]
+    },
+    {
+      "id": "tail",
+      "file": "tail.png",
+      "z": 2,
+      "parent": "body",
+      "pivot": {
+        "x": 180,
+        "y": 318
+      },
+      "bbox": [
+        30,
+        280,
+        195,
+        540
+      ]
+    },
+    {
+      "id": "body",
+      "file": "body.png",
+      "z": 3,
+      "parent": null,
+      "pivot": {
+        "x": 330,
+        "y": 360
+      },
+      "bbox": [
+        115,
+        200,
+        575,
+        490
+      ]
+    },
+    {
+      "id": "rear_r",
+      "file": "rear_r.png",
+      "z": 4,
+      "parent": "body",
+      "pivot": {
+        "x": 180,
+        "y": 421
+      },
+      "bbox": [
+        125,
+        385,
+        230,
+        621
+      ]
+    },
+    {
+      "id": "front_r",
+      "file": "front_r.png",
+      "z": 5,
+      "parent": "body",
+      "pivot": {
+        "x": 480,
+        "y": 412
+      },
+      "bbox": [
+        435,
+        375,
+        535,
+        621
+      ]
+    },
+    {
+      "id": "head",
+      "file": "head.png",
+      "z": 6,
+      "parent": "body",
+      "pivot": {
+        "x": 480,
+        "y": 300
+      },
+      "bbox": [
+        405,
+        55,
+        715,
+        375
+      ]
+    }
+  ],
+  "notes": [
+    "Static rest rig only; no animation or runtime changes.",
+    "Humanoid legs are whole limbs; knees are not independently articulated.",
+    "Preserve current identity and palette."
+  ]
+}

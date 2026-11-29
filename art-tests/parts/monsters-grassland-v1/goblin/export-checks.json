@@ -1,0 +1,252 @@
+{
+  "id": "goblin",
+  "partCount": 10,
+  "baseline": {
+    "leg_l": 620,
+    "leg_r": 620
+  },
+  "assemblyMismatchPixels": 0,
+  "maxRGBAChannelDifference": 0,
+  "parts": [
+    {
+      "id": "leg_l",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        425,
+        510,
+        507,
+        621
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 460,
+        "y": 529
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 413,
+        "0": 503,
+        "20": 648
+      }
+    },
+    {
+      "id": "leg_r",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        319,
+        510,
+        401,
+        621
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 360,
+        "y": 529
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 959,
+        "0": 920,
+        "20": 930
+      }
+    },
+    {
+      "id": "torso",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        315,
+        345,
+        505,
+        545
+      ],
+      "binaryAlpha": true
+    },
+    {
+      "id": "arm_l_upper",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        475,
+        367,
+        550,
+        459
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 488,
+        "y": 390
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 271,
+        "0": 181,
+        "20": 141
+      }
+    },
+    {
+      "id": "arm_l_forearm",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        447,
+        435,
+        531,
+        530
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 511,
+        "y": 449
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 495,
+        "0": 436,
+        "20": 375
+      }
+    },
+    {
+      "id": "arm_r_upper",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        267,
+        367,
+        345,
+        459
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 330,
+        "y": 390
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 261,
+        "0": 293,
+        "20": 382
+      }
+    },
+    {
+      "id": "weapon",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        158,
+        310,
+        388,
+        550
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 343,
+        "y": 503
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1698,
+        "0": 1689,
+        "20": 1681
+      }
+    },
+    {
+      "id": "arm_r_forearm",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        300,
+        435,
+        380,
+        530
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 306,
+        "y": 449
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 408,
+        "0": 501,
+        "20": 612
+      }
+    },
+    {
+      "id": "scarf",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        306,
+        350,
+        526,
+        465
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 410,
+        "y": 370
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1921,
+        "0": 1894,
+        "20": 1935
+      }
+    },
+    {
+      "id": "head",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        222,
+        15,
+        582,
+        370
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 405,
+        "y": 355
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1008,
+        "0": 1013,
+        "20": 1047
+      }
+    }
+  ],
+  "artAcceptance": "PENDING Luna review; mechanical self-check is not art approval."
+}

@@ -1,0 +1,238 @@
+{
+  "canvas": {
+    "width": 768,
+    "height": 640,
+    "baselineY": 620,
+    "origin": "top-left"
+  },
+  "rig": {
+    "sides": "anatomical; humanoid left is viewer-right, right is viewer-left; wolf far legs labelled left and near legs right",
+    "coordinates": "integer pixels on shared 768x640 rest canvas",
+    "composition": "source-over ascending z; every layer at (0,0)",
+    "pivotApplication": "rotate about rest-canvas pivot and propagate parent transforms; attach accessories through parent, not fixed screen coordinates",
+    "bbox": "half-open [left,top,right,bottom]"
+  },
+  "reference": {
+    "file": "reference.png",
+    "assetKey": "k105",
+    "sha256": "c5bf2a931330cd567311c2c301b435cb4b3c51303df266c7a36ee44f9e0b618b",
+    "sourceAssetSHA256": "3d55daf0713f2f0db154af46d861bf025f1864fb57dc3cfcfa3c8030eb177acf",
+    "repositoryRef": "d780433"
+  },
+  "assembled": "assembled.png",
+  "parts": [
+    {
+      "id": "quiver",
+      "file": "quiver.png",
+      "z": 0,
+      "parent": "torso",
+      "pivot": {
+        "x": 471,
+        "y": 490
+      },
+      "bbox": [
+        470,
+        355,
+        590,
+        555
+      ]
+    },
+    {
+      "id": "cape",
+      "file": "cape.png",
+      "z": 3,
+      "parent": "torso",
+      "pivot": {
+        "x": 417,
+        "y": 397
+      },
+      "bbox": [
+        300,
+        360,
+        560,
+        530
+      ]
+    },
+    {
+      "id": "leg_l",
+      "file": "leg_l.png",
+      "z": 4,
+      "parent": "torso",
+      "pivot": {
+        "x": 459,
+        "y": 540
+      },
+      "bbox": [
+        430,
+        530,
+        495,
+        621
+      ]
+    },
+    {
+      "id": "leg_r",
+      "file": "leg_r.png",
+      "z": 5,
+      "parent": "torso",
+      "pivot": {
+        "x": 373,
+        "y": 540
+      },
+      "bbox": [
+        340,
+        530,
+        405,
+        621
+      ]
+    },
+    {
+      "id": "torso",
+      "file": "torso.png",
+      "z": 6,
+      "parent": null,
+      "pivot": {
+        "x": 415,
+        "y": 530
+      },
+      "bbox": [
+        330,
+        365,
+        500,
+        555
+      ]
+    },
+    {
+      "id": "hood",
+      "file": "hood.png",
+      "z": 7,
+      "parent": "head",
+      "pivot": {
+        "x": 431,
+        "y": 167
+      },
+      "bbox": [
+        246,
+        70,
+        596,
+        400
+      ]
+    },
+    {
+      "id": "arm_l_upper",
+      "file": "arm_l_upper.png",
+      "z": 1,
+      "parent": "torso",
+      "pivot": {
+        "x": 486,
+        "y": 401
+      },
+      "bbox": [
+        472,
+        385,
+        524,
+        461
+      ]
+    },
+    {
+      "id": "arrow",
+      "file": "arrow.png",
+      "z": 8,
+      "parent": "arm_l_forearm",
+      "pivot": {
+        "x": 530,
+        "y": 509
+      },
+      "bbox": [
+        490,
+        385,
+        560,
+        585
+      ]
+    },
+    {
+      "id": "arm_l_forearm",
+      "file": "arm_l_forearm.png",
+      "z": 9,
+      "parent": "arm_l_upper",
+      "pivot": {
+        "x": 510,
+        "y": 451
+      },
+      "bbox": [
+        490,
+        440,
+        555,
+        530
+      ]
+    },
+    {
+      "id": "arm_r_upper",
+      "file": "arm_r_upper.png",
+      "z": 2,
+      "parent": "torso",
+      "pivot": {
+        "x": 353,
+        "y": 401
+      },
+      "bbox": [
+        318,
+        385,
+        370,
+        461
+      ]
+    },
+    {
+      "id": "bow",
+      "file": "bow.png",
+      "z": 10,
+      "parent": "arm_r_forearm",
+      "pivot": {
+        "x": 312,
+        "y": 473
+      },
+      "bbox": [
+        300,
+        320,
+        380,
+        630
+      ]
+    },
+    {
+      "id": "arm_r_forearm",
+      "file": "arm_r_forearm.png",
+      "z": 11,
+      "parent": "arm_r_upper",
+      "pivot": {
+        "x": 326,
+        "y": 441
+      },
+      "bbox": [
+        285,
+        410,
+        350,
+        500
+      ]
+    },
+    {
+      "id": "head",
+      "file": "head.png",
+      "z": 12,
+      "parent": "torso",
+      "pivot": {
+        "x": 414,
+        "y": 376
+      },
+      "bbox": [
+        272,
+        135,
+        582,
+        390
+      ]
+    }
+  ],
+  "notes": [
+    "Static rest rig only; no animation or runtime changes.",
+    "Humanoid legs are whole limbs; knees are not independently articulated.",
+    "Preserve current identity and palette."
+  ]
+}

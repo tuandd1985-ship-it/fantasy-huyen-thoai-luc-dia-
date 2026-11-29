@@ -1,0 +1,190 @@
+{
+  "canvas": {
+    "width": 768,
+    "height": 640,
+    "baselineY": 620,
+    "origin": "top-left"
+  },
+  "rig": {
+    "sides": "anatomical; humanoid left is viewer-right, right is viewer-left; wolf far legs labelled left and near legs right",
+    "coordinates": "integer pixels on shared 768x640 rest canvas",
+    "composition": "source-over ascending z; every layer at (0,0)",
+    "pivotApplication": "rotate about rest-canvas pivot and propagate parent transforms; attach accessories through parent, not fixed screen coordinates",
+    "bbox": "half-open [left,top,right,bottom]"
+  },
+  "reference": {
+    "file": "reference.png",
+    "assetKey": "k103",
+    "sha256": "2b9aa57bf996a4d068dca507f7d2d702d32909a6bfaf4ecfc386b1f1efc1a394",
+    "sourceAssetSHA256": "7b1bf1c691194eaa8514eea0e7da7da63ec5ce2ddc7cf46268c0ec52f2f11d5e",
+    "repositoryRef": "d780433"
+  },
+  "assembled": "assembled.png",
+  "parts": [
+    {
+      "id": "leg_l",
+      "file": "leg_l.png",
+      "z": 0,
+      "parent": "torso",
+      "pivot": {
+        "x": 460,
+        "y": 529
+      },
+      "bbox": [
+        425,
+        510,
+        507,
+        621
+      ]
+    },
+    {
+      "id": "leg_r",
+      "file": "leg_r.png",
+      "z": 1,
+      "parent": "torso",
+      "pivot": {
+        "x": 360,
+        "y": 529
+      },
+      "bbox": [
+        319,
+        510,
+        401,
+        621
+      ]
+    },
+    {
+      "id": "torso",
+      "file": "torso.png",
+      "z": 2,
+      "parent": null,
+      "pivot": {
+        "x": 410,
+        "y": 520
+      },
+      "bbox": [
+        315,
+        345,
+        505,
+        545
+      ]
+    },
+    {
+      "id": "arm_l_upper",
+      "file": "arm_l_upper.png",
+      "z": 3,
+      "parent": "torso",
+      "pivot": {
+        "x": 488,
+        "y": 390
+      },
+      "bbox": [
+        475,
+        367,
+        550,
+        459
+      ]
+    },
+    {
+      "id": "arm_l_forearm",
+      "file": "arm_l_forearm.png",
+      "z": 5,
+      "parent": "arm_l_upper",
+      "pivot": {
+        "x": 511,
+        "y": 449
+      },
+      "bbox": [
+        447,
+        435,
+        531,
+        530
+      ]
+    },
+    {
+      "id": "arm_r_upper",
+      "file": "arm_r_upper.png",
+      "z": 4,
+      "parent": "torso",
+      "pivot": {
+        "x": 330,
+        "y": 390
+      },
+      "bbox": [
+        267,
+        367,
+        345,
+        459
+      ]
+    },
+    {
+      "id": "weapon",
+      "file": "weapon.png",
+      "z": 6,
+      "parent": "arm_r_forearm",
+      "pivot": {
+        "x": 343,
+        "y": 503
+      },
+      "bbox": [
+        158,
+        310,
+        388,
+        550
+      ]
+    },
+    {
+      "id": "arm_r_forearm",
+      "file": "arm_r_forearm.png",
+      "z": 7,
+      "parent": "arm_r_upper",
+      "pivot": {
+        "x": 306,
+        "y": 449
+      },
+      "bbox": [
+        300,
+        435,
+        380,
+        530
+      ]
+    },
+    {
+      "id": "scarf",
+      "file": "scarf.png",
+      "z": 8,
+      "parent": "torso",
+      "pivot": {
+        "x": 410,
+        "y": 370
+      },
+      "bbox": [
+        306,
+        350,
+        526,
+        465
+      ]
+    },
+    {
+      "id": "head",
+      "file": "head.png",
+      "z": 9,
+      "parent": "torso",
+      "pivot": {
+        "x": 405,
+        "y": 355
+      },
+      "bbox": [
+        222,
+        15,
+        582,
+        370
+      ]
+    }
+  ],
+  "notes": [
+    "Static rest rig only; no animation or runtime changes.",
+    "Humanoid legs are whole limbs; knees are not independently articulated.",
+    "Goblin short sword replaces original club/spear by explicit user approval."
+  ]
+}

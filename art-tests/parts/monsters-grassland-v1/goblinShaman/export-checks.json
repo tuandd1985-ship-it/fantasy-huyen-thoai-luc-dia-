@@ -1,0 +1,302 @@
+{
+  "id": "goblinShaman",
+  "partCount": 12,
+  "baseline": {
+    "leg_l": 620,
+    "leg_r": 620
+  },
+  "assemblyMismatchPixels": 0,
+  "maxRGBAChannelDifference": 0,
+  "parts": [
+    {
+      "id": "hat",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        150,
+        12,
+        690,
+        311
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 423,
+        "y": 152
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1159,
+        "0": 1131,
+        "20": 1124
+      }
+    },
+    {
+      "id": "cape",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        285,
+        410,
+        565,
+        580
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 420,
+        "y": 435
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 1942,
+        "0": 1990,
+        "20": 1927
+      }
+    },
+    {
+      "id": "leg_l",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        435,
+        520,
+        505,
+        621
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 465,
+        "y": 544
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 625,
+        "0": 673,
+        "20": 622
+      }
+    },
+    {
+      "id": "leg_r",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        350,
+        520,
+        420,
+        621
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 394,
+        "y": 542
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 758,
+        "0": 663,
+        "20": 531
+      }
+    },
+    {
+      "id": "torso",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        335,
+        415,
+        505,
+        560
+      ],
+      "binaryAlpha": true
+    },
+    {
+      "id": "arm_l_upper",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        460,
+        430,
+        525,
+        505
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 484,
+        "y": 440
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 472,
+        "0": 352,
+        "20": 255
+      }
+    },
+    {
+      "id": "arm_l_forearm",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        415,
+        480,
+        515,
+        555
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 504,
+        "y": 486
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 590,
+        "0": 496,
+        "20": 403
+      }
+    },
+    {
+      "id": "arm_r_upper",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        335,
+        430,
+        400,
+        505
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 362,
+        "y": 441
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 574,
+        "0": 647,
+        "20": 696
+      }
+    },
+    {
+      "id": "staff",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        245,
+        110,
+        415,
+        610
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 392,
+        "y": 535
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 820,
+        "0": 989,
+        "20": 1153
+      }
+    },
+    {
+      "id": "arm_r_forearm",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        335,
+        480,
+        420,
+        560
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 354,
+        "y": 481
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 173,
+        "0": 318,
+        "20": 474
+      }
+    },
+    {
+      "id": "head",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        255,
+        110,
+        595,
+        430
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 420,
+        "y": 425
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 630,
+        "0": 623,
+        "20": 617
+      }
+    },
+    {
+      "id": "collar",
+      "size": [
+        768,
+        640
+      ],
+      "bbox": [
+        320,
+        410,
+        529,
+        490
+      ],
+      "binaryAlpha": true,
+      "pivot": {
+        "x": 420,
+        "y": 442
+      },
+      "pivotInChild": true,
+      "pivotInParent": true,
+      "overlapPixels": {
+        "-20": 2180,
+        "0": 2209,
+        "20": 2171
+      }
+    }
+  ],
+  "artAcceptance": "PENDING Luna review; mechanical self-check is not art approval."
+}

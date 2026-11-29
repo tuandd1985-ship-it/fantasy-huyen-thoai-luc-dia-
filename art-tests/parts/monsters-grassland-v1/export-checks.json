@@ -1,0 +1,40 @@
+[
+  {
+    "id": "goblin",
+    "partCount": 10,
+    "baseline": {
+      "leg_l": 620,
+      "leg_r": 620
+    },
+    "assemblyMismatchPixels": 0
+  },
+  {
+    "id": "wolf",
+    "partCount": 7,
+    "baseline": {
+      "front_l": 620,
+      "front_r": 620,
+      "rear_l": 620,
+      "rear_r": 620
+    },
+    "assemblyMismatchPixels": 0
+  },
+  {
+    "id": "goblinArcher",
+    "partCount": 13,
+    "baseline": {
+      "leg_l": 620,
+      "leg_r": 620
+    },
+    "assemblyMismatchPixels": 0
+  },
+  {
+    "id": "goblinShaman",
+    "partCount": 12,
+    "baseline": {
+      "leg_l": 620,
+      "leg_r": 620
+    },
+    "assemblyMismatchPixels": 0
+  }
+]
