@@ -1,5 +1,12 @@
 {
  "tree_cluster": {
+  "shadow_max_alpha_last4rows": 0,
+  "shadow_max_alpha_first4cols": 0,
+  "shadow_max_alpha_last4cols": 0,
+  "shadow_rows": [
+   411,
+   505
+  ],
   "sheet": 1,
   "scale": 0.805,
   "trunk_hidden_share": 0.55,
@@ -16,6 +23,13 @@
   "haze_sheet": false
  },
  "tree_pine_bright": {
+  "shadow_max_alpha_last4rows": 0,
+  "shadow_max_alpha_first4cols": 0,
+  "shadow_max_alpha_last4cols": 0,
+  "shadow_rows": [
+   410,
+   504
+  ],
   "sheet": 2,
   "scale": 0.708,
   "trunk_hidden_share": 0.45,
@@ -32,6 +46,13 @@
   "haze_sheet": false
  },
  "tree_bush_wide": {
+  "shadow_max_alpha_last4rows": 0,
+  "shadow_max_alpha_first4cols": 0,
+  "shadow_max_alpha_last4cols": 0,
+  "shadow_rows": [
+   411,
+   504
+  ],
   "sheet": 3,
   "scale": 0.858,
   "trunk_hidden_share": 0.55,
@@ -48,6 +69,13 @@
   "haze_sheet": false
  },
  "tree_round_small": {
+  "shadow_max_alpha_last4rows": 0,
+  "shadow_max_alpha_first4cols": 0,
+  "shadow_max_alpha_last4cols": 0,
+  "shadow_rows": [
+   411,
+   504
+  ],
   "sheet": 4,
   "scale": 0.981,
   "trunk_hidden_share": 0.55,
@@ -64,6 +92,13 @@
   "haze_sheet": true
  },
  "tree_pine_snow": {
+  "shadow_max_alpha_last4rows": 0,
+  "shadow_max_alpha_first4cols": 0,
+  "shadow_max_alpha_last4cols": 0,
+  "shadow_rows": [
+   411,
+   504
+  ],
   "sheet": 5,
   "scale": 0.675,
   "trunk_hidden_share": 0.45,

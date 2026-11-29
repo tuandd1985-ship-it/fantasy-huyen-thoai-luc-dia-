@@ -32,6 +32,9 @@ Mỗi thư mục có `trunk.png`, `canopy.png`, `shadow.png`, `assembled.png` v�
    - **Tấm `tree_round_small` bị phủ một lớp sương trắng bán trong suốt** (527 nghìn px, alpha khoảng 100) bọc cả thân và tán. Em chỉ giữ các pixel đặc có màu, rồi làm lại mép mềm 1 px. Không còn sương, không viền trắng.
    - Màu dưới vùng trong suốt được kéo dài từ mép vật, nên khi engine lọc ảnh không bị quầng sáng.
 3. **Bóng:** 5 tấm có bóng khác màu nhau (tím, đen, xám viền cứng). Em làm lại thành **một kiểu chung**: đốm đen mềm, alpha tối đa 0,26, theo đúng hình bóng gốc.
+   - **Sửa sau QC Luna:** bản đầu bị cắt phẳng ở cạnh dưới canvas, hàng cuối vẫn còn alpha tối đa.
+   - Giờ đốm bóng được dựng ngay trên canvas 512: cao 66 px, tâm ở gốc − 6 px, lệch phải 8 % bề rộng tán, làm mờ σ 6.
+   - Bóng mờ về 0 ở mọi phía, kể cả đáy. Đã kiểm: 4 hàng cuối, 4 cột đầu và 4 cột cuối đều có alpha = 0 ở cả 5 cây.
 4. **Ghép thân với tán:**
    - Tấm của Codex không có điểm khớp giữa thân và tán, nên em tự đặt: tán đè lên **55 % chiều cao thân** (thông: 45 %), căn giữa theo thân, đáy thân tại neo.
    - Cả cây thu về cao khoảng 430 px trên canvas 512, như cây sồi của bộ core.
@@ -44,7 +47,7 @@ Mỗi thư mục có `trunk.png`, `canopy.png`, `shadow.png`, `assembled.png` v�
 - **Vị trí tán so với thân là em tự chọn.** Muốn tán cao hoặc thấp hơn thì sửa `trunk_hidden_share` trong `tools/build_trees.py` rồi chạy lại.
 - Thân `tree_bush_wide` rất thấp nên gần như bị tán che hết, nhìn như bụi lớn. Vật cản chỉ ở gốc nên hero đi sát và đi sau được.
 - Bóng em đặt lệch phải 8 % bề rộng tán, theo hướng sáng trên-trái của bộ core.
-- Chưa đặt vào map Làng: chờ anh Do chốt bản Làng (v1 ×1,3 hay v2). Muốn trộn vào thì chỉ cần thêm id vào danh sách loại cây của script ghép.
+- **Đã dùng làm bộ cây chính của làng** (`../maps/lang-frame-v2/`), gồm 4 cây ôn đới. `tree_pine_snow` để dành cho map băng.
 
 ## Tái lập
 `tools/build_trees.py`: đặt 5 tấm `sheet1..5.png` cạnh script rồi chạy. Tấm gốc đã lưu trong `sources/`.

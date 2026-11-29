@@ -72,7 +72,16 @@ for i, tid in TREES.items():
     trunk_xy = (round(tb_x - P['trunk'].width / 2), round(tb_y - P['trunk'].height))
     trunk_top = trunk_xy[1]
     can_xy = (round(tb_x - P['canopy'].width / 2), round(trunk_top + P['trunk'].height * hidden - P['canopy'].height))
-    sh_xy = (round(tb_x - P['shadow'].width / 2 + 0.08 * P['canopy'].width), round(tb_y - P['shadow'].height / 2 + 4))
+    # shadow (Luna QC: v1 was clipped at the canvas bottom). Rebuild on the canvas: footprint shape squashed into a box that,
+    # with its blur, fades to zero on every side inside the 512 canvas.
+    SIG = 6.0; cy = tb_y - 6; half_h = min(33, (C - 1 - cy) - 3 * SIG - 1)
+    sw_ = min(0.8 * P['canopy'].width, C - 2 * (3 * SIG + 4) - 2 * abs(0.08 * P['canopy'].width)); sh_h = 2 * half_h
+    fp = Image.fromarray((sm[ys.min():ys.max() + 1, xs.min():xs.max() + 1] * 255).astype(np.uint8)).resize((int(sw_), int(sh_h)), Image.LANCZOS)
+    shc = np.zeros((C, C), np.float32); cx = tb_x + 0.08 * P['canopy'].width
+    ox, oy = int(round(cx - sw_ / 2)), int(round(cy - half_h)); shc[oy:oy + fp.height, ox:ox + fp.width] = np.array(fp) / 255.0
+    shc = ndi.gaussian_filter(shc, SIG); shc = shc / shc.max() * 0.26
+    simg = np.zeros((C, C, 4), np.uint8); simg[..., 3] = (shc * 255).round().astype(np.uint8)
+    P['shadow'] = Image.fromarray(simg, 'RGBA'); sh_xy = (0, 0)
     cv_['trunk'].alpha_composite(P['trunk'], trunk_xy); cv_['canopy'].alpha_composite(P['canopy'], can_xy)
     sh_c = Image.new('RGBA', (C, C)); sh_c.paste(P['shadow'], sh_xy); cv_['shadow'] = sh_c
     d = OUT + '/' + tid; os.makedirs(d, exist_ok=True)
@@ -101,7 +110,9 @@ for i, tid in TREES.items():
                     {"id": "canopy", "image": "art-tests/map-asset-trees-v2/%s/canopy.png" % tid, "layer": "foreground", "sortY": 0, "fade": 0.35}],
           "source": "Codex sheet (sources/%s_sheet.png); separated, cleaned and registered by Claude" % tid}
     json.dump(md, open(d + '/metadata.json', 'w'), indent=1)
-    report[tid] = dict(sheet=i, scale=round(s, 3), trunk_hidden_share=hidden, canopy_px=[cw, ch], trunk_px=[tw, th],
+    sa = np.array(cv_['shadow'])[..., 3]
+    report_edge = dict(shadow_max_alpha_last4rows=int(sa[-4:].max()), shadow_max_alpha_first4cols=int(sa[:, :4].max()), shadow_max_alpha_last4cols=int(sa[:, -4:].max()), shadow_rows=[int(np.nonzero(sa.any(1))[0].min()), int(np.nonzero(sa.any(1))[0].max())])
+    report[tid] = dict(**report_edge, sheet=i, scale=round(s, 3), trunk_hidden_share=hidden, canopy_px=[cw, ch], trunk_px=[tw, th],
                        gap_px_between_trunk_canopy=gap, faint_px_removed=int(((a > 0) & (a <= 40)).sum()), haze_sheet=haze)
 json.dump(report, open(OUT + '/build_report.json', 'w'), indent=1)
 print(json.dumps(report, indent=0))

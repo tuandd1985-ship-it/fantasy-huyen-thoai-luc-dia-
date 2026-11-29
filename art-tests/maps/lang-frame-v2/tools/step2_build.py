@@ -60,7 +60,7 @@ SWAP = {'tree_oak': ['tree_cluster', 'tree_round_small'], 'tree_pine': ['tree_pi
 swapped = {}; BROAD = ['tree_cluster', 'tree_round_small', 'tree_bush_wide']; nb = 0
 for i, f in enumerate(sorted(trunks, key=lambda q: q['id'])):
     a = f['asset']
-    if i % 2 == 1 or i % 7 == 3:                     # about half the slots, spread across the map
+    if True:                                          # Luna 2026-11-29: v2 is the village's only tree set (core-v1 trees off-tone)
         if a == 'tree_pine': a = 'tree_pine_bright'
         else: a = BROAD[nb % 3]; nb += 1
         swapped[f['id']] = (f['asset'], a)
