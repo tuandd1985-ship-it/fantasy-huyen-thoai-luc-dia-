@@ -1,0 +1,162 @@
+{
+ "map": "demo_rung",
+ "world": [
+  1400,
+  1008
+ ],
+ "cell": 28,
+ "ground": "ground_demo.png",
+ "place": [
+  {
+   "prop": "cay_soi",
+   "x": 250,
+   "y": 330,
+   "flip": false,
+   "scale": 1
+  },
+  {
+   "prop": "cay_soi",
+   "x": 520,
+   "y": 300,
+   "flip": true,
+   "scale": 0.9
+  },
+  {
+   "prop": "cay_soi",
+   "x": 1180,
+   "y": 360,
+   "flip": false,
+   "scale": 1.1
+  },
+  {
+   "prop": "cay_soi",
+   "x": 260,
+   "y": 860,
+   "flip": true,
+   "scale": 1
+  },
+  {
+   "prop": "cay_soi",
+   "x": 1250,
+   "y": 900,
+   "flip": false,
+   "scale": 0.95
+  },
+  {
+   "prop": "bui_cay",
+   "x": 380,
+   "y": 420,
+   "flip": false,
+   "scale": 1
+  },
+  {
+   "prop": "bui_cay",
+   "x": 1050,
+   "y": 420,
+   "flip": true,
+   "scale": 1
+  },
+  {
+   "prop": "bui_cay",
+   "x": 620,
+   "y": 880,
+   "flip": false,
+   "scale": 1.2
+  },
+  {
+   "prop": "bui_cay",
+   "x": 880,
+   "y": 960,
+   "flip": true,
+   "scale": 1
+  },
+  {
+   "prop": "tang_da_reu",
+   "x": 160,
+   "y": 560,
+   "flip": false,
+   "scale": 1
+  },
+  {
+   "prop": "tang_da_reu",
+   "x": 1290,
+   "y": 600,
+   "flip": true,
+   "scale": 1.2
+  },
+  {
+   "prop": "tang_da_reu",
+   "x": 950,
+   "y": 700,
+   "flip": false,
+   "scale": 0.8
+  },
+  {
+   "prop": "cot_da_co",
+   "x": 560,
+   "y": 620,
+   "flip": false,
+   "scale": 1
+  },
+  {
+   "prop": "cot_da_co",
+   "x": 840,
+   "y": 620,
+   "flip": true,
+   "scale": 1
+  },
+  {
+   "prop": "da_cong",
+   "x": 700,
+   "y": 470,
+   "flip": false,
+   "scale": 1
+  },
+  {
+   "prop": "khom_hoa",
+   "x": 420,
+   "y": 700,
+   "flip": false,
+   "scale": 1
+  },
+  {
+   "prop": "khom_hoa",
+   "x": 1000,
+   "y": 820,
+   "flip": true,
+   "scale": 1
+  },
+  {
+   "prop": "khom_hoa",
+   "x": 700,
+   "y": 780,
+   "flip": false,
+   "scale": 1.2
+  },
+  {
+   "prop": "khom_hoa",
+   "x": 300,
+   "y": 640,
+   "flip": true,
+   "scale": 1
+  }
+ ],
+ "hero_test": {
+  "file": "../../hero-edge-clean/cleaned_png/hero-swordsman-male.png",
+  "h": 96,
+  "feet": [
+   [
+    250,
+    280
+   ],
+   [
+    700,
+    440
+   ],
+   [
+    1250,
+    560
+   ]
+  ]
+ }
+}

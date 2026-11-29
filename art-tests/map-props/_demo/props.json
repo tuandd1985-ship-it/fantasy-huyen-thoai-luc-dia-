@@ -1,0 +1,40 @@
+{
+ "props": [
+  {
+   "id": "cay_soi",
+   "file": "../../rung-xanh-map-sample/props_clean/cay_soi.png",
+   "kind": "cay",
+   "world_h": 250
+  },
+  {
+   "id": "bui_cay",
+   "file": "../../rung-xanh-map-sample/props_clean/bui_cay.png",
+   "kind": "bui",
+   "world_h": 80
+  },
+  {
+   "id": "tang_da_reu",
+   "file": "../../rung-xanh-map-sample/props_clean/tang_da_reu.png",
+   "kind": "da",
+   "world_h": 100
+  },
+  {
+   "id": "cot_da_co",
+   "file": "../../rung-xanh-map-sample/props_clean/cot_da_co.png",
+   "kind": "cot",
+   "world_h": 190
+  },
+  {
+   "id": "da_cong",
+   "file": "../../rung-xanh-map-sample/props_clean/da_cong_dich_chuyen.png",
+   "kind": "khac",
+   "world_h": 210
+  },
+  {
+   "id": "khom_hoa",
+   "file": "../../rung-xanh-map-sample/props_clean/khom_hoa.png",
+   "kind": "hoa",
+   "world_h": 46
+  }
+ ]
+}
