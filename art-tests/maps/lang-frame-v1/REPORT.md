@@ -97,3 +97,5 @@ Mỗi vật có:
 ## 7. Ghi chú
 - **Bản 2 (`../lang-frame-v2/`)** làm theo brief bổ sung trước đó của anh Do: vật thể giữ cỡ gốc 320/256, map 3864 × 2576. Bản đó đi hướng khác bản này (nhà 541). Anh Do và Luna chọn một trong hai. Em giữ cả hai trên repo, chưa xoá.
 - Luna đang QC độc lập bản 2800. Nếu có danh sách sửa vị trí, em sửa thẳng trên bản này: vị trí trong bản này = vị trí bản 2800 × 1,3.
+
+> **PHƯƠNG ÁN DỰ PHÒNG — KHÔNG DÙNG.** Luna chốt 2026-11-29: làng mới dùng `../lang-frame-v2/` (map 3864×2576, nhà/cây cỡ gốc). Bản này giữ trên repo để dự phòng.
