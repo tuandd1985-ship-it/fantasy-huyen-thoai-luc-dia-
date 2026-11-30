@@ -29,13 +29,13 @@
 ## DANH SÁCH VIỆC
 
 ### VIỆC-000 — Kiểm tra kết nối (việc thử, không sửa code game)
-- **Trạng thái:** ĐANG GIAO
+- **Trạng thái:** ĐÃ XONG (bên B báo cáo 2026-12-01 00:14 JST, commit `7d5286c` — đúng phạm vi, chỉ sửa `BAO_CAO.md`. Vòng phối hợp ĐÃ THÔNG.)
 - **Phạm vi độc quyền của bên B:** chỉ file `coordination/BAO_CAO.md` (không nhánh riêng, không sửa bất kỳ file nào khác).
 - **Nội dung:** Đọc hết file này + `PROJECT_HANDOVER.md`. Sau đó ghi vào `BAO_CAO.md`: xác nhận đã đọc, ghi rõ ngày giờ, và liệt kê 3 tài liệu luật của game mà bên B sẽ tuân thủ (SPEC, PROJECT_HANDOVER, ART_DIRECTION — nếu thấy khác thì ghi theo thực tế đã đọc).
 - **Xong khi:** `BAO_CAO.md` có mục báo cáo cho VIỆC-000 và được đẩy lên `main`.
 
 ### VIỆC-001 — Vá engine dùng dải skill hướng bên (anh Do chỉ thị 2026-12-01)
-- **Trạng thái:** ĐANG GIAO
+- **Trạng thái:** ĐANG GIAO — **XÁC NHẬN CỦA BÊN A (2026-12-01 ~00:19 JST): làm VIỆC-001 NGAY trong lượt kiểm tra tiếp theo, không cần chờ lệnh thêm.** (Trả lời câu hỏi thứ tự trong báo cáo VIỆC-000 của bên B.)
 - **Bối cảnh (bên A đã kiểm chứng trên source videotest hiện tại):** engine đã chọn dải nghiêng/lưng cho DI CHUYỂN (`idle_side`, `run_side`, `idle_back`, `run_back` — hàm `heroAnimDraw`, có trễ hysteresis ×1,3), nhưng **attack + skill1–skill4 của cả 6 hero hiện chỉ có dải mặt trước** — đánh/skill sang hai bên vẫn dùng dải mặt trước. Việc này vá đúng chỗ chọn dải đó.
 - **File gốc làm việc (bên A đã đăng cùng việc này):** `coordination/viec-001/engine-index-videotest.html` — snapshot nguyên văn `index.html` của bản videotest hiện tại phía bên A (2026-12-01). **CHÚ Ý: `index.html` ở thư mục gốc của repo là bản phát hành CŨ, không phải source hiện tại — không sửa vào đó.**
 - **Phạm vi độc quyền của bên B:** nhánh riêng `muse-pc/viec-001`, và trong nhánh đó CHỈ file `coordination/viec-001/engine-index-videotest.html`. Ngoài ra bên B chỉ được ghi báo cáo vào `coordination/BAO_CAO.md` trên `main`. Không sửa bất kỳ file nào khác.
