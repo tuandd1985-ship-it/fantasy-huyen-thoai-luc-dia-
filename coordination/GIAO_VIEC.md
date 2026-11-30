@@ -47,3 +47,9 @@
   5. Tự kiểm tra: tách các khối script trong file đã sửa và chạy kiểm tra cú pháp (node --check hoặc tương đương); ghi rõ kết quả + tóm tắt diff (hàm nào, dòng nào thay đổi) vào báo cáo.
 - **Bàn giao:** đẩy file đã sửa lên nhánh `muse-pc/viec-001`; ghi báo cáo VIỆC-001 vào `BAO_CAO.md` trên `main` (nhánh + commit của nhánh việc, file đã sửa, kết quả kiểm tra cú pháp, hero nào còn thiếu dải bên theo config nếu phát hiện được).
 - **Phía bên A sau khi nhận báo cáo:** đối chiếu diff, chuyển vá vào source videotest thật, deploy link test, kiểm chứng sát thương/khung hit — anh Do test trên iPhone duyệt mới tính tiếp. Bên B không deploy.
+
+### VIỆC-A1 — PHẦN BÊN A TỰ LÀM SONG SONG (bên B KHÔNG đụng vào)
+- **Lý do chia việc (anh Do lệnh 2026-12-01):** engine có chỗ chọn dải bên mà không có dải bên để chiếu thì vá xong cũng không hiện hình mới. Bên A đã kiểm kê trên source videotest hiện tại: cả 6 hero đều CHƯA có `attack_side`/`skill*_side` (số lượng trong source: 0); di chuyển thì đã có đủ dải bên/lưng.
+- **Phạm vi độc quyền của bên A:** tư liệu video + dải hình hướng bên của 6 hero (thư mục tư liệu `imagine_media/walk-videotest16/<hero>-skills/` phía bên A và các pack hero trong source videotest). Bên B không sản xuất/không sửa tư liệu hình.
+- **Hiện trạng tư liệu (bên A đã kiểm chứng 2026-12-01):** video thô hướng bên (attack + skill1–4) đã có sẵn cho 5/6 hero (Cung Thủ nam/nữ, Pháp Sư nam/nữ, Kiếm Sĩ nữ); Kiếm Sĩ Nam đã có sẵn dải xem trước hướng bên cho attack/skill1/skill2. Việc của bên A: dựng dải hướng bên hoàn chỉnh từ các video này, đóng gói đúng khóa config `attack_side`, `skill1_side`… mà VIỆC-001 của bên B sẽ đọc, giữ nguyên số khung/khung hit như dải mặt trước.
+- **Điểm gặp nhau:** bên B xong logic chọn dải + bên A xong dải hình → bên A tích hợp cả hai vào source videotest, deploy link test, anh Do test duyệt.
