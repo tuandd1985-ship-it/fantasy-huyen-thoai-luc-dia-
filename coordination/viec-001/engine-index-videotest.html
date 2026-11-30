@@ -4713,6 +4713,25 @@ const Sprites = {
       perFrame: e.perFrame ? true : false,   /* v0.10.26: neo chân theo từng khung (xem heroStripDraw) */
     };
   },
+  /* VIỆC-001 — KẾ THỪA CẤU HÌNH CHO DẢI HƯỚNG BÊN / LƯNG CỦA ĐÒN
+     ĐÁNH / SKILL / TRÚNG ĐÒN: config `<trạng thái>_side` hoặc
+     `<trạng thái>_back` chỉ cần khai `src`; thiếu `dur` / `hit` /
+     `hits` / `perFrame` thì lấy đúng giá trị của dải mặt trước tương
+     ứng — khung hit, thời điểm ra sát thương, hồi chiêu và mọi chỉ số
+     cân bằng giữ nguyên. Khóa không phải dải hướng thì trả nguyên khai
+     báo gốc. */
+  _dirStripDef(def, key) {
+    const m = /^(attack|hurt|skill[1-4])_(side|back)$/.exec(key);
+    if (!m || !def[m[1]]) return def[key];
+    const f = def[m[1]], e = def[key];
+    return {
+      src: e.src,
+      dur: e.dur || f.dur,
+      hit: (e.hit !== undefined) ? e.hit : f.hit,
+      hits: e.hits || f.hits,
+      perFrame: (e.perFrame !== undefined) ? e.perFrame : f.perFrame,
+    };
+  },
   loadSkillAnim() {
     /* v0.10.1: bộ key-pose Kiếm Sĩ Nam (ASSETS.skillAnim) KHÔNG nạp
        nữa — Trảm Kiếm của Kiếm Sĩ Nam đã có dải bộ phận trong
@@ -4747,9 +4766,12 @@ const Sprites = {
     if (!this.partsAnim[hk]) this.partsAnim[hk] = { idle: this._mkStrip(def.idle) };
     const o = this.partsAnim[hk];
     const jobs = [];
-    for (const key of ['run', 'attack', 'hurt', 'skill1', 'skill2', 'skill3', 'skill4', 'idle_side', 'run_side', 'idle_back', 'run_back', 'run_left', 'run_right']) {
+    for (const key of ['run', 'attack', 'hurt', 'skill1', 'skill2', 'skill3', 'skill4', 'idle_side', 'run_side', 'idle_back', 'run_back', 'run_left', 'run_right', 'attack_side', 'skill1_side', 'skill2_side', 'skill3_side', 'skill4_side', 'hurt_side', 'attack_back', 'skill1_back', 'skill2_back', 'skill3_back', 'skill4_back', 'hurt_back']) {
       if (!def[key]) continue;
-      if (!o[key]) o[key] = this._mkStrip(def[key]);
+      /* VIỆC-001: khóa dải hướng (_side / _back) đi qua _dirStripDef
+         để thiếu dur / hit / hits / perFrame thì kế thừa dải mặt trước
+         — _mkStrip không bao giờ nhận dur undefined. */
+      if (!o[key]) o[key] = this._mkStrip(this._dirStripDef(def, key));
       jobs.push(imgReady(o[key].img).catch(() => {}));
     }
     if (ASSETS.anim[hk] && !this.heroAnim[hk]) {
@@ -5062,6 +5084,32 @@ const Sprites = {
     if (h.moving) { const seq = [2, 0, 3, 0]; return seq[Math.floor((h.walkPh || 0) / (Math.PI / 2)) % 4]; }
     return Math.floor(t * 1.25) % 2;
   },
+  /* VIỆC-001 — CHỌN DẢI THEO HƯỚNG CHO ĐÒN ĐÁNH / SKILL / TRÚNG ĐÒN
+     (attack / skill1–skill4 / hurt): hero đang ở chế độ nghiêng
+     (_sideMode, ghi nhớ từ lần chạy gần nhất theo đúng ngưỡng +
+     hysteresis ×1,3 của logic run_side trong heroAnimDraw) thì ưu tiên
+     dải `<trạng thái>_side` nếu config có và ảnh đã tải xong; đang ở
+     chế độ lưng (_backMode) thì ưu tiên `<trạng thái>_back`. Hero nào
+     chưa có dải hướng (config không có khóa `_side` / `_back`) thì trả
+     đúng dải mặt trước như cũ — không bịa src, không tự chế dải.
+     Dải lưng vẽ qua bản sao nông faceS = 1 / turnSq = 0 như quy ước
+     của idle_back / run_back; dải nghiêng vẽ với h nguyên vẹn nên lật
+     theo hướng mặt hiện tại (faceS = face, v0.10.18). Khóa tint trả về
+     khác khóa mặt trước để bản nhuộm đỏ/xanh (cache theo khóa trong
+     _lazyTint) không lấy nhầm canvas của dải mặt trước. Chỉ chọn ẢNH —
+     đồng hồ đòn (skillAnim / atkAnim / hurtAnim) và thời điểm sát
+     thương vẫn tính từ dải mặt trước như cũ, không đổi. */
+  heroDirStrip(PA, h, base) {
+    const front = PA && PA[base];
+    if (!front) return null;
+    if (h._backMode && PA[base + '_back'] && PA[base + '_back'].img && PA[base + '_back'].img.naturalWidth) {
+      return { entry: PA[base + '_back'], key: base + '_back', drawH: Object.assign({}, h, { faceS: 1, turnSq: 0 }) };
+    }
+    if (h._sideMode && PA[base + '_side'] && PA[base + '_side'].img && PA[base + '_side'].img.naturalWidth) {
+      return { entry: PA[base + '_side'], key: base + '_side', drawH: h };
+    }
+    return { entry: front, key: base, drawH: h };
+  },
   /* Vẽ 1 KHUNG của sprite sheet, neo tại chân (0,0), height = chiều cao đích.
      Giữ nguyên hiệu ứng trạng thái như ảnh tĩnh: ngã + mờ khi chết, hạ dần khi
      hồi sinh, chớp đỏ khi trúng đòn, phủ xanh khi trúng độc, lao nhẹ theo hướng
@@ -5081,9 +5129,13 @@ const Sprites = {
     if (PA && !h.dead) {
       const sa = h.skillAnim;
       if (sa) {
-        const se = PA['skill' + (sa.i + 1)];
+        /* VIỆC-001: skill dùng dải hướng bên / lưng khi hero đang ở
+           chế độ đó và config có dải tương ứng, không thì dải mặt
+           trước như cũ (heroDirStrip). */
+        const sd = this.heroDirStrip(PA, h, 'skill' + (sa.i + 1));
+        const se = sd && sd.entry;
         if (se && se.img.naturalWidth && sa.el * 1000 < se.total) {
-          return this.heroStripDraw(ctx, h, height, se, this.stripFrame(se.dur, sa.el * 1000, false), k + '-skill' + (sa.i + 1), this.partsAnimTint);
+          return this.heroStripDraw(ctx, sd.drawH, height, se, this.stripFrame(se.dur, sa.el * 1000, false), k + '-' + sd.key, this.partsAnimTint);
         }
       } else {
         /* v0.10.26 — đòn đang tung (attack) ưu tiên hiển thị hơn dáng
@@ -5092,11 +5144,16 @@ const Sprites = {
            bằng strip hurt; dáng hurt chỉ hiện khi không có attack/skill
            đang chạy. Skill vẫn ưu tiên cao nhất như cũ (nhánh skillAnim
            ở trên không đổi). */
-        if (h.atkAnim && PA.attack && PA.attack.img.naturalWidth && h.atkAnim.el * 1000 < PA.attack.total) {
-          return this.heroStripDraw(ctx, h, height, PA.attack, this.stripFrame(PA.attack.dur, h.atkAnim.el * 1000, false), k + '-attack', this.partsAnimTint);
+        /* VIỆC-001: attack / hurt cũng dùng dải hướng bên / lưng khi
+           hero đang ở chế độ đó và config có dải tương ứng (heroDirStrip);
+           không có thì dải mặt trước như cũ. */
+        const ad = h.atkAnim && this.heroDirStrip(PA, h, 'attack');
+        if (ad && ad.entry.img.naturalWidth && h.atkAnim.el * 1000 < ad.entry.total) {
+          return this.heroStripDraw(ctx, ad.drawH, height, ad.entry, this.stripFrame(ad.entry.dur, h.atkAnim.el * 1000, false), k + '-' + ad.key, this.partsAnimTint);
         }
-        if (h.hurtAnim && PA.hurt && PA.hurt.img.naturalWidth && h.hurtAnim.el * 1000 < PA.hurt.total) {
-          return this.heroStripDraw(ctx, h, height, PA.hurt, this.stripFrame(PA.hurt.dur, h.hurtAnim.el * 1000, false), k + '-hurt', this.partsAnimTint);
+        const hd = h.hurtAnim && this.heroDirStrip(PA, h, 'hurt');
+        if (hd && hd.entry.img.naturalWidth && h.hurtAnim.el * 1000 < hd.entry.total) {
+          return this.heroStripDraw(ctx, hd.drawH, height, hd.entry, this.stripFrame(hd.entry.dur, h.hurtAnim.el * 1000, false), k + '-' + hd.key, this.partsAnimTint);
         }
         let e = h.moving ? PA.run : PA.idle;
         let tintKey = k + (h.moving ? '-run' : '-idle');
