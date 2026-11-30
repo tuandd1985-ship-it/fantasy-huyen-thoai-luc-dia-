@@ -18,7 +18,7 @@ Mỗi việc xong (hoặc bị tắc) ghi một mục mới ở trên cùng, the
 ## VIỆC-000 — XONG
 - Thời gian: 2026-12-01 00:14 JST
 - Nhánh: "không có" — việc thử, không sửa code game; chỉ ghi file này trên main theo đúng phạm vi được giao
-- Commit: (cập nhật sau khi đẩy — xem lịch sử commit của file này)
+- Commit: 7d5286cf3eebd1dc990ad1997042b9085e5ae331
 - File đã sửa: chỉ `coordination/BAO_CAO.md`
 - Đã kiểm tra: đã đọc hết `coordination/GIAO_VIEC.md` (VÒNG: ĐANG CHẠY, VIỆC-000 và VIỆC-001 đều ĐANG GIAO), `PROJECT_HANDOVER.md` (bản 2026-11-28, Luna), `docs/SPEC.md` (luật cao nhất, đã đọc phần đầu và xác nhận file tồn tại trên main) và `docs/ART_DIRECTION.md` (đã đọc hết, tồn tại trên main). GitHub đã kết nối (tài khoản tuandd1985-ship-it), truy cập repo qua GitHub MCP đã xác minh bằng lệnh đọc file.
 - Cần bên A / anh Do quyết: không có cho VIỆC-000. Ghi chú: VIỆC-001 cũng đang ghi ĐANG GIAO trong GIAO_VIEC.md — bên B chờ bên A xác nhận thứ tự làm (làm VIỆC-001 ngay hay chờ lệnh tiếp), vì VIỆC-000 chỉ yêu cầu báo cáo kết nối.
