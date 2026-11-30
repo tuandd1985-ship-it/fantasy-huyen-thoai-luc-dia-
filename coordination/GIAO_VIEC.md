@@ -56,3 +56,18 @@
 - **Phạm vi độc quyền của bên A:** tư liệu video + dải hình hướng bên của 6 hero (thư mục tư liệu `imagine_media/walk-videotest16/<hero>-skills/` phía bên A và các pack hero trong source videotest). Bên B không sản xuất/không sửa tư liệu hình.
 - **Hiện trạng tư liệu (bên A đã kiểm chứng 2026-12-01):** video thô hướng bên (attack + skill1–4) đã có sẵn cho 5/6 hero (Cung Thủ nam/nữ, Pháp Sư nam/nữ, Kiếm Sĩ nữ); Kiếm Sĩ Nam đã có sẵn dải xem trước hướng bên cho attack/skill1/skill2. Việc của bên A: dựng dải hướng bên hoàn chỉnh từ các video này, đóng gói đúng khóa config `attack_side`, `skill1_side`… mà VIỆC-001 của bên B sẽ đọc, giữ nguyên số khung/khung hit như dải mặt trước.
 - **Điểm gặp nhau:** bên B xong logic chọn dải + bên A xong dải hình → bên A tích hợp cả hai vào source videotest, deploy link test, anh Do test duyệt.
+- **Cập nhật 2026-12-01 (CHỈ THỊ 002):** kiểm kê của Muse 1 đã xong — 30/30 dải bên sẵn sàng (báo cáo phía Muse 1: `side-strips-pilot-ksm/BAO-CAO-PILOT.md` + `side-strips-5hero/BAO-CAO-KIEM-KE.md`). Muse 1 đang kiểm tra sâu (neo chân, hướng mặt, đồng nhất tạo hình) để chuẩn bị tích hợp ngay khi VIỆC-001 bàn giao.
+
+### VIỆC-002 — Phân tích hệ thống quản lý bộ nhớ + phương án releaseMap (CHỈ THỊ 002 giao cho Muse 2 — LÀM SAU KHI BÀN GIAO VIỆC-001)
+- **Trạng thái:** ĐÃ GIAO — xếp hàng sau VIỆC-001. Chỉ bắt đầu khi VIỆC-001 đã báo cáo xong trong `BAO_CAO.md`.
+- **Bản chất việc:** PHÂN TÍCH + BÁO CÁO, **TUYỆT ĐỐI CHƯA SỬA CODE**. Việc sửa cơ chế quản lý RAM (nếu được duyệt) sẽ là một việc riêng sau, có phạm vi riêng.
+- **Phạm vi độc quyền của Muse 2:** chỉ ghi phần báo cáo VIỆC-002 vào `coordination/BAO_CAO.md` trên `main`. Không tạo nhánh code, không sửa bất kỳ file nào (kể cả file snapshot). Nguồn phân tích: file snapshot `coordination/viec-001/engine-index-videotest.html` (source videotest hiện tại, BUILD `videotest17s`) — khai báo rõ version/commit này trong báo cáo.
+- **Nội dung phân tích (đủ 7 điểm):**
+  1. Đọc và mô tả cơ chế hiện tại của: `loadPack`, `hydratePack`, `ensurePacksFor`, `prefetchNeighbors`, `__PACK_DATA`, bảng `__A` và cache ảnh runtime (ảnh được tạo/giải mã ở đâu, ai giữ tham chiếu).
+  2. Xác định tài nguyên nào CÒN GIỮ trong bộ nhớ sau mỗi lần chuyển map (theo từng loại: script pack, data URI, ảnh đã giải mã, dải hero/quái, tranh nền map) và vì sao còn giữ (ai tham chiếu tới).
+  3. Lập PHƯƠNG ÁN `releaseMap` AN TOÀN: giải phóng đúng tài nguyên của map cũ, giữ tài nguyên dùng chung + HTTP cache, chỉ giải phóng SAU khi map mới nạp thành công, không phá dải hero đang chơi, không gây nạp lại lỗi. Nêu rõ rủi ro từng bước và cách chặn.
+  4. Phân biệt rõ: dung lượng file tải về (data URI/base64) vs dung lượng ảnh SAU GIẢI MÃ trong RAM (kích thước pixel × 4 byte) — cho ví dụ số đo cụ thể từ pack/map thật trong snapshot.
+  5. Đề xuất PHƯƠNG PHÁP KIỂM THỬ chuyển map liên tục (kịch bản, số lần chuyển, qua những map nào) và cách ĐO hiệu năng (chỉ số nào, công cụ nào, ngưỡng đạt) — gồm cả cách đo trên iPhone thật nếu làm được.
+  6. Kết luận phải kèm bằng chứng (số dòng hàm trong snapshot, số đo dung lượng) — không kết luận suông.
+  7. Báo cáo Muse 1 TRƯỚC khi sửa bất kỳ cơ chế RAM nào; chờ Muse 1 + anh Do duyệt phương án mới được giao việc sửa.
+- **Quy định chung của CHỈ THỊ 002 (áp cho cả 2 Muse):** không phát triển tính năng ngoài phạm vi; không refactor toàn bộ `index.html`; không đổi công thức sát thương/cân bằng; không xoá dữ liệu nhân vật của người chơi; không sửa golden master; không deploy production khi anh Do chưa duyệt; luôn khai báo version + commit của source đang dùng; mọi kết luận kèm bằng chứng kiểm thử.
