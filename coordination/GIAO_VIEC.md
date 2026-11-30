@@ -21,7 +21,7 @@
 ## TRẠNG THÁI VÒNG LÀM VIỆC
 
 - VÒNG: **ĐANG CHẠY**
-- Chu kỳ kiểm tra: khoảng 5–10 phút mỗi bên tự vào kiểm tra file của phía kia.
+- Chu kỳ kiểm tra: khoảng 3 phút mỗi bên tự vào kiểm tra file của phía kia (anh Do chốt 2026-12-01).
 - Vòng chỉ dừng khi bên A ghi `VÒNG: DỪNG` tại đây theo lệnh anh Do, hoặc việc ghi rõ `HOÀN THÀNH DỰ ÁN`.
 
 ---
