@@ -34,4 +34,16 @@
 - **Nội dung:** Đọc hết file này + `PROJECT_HANDOVER.md`. Sau đó ghi vào `BAO_CAO.md`: xác nhận đã đọc, ghi rõ ngày giờ, và liệt kê 3 tài liệu luật của game mà bên B sẽ tuân thủ (SPEC, PROJECT_HANDOVER, ART_DIRECTION — nếu thấy khác thì ghi theo thực tế đã đọc).
 - **Xong khi:** `BAO_CAO.md` có mục báo cáo cho VIỆC-000 và được đẩy lên `main`.
 
-_(Chưa có việc code thật — anh Do sẽ ra chỉ thị, bên A phân công tiếp tại file này.)_
+### VIỆC-001 — Vá engine dùng dải skill hướng bên (anh Do chỉ thị 2026-12-01)
+- **Trạng thái:** ĐANG GIAO
+- **Bối cảnh (bên A đã kiểm chứng trên source videotest hiện tại):** engine đã chọn dải nghiêng/lưng cho DI CHUYỂN (`idle_side`, `run_side`, `idle_back`, `run_back` — hàm `heroAnimDraw`, có trễ hysteresis ×1,3), nhưng **attack + skill1–skill4 của cả 6 hero hiện chỉ có dải mặt trước** — đánh/skill sang hai bên vẫn dùng dải mặt trước. Việc này vá đúng chỗ chọn dải đó.
+- **File gốc làm việc (bên A đã đăng cùng việc này):** `coordination/viec-001/engine-index-videotest.html` — snapshot nguyên văn `index.html` của bản videotest hiện tại phía bên A (2026-12-01). **CHÚ Ý: `index.html` ở thư mục gốc của repo là bản phát hành CŨ, không phải source hiện tại — không sửa vào đó.**
+- **Phạm vi độc quyền của bên B:** nhánh riêng `muse-pc/viec-001`, và trong nhánh đó CHỈ file `coordination/viec-001/engine-index-videotest.html`. Ngoài ra bên B chỉ được ghi báo cáo vào `coordination/BAO_CAO.md` trên `main`. Không sửa bất kỳ file nào khác.
+- **Nội dung vá (chỉ logic chọn dải, trong file snapshot):**
+  1. Khi hero đang hướng NGANG chiếm ưu thế (dùng đúng ngưỡng + hysteresis như logic chọn `run_side` hiện có trong `heroAnimDraw`), đòn `attack` và `skill1`–`skill4` phải ưu tiên dải hướng bên nếu config có: khóa tùy chọn `attack_side`, `skill1_side`, `skill2_side`, `skill3_side`, `skill4_side` (và `hurt_side` nếu có).
+  2. Hero nào CHƯA có dải bên (config không có khóa `_side`) thì giữ nguyên hành vi hiện tại (dải mặt trước + lật gương như hiện nay) — không bịa `src`, không tự chế dải.
+  3. Nếu config `_side` thiếu `dur`/`hit` thì kế thừa từ config mặt trước tương ứng. **Không đổi khung hit, thời điểm ra sát thương, hồi chiêu, `perFrame` hay bất kỳ chỉ số cân bằng nào.**
+  4. Hướng LƯNG: giữ nguyên như hiện tại (chưa có dải đánh lưng), trừ khi config có khóa `_back` tương ứng.
+  5. Tự kiểm tra: tách các khối script trong file đã sửa và chạy kiểm tra cú pháp (node --check hoặc tương đương); ghi rõ kết quả + tóm tắt diff (hàm nào, dòng nào thay đổi) vào báo cáo.
+- **Bàn giao:** đẩy file đã sửa lên nhánh `muse-pc/viec-001`; ghi báo cáo VIỆC-001 vào `BAO_CAO.md` trên `main` (nhánh + commit của nhánh việc, file đã sửa, kết quả kiểm tra cú pháp, hero nào còn thiếu dải bên theo config nếu phát hiện được).
+- **Phía bên A sau khi nhận báo cáo:** đối chiếu diff, chuyển vá vào source videotest thật, deploy link test, kiểm chứng sát thương/khung hit — anh Do test trên iPhone duyệt mới tính tiếp. Bên B không deploy.
