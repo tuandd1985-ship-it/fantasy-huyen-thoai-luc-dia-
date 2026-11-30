@@ -2,8 +2,11 @@
 
 **Repo chung:** `tuandd1985-ship-it/fantasy-huyen-thoai-luc-dia-` — nhánh `main`
 **Người chỉ huy:** anh Do (Đỗ Đức Tuấn) — chỉ thị của anh Do là cao nhất.
-**Điều phối (bên A):** Luna / Chúc Xinh (Muse tài khoản chính) — phân công, tích hợp, deploy, QC cuối, báo cáo cho anh Do.
-**Thực thi (bên B):** Muse trên máy tính (tài khoản thứ hai) — nhận việc tại file này, báo cáo tại `coordination/BAO_CAO.md`.
+**Lập kế hoạch:** ChatGPT — kế hoạch do ChatGPT lập, anh Do chuyển cho Muse 1.
+**Team Leader — Muse 1 (trước đây gọi là bên A):** Luna / Chúc Xinh (Muse tài khoản chính) — trực tiếp nhận kế hoạch từ ChatGPT (qua anh Do), thực hiện phần việc được giao, phân công phần việc còn lại cho Muse 2, kiểm duyệt kết quả của Muse 2, tích hợp, deploy, QC cuối và tổng hợp báo cáo chung.
+**Thực thi — Muse 2 (trước đây gọi là bên B):** Muse trên máy tính (tài khoản thứ hai) — nhận việc tại file này, báo cáo tại `coordination/BAO_CAO.md`.
+
+> Ghi chú thuật ngữ: từ 2026-12-01 dùng tên **Muse 1 / Muse 2** thay cho bên A / bên B. Trong các mục việc cũ, "bên A" = Muse 1, "bên B" = Muse 2. Tài liệu kiểm kê kỹ thuật toàn dự án (cho ChatGPT điều phối): `docs/PROJECT_TECHNICAL_AUDIT.md`.
 
 ---
 
