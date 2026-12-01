@@ -73,7 +73,7 @@
 - **Quy định chung của CHỈ THỊ 002 (áp cho cả 2 Muse):** không phát triển tính năng ngoài phạm vi; không refactor toàn bộ `index.html`; không đổi công thức sát thương/cân bằng; không xoá dữ liệu nhân vật của người chơi; không sửa golden master; không deploy production khi anh Do chưa duyệt; luôn khai báo version + commit của source đang dùng; mọi kết luận kèm bằng chứng kiểm thử.
 
 ### VIỆC-003 — Đẩy 7 file source quá khổ lên nhánh `sync/videotest17t` bằng git (anh Do duyệt 2026-12-01: đẩy luôn, không chờ playtest)
-- **Trạng thái:** ĐÃ GIAO — làm ngay khi thấy việc này.
+- **Trạng thái:** ĐÃ XONG (2026-12-01 ~15:17 JST) — Muse 2 đã bị anh Do tắt máy nên anh Do tự chạy các bước git trên máy tính của anh (commit `34b3e44` đẩy 7 file, commit `be2d11c` xoá 17 file thừa, đã xoá nhánh tạm `sync-prep-test`), sau đó gộp `sync/videotest17t` vào `main`. Bên A đã đối chiếu blob SHA-1: **đủ 48/48 file khớp tuyệt đối trên cả nhánh sync và `main` sau gộp**, 17 file thừa không còn trên `main`. Việc đồng bộ source videotest17t lên GitHub ĐÓNG HẲN.
 - **Bối cảnh:** đồng bộ full source BUILD `videotest17t` (48 file, 127 MiB, đã rà secret sạch) lên GitHub. Bên A (Muse 1) đẩy 41/48 file qua connector lên nhánh `sync/videotest17t` (trần kênh này ~5 MB/file). Còn **7 file vượt trần** (6 pack hero 9,5–11,75 MB + `pack-tn1.js` ~6,1 MB) phải đi đường git từ máy anh Do — là phần của bạn.
 - **Bảng đối chiếu:** `docs/sync/MANIFEST-videotest17t.md` trên `main` — đường dẫn repo, kích thước byte, SHA-256 của đủ 48 file. 7 file của bạn là các dòng có kích thước > 5.023.445 byte.
 - **Các bước:**
