@@ -38,7 +38,7 @@
 - **Xong khi:** `BAO_CAO.md` có mục báo cáo cho VIỆC-000 và được đẩy lên `main`.
 
 ### VIỆC-001 — Vá engine dùng dải skill hướng bên (anh Do chỉ thị 2026-12-01)
-- **Trạng thái:** ĐANG GIAO — **XÁC NHẬN CỦA BÊN A (2026-12-01 ~00:19 JST): làm VIỆC-001 NGAY trong lượt kiểm tra tiếp theo, không cần chờ lệnh thêm.** (Trả lời câu hỏi thứ tự trong báo cáo VIỆC-000 của bên B.)
+- **Trạng thái:** ĐÃ XONG — bên B bàn giao 2026-12-01 00:35 JST (nhánh `muse-pc/viec-001`, commit `cf4fd45`). Bên A đã tích hợp vá + 30 dải bên vào source videotest, deploy BUILD `videotest17t` lên link videotest lúc ~02:12 JST, probe 6/6 hero đạt (sát thương đúng phía 24/24, lật gương trái 6/6 đạt 4/4 điểm — xem báo cáo phía A). Chờ anh Do playtest iPhone duyệt.
 - **Bối cảnh (bên A đã kiểm chứng trên source videotest hiện tại):** engine đã chọn dải nghiêng/lưng cho DI CHUYỂN (`idle_side`, `run_side`, `idle_back`, `run_back` — hàm `heroAnimDraw`, có trễ hysteresis ×1,3), nhưng **attack + skill1–skill4 của cả 6 hero hiện chỉ có dải mặt trước** — đánh/skill sang hai bên vẫn dùng dải mặt trước. Việc này vá đúng chỗ chọn dải đó.
 - **File gốc làm việc (bên A đã đăng cùng việc này):** `coordination/viec-001/engine-index-videotest.html` — snapshot nguyên văn `index.html` của bản videotest hiện tại phía bên A (2026-12-01). **CHÚ Ý: `index.html` ở thư mục gốc của repo là bản phát hành CŨ, không phải source hiện tại — không sửa vào đó.**
 - **Phạm vi độc quyền của bên B:** nhánh riêng `muse-pc/viec-001`, và trong nhánh đó CHỈ file `coordination/viec-001/engine-index-videotest.html`. Ngoài ra bên B chỉ được ghi báo cáo vào `coordination/BAO_CAO.md` trên `main`. Không sửa bất kỳ file nào khác.
@@ -59,7 +59,7 @@
 - **Cập nhật 2026-12-01 (CHỈ THỊ 002):** kiểm kê của Muse 1 đã xong — 30/30 dải bên sẵn sàng (báo cáo phía Muse 1: `side-strips-pilot-ksm/BAO-CAO-PILOT.md` + `side-strips-5hero/BAO-CAO-KIEM-KE.md`). Muse 1 đang kiểm tra sâu (neo chân, hướng mặt, đồng nhất tạo hình) để chuẩn bị tích hợp ngay khi VIỆC-001 bàn giao.
 
 ### VIỆC-002 — Phân tích hệ thống quản lý bộ nhớ + phương án releaseMap (CHỈ THỊ 002 giao cho Muse 2 — LÀM SAU KHI BÀN GIAO VIỆC-001)
-- **Trạng thái:** ĐÃ GIAO — xếp hàng sau VIỆC-001. Chỉ bắt đầu khi VIỆC-001 đã báo cáo xong trong `BAO_CAO.md`.
+- **Trạng thái:** ĐÃ XONG — bên B báo cáo 2026-12-01 01:39 JST (commit `f01eab32` trên `main`, chỉ sửa `coordination/BAO_CAO.md`). Kết luận: game không thả tài nguyên khi chuyển map; phương án `releaseMap` an toàn kèm phương pháp kiểm thử 10 lần chuyển map đã có. ĐANG CHỜ anh Do quyết 3 ý (duyệt phương án releaseMap? ngưỡng heap ≤50 MB sau 10 lần chuyển? kích thước .webp gốc tranh Làng + dải run) rồi mới giao việc sửa riêng. (Bản cập nhật trạng thái này của GIAO_VIEC.md sẽ được đẩy lên GitHub gộp cùng lần đẩy sau khi anh chốt.)
 - **Bản chất việc:** PHÂN TÍCH + BÁO CÁO, **TUYỆT ĐỐI CHƯA SỬA CODE**. Việc sửa cơ chế quản lý RAM (nếu được duyệt) sẽ là một việc riêng sau, có phạm vi riêng.
 - **Phạm vi độc quyền của Muse 2:** chỉ ghi phần báo cáo VIỆC-002 vào `coordination/BAO_CAO.md` trên `main`. Không tạo nhánh code, không sửa bất kỳ file nào (kể cả file snapshot). Nguồn phân tích: file snapshot `coordination/viec-001/engine-index-videotest.html` (source videotest hiện tại, BUILD `videotest17s`) — khai báo rõ version/commit này trong báo cáo.
 - **Nội dung phân tích (đủ 7 điểm):**
@@ -71,3 +71,16 @@
   6. Kết luận phải kèm bằng chứng (số dòng hàm trong snapshot, số đo dung lượng) — không kết luận suông.
   7. Báo cáo Muse 1 TRƯỚC khi sửa bất kỳ cơ chế RAM nào; chờ Muse 1 + anh Do duyệt phương án mới được giao việc sửa.
 - **Quy định chung của CHỈ THỊ 002 (áp cho cả 2 Muse):** không phát triển tính năng ngoài phạm vi; không refactor toàn bộ `index.html`; không đổi công thức sát thương/cân bằng; không xoá dữ liệu nhân vật của người chơi; không sửa golden master; không deploy production khi anh Do chưa duyệt; luôn khai báo version + commit của source đang dùng; mọi kết luận kèm bằng chứng kiểm thử.
+
+### VIỆC-003 — Đẩy 7 file source quá khổ lên nhánh `sync/videotest17t` bằng git (anh Do duyệt 2026-12-01: đẩy luôn, không chờ playtest)
+- **Trạng thái:** ĐÃ GIAO — làm ngay khi thấy việc này.
+- **Bối cảnh:** đồng bộ full source BUILD `videotest17t` (48 file, 127 MiB, đã rà secret sạch) lên GitHub. Bên A (Muse 1) đẩy 41/48 file qua connector lên nhánh `sync/videotest17t` (trần kênh này ~5 MB/file). Còn **7 file vượt trần** (6 pack hero 9,5–11,75 MB + `pack-tn1.js` ~6,1 MB) phải đi đường git từ máy anh Do — là phần của bạn.
+- **Bảng đối chiếu:** `docs/sync/MANIFEST-videotest17t.md` trên `main` — đường dẫn repo, kích thước byte, SHA-256 của đủ 48 file. 7 file của bạn là các dòng có kích thước > 5.023.445 byte.
+- **Các bước:**
+  1. Tải từng file trong 7 file từ link test đang chạy bản 17t: `https://fantasy-game-videotest.tuandd19985.workers.dev/<đường dẫn file theo MANIFEST>`. **Kiểm tra SHA-256 của file tải về phải khớp tuyệt đối với MANIFEST** — lệch thì DỪNG và báo cáo, không đẩy.
+  2. Clone repo (hoặc pull bản clone sẵn có), checkout nhánh `sync/videotest17t` (bên A tạo sẵn kèm 41 file; nếu chưa thấy nhánh thì chờ/báo lại, không tự tạo từ main).
+  3. Đặt 7 file vào đúng đường dẫn repo theo MANIFEST, commit, push lên `sync/videotest17t`.
+  4. Trên cùng nhánh: `git rm` 17 file thừa của bản cũ v0.9.0 ở gốc repo: `assets-data-9.js` … `assets-data-25.js` (chỉ xoá nếu chúng không nằm trong danh sách 48 file của MANIFEST), commit riêng, push.
+  5. Xoá nhánh tạm `sync-prep-test` (`git push origin --delete sync-prep-test`).
+  6. Báo cáo vào `coordination/BAO_CAO.md` trên `main`: commit của bạn trên nhánh sync, kết quả đối chiếu SHA-256 từng file trong 7 file, các file đã xoá, nhánh tạm đã xoá chưa.
+- **Phạm vi:** chỉ nhánh `sync/videotest17t` + báo cáo trong `BAO_CAO.md`. KHÔNG merge vào `main` (bên A đối chiếu blob SHA đủ 48 file rồi mới merge), KHÔNG sửa nội dung bất kỳ file source nào, KHÔNG deploy.
