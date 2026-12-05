@@ -35,6 +35,13 @@ Game là web tĩnh, không có bước build — mở `index.html` là chạy.
 - `review-images/map-paintings/` — đủ 20 tranh nền map gốc (bản thu nhỏ JPG).
 - `review-images/minimap_full.webp` — toàn cảnh Băng Nguyên 1 sau khi lắp ghép lại từ nền + vật thể riêng.
 
+## Phạm vi của bản đăng GitHub này (đọc trước khi kết luận thiếu file)
+
+Bản đăng này gồm **toàn bộ code dạng văn bản + tài liệu**: `index.html`, `docs/`, và các file `assets-data-*.js` / `pack-*.js` — trừ 6 file dưới đây. Các thành phần sau **chưa có trên GitHub** vì công cụ đăng chỉ nhận file văn bản UTF-8 và giới hạn dung lượng mỗi lần đăng; chúng vẫn có đầy đủ trong bản test đang chạy ở link phía trên:
+
+- 6 file dữ liệu quá lớn cho một lần đăng: `pack-hero_mage_female.js`, `pack-hero_mage_male.js`, `pack-hero_archer_female.js`, `pack-hero_swordsman_male.js`, `pack-hero_archer_male.js`, `pack-tn1.js`.
+- Toàn bộ file nhị phân: thư mục `fx/` (sprite hiệu ứng WebP), `audio/` (65 file MP3), và các thư mục ảnh kiểm tra `review-images/` (ảnh cầu/vật thể, 20 tranh map, toàn cảnh Băng Nguyên 1) cùng `mapsplit-20261205/source-assets/` (6 ảnh gốc chủ dự án cung cấp để lắp map: 3 sheet vật thể + 3 tranh nền).
+
 ## Ghi chú cho người đọc code
 
 - Cơ chế chiến đấu (sát thương, hệ số, tầm đánh, mana, hồi chiêu, chỉ số quái, công thức Lực Chiến `combatPower()`) là phần **đông cứng** — chỉ thay đổi khi chủ dự án ra lệnh đích danh.
