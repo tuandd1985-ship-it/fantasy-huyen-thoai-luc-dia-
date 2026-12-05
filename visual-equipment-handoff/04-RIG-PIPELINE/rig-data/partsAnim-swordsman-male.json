@@ -1,0 +1,639 @@
+{
+ "hero": "swordsman-male",
+ "build": "videotest69defringe",
+ "cell": {
+  "w": 768,
+  "h": 640,
+  "foot_anchor_y": 620,
+  "note": "Neo chân y=620 trong ô 768x640; tỉ lệ vẽ 640/476 (chiều cao ô / chiều cao hiển thị chuẩn). run/run_back/run_left/run_right chọn khung theo quãng đường (walkPh), không theo đồng hồ."
+ },
+ "directions": {
+  "front": [
+   "idle",
+   "run",
+   "attack",
+   "hurt",
+   "skill1",
+   "skill2",
+   "skill3",
+   "skill4"
+  ],
+  "side_right": [
+   "idle_side",
+   "run_side",
+   "attack_side",
+   "skill1_side",
+   "skill2_side",
+   "skill3_side",
+   "skill4_side"
+  ],
+  "side_left": "lật ngang (faceS=-1) từ dải bên phải — không có strip riêng, NGOẠI TRỪ run_left là strip thật từ video",
+  "back": [
+   "idle_back",
+   "run_back"
+  ],
+  "missing": [
+   "attack_back",
+   "hurt_back",
+   "skill1-4_back",
+   "hurt_side",
+   "idle_left riêng"
+  ]
+ },
+ "anims": {
+  "idle": {
+   "src_key": "k34",
+   "dur_ms": [
+    600,
+    600
+   ],
+   "frames": 2,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 1200
+  },
+  "run": {
+   "src_key": "k35",
+   "dur_ms": [
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "frames": 16,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 560
+  },
+  "idle_side": {
+   "src_key": "k36",
+   "dur_ms": [
+    600,
+    600
+   ],
+   "frames": 2,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 1200
+  },
+  "run_side": {
+   "src_key": "k37",
+   "dur_ms": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "frames": 8,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 560
+  },
+  "run_left": {
+   "src_key": "k970",
+   "dur_ms": [
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "frames": 16,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 560
+  },
+  "run_right": {
+   "src_key": "k47",
+   "dur_ms": [
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "frames": 16,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 560
+  },
+  "idle_back": {
+   "src_key": "k38",
+   "dur_ms": [
+    600,
+    600
+   ],
+   "frames": 2,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 1200
+  },
+  "run_back": {
+   "src_key": "k39",
+   "dur_ms": [
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25
+   ],
+   "frames": 16,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 400
+  },
+  "attack": {
+   "src_key": "k40",
+   "dur_ms": [
+    70,
+    80,
+    60,
+    100,
+    90
+   ],
+   "frames": 5,
+   "hit_frame": 2,
+   "perFrame": false,
+   "total_ms": 400
+  },
+  "hurt": {
+   "src_key": "k41",
+   "dur_ms": [
+    80,
+    110,
+    110
+   ],
+   "frames": 3,
+   "hit_frame": null,
+   "perFrame": false,
+   "total_ms": 300
+  },
+  "skill1": {
+   "src_key": "k42",
+   "dur_ms": [
+    60,
+    90,
+    90,
+    50,
+    110,
+    120,
+    90,
+    90
+   ],
+   "frames": 8,
+   "hit_frame": 4,
+   "perFrame": false,
+   "total_ms": 700
+  },
+  "skill2": {
+   "src_key": "k43",
+   "dur_ms": [
+    60,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    100
+   ],
+   "frames": 10,
+   "hit_frame": 2,
+   "perFrame": false,
+   "total_ms": 730
+  },
+  "skill3": {
+   "src_key": "k44",
+   "dur_ms": [
+    80,
+    120,
+    90,
+    60,
+    160,
+    110,
+    100
+   ],
+   "frames": 7,
+   "hit_frame": 3,
+   "perFrame": true,
+   "total_ms": 720
+  },
+  "skill4": {
+   "src_key": "k45",
+   "dur_ms": [
+    90,
+    100,
+    160,
+    200,
+    80,
+    140,
+    110
+   ],
+   "frames": 7,
+   "hit_frame": 4,
+   "perFrame": true,
+   "total_ms": 880
+  },
+  "attack_side": {
+   "src_key": "k940",
+   "dur_ms": [
+    70,
+    80,
+    60,
+    100,
+    90
+   ],
+   "frames": 5,
+   "hit_frame": 2,
+   "perFrame": false,
+   "total_ms": 400
+  },
+  "skill1_side": {
+   "src_key": "k941",
+   "dur_ms": [
+    60,
+    90,
+    90,
+    50,
+    110,
+    120,
+    90,
+    90
+   ],
+   "frames": 8,
+   "hit_frame": 4,
+   "perFrame": false,
+   "total_ms": 700
+  },
+  "skill2_side": {
+   "src_key": "k942",
+   "dur_ms": [
+    60,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    100
+   ],
+   "frames": 10,
+   "hit_frame": 2,
+   "perFrame": false,
+   "total_ms": 730
+  },
+  "skill3_side": {
+   "src_key": "k943",
+   "dur_ms": [
+    80,
+    120,
+    90,
+    60,
+    160,
+    110,
+    100
+   ],
+   "frames": 7,
+   "hit_frame": 3,
+   "perFrame": true,
+   "total_ms": 720
+  },
+  "skill4_side": {
+   "src_key": "k944",
+   "dur_ms": [
+    90,
+    100,
+    160,
+    200,
+    80,
+    140,
+    110
+   ],
+   "frames": 7,
+   "hit_frame": 4,
+   "perFrame": true,
+   "total_ms": 880
+  }
+ },
+ "strip_measurements": {
+  "idle": {
+   "key": "k34",
+   "file": "swordsman-male__idle__k34.webp",
+   "size": [
+    1536,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 2,
+   "dur_frames": 2,
+   "dur_match": true,
+   "src_pack": "assets-data-1.js",
+   "bytes": 93728
+  },
+  "run": {
+   "key": "k35",
+   "file": "swordsman-male__run__k35.webp",
+   "size": [
+    12288,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 16,
+   "dur_frames": 16,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 757522
+  },
+  "idle_side": {
+   "key": "k36",
+   "file": "swordsman-male__idle_side__k36.webp",
+   "size": [
+    1536,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 2,
+   "dur_frames": 2,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 85034
+  },
+  "run_side": {
+   "key": "k37",
+   "file": "swordsman-male__run_side__k37.webp",
+   "size": [
+    6144,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 8,
+   "dur_frames": 8,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 609284
+  },
+  "run_left": {
+   "key": "k970",
+   "file": "swordsman-male__run_left__k970.webp",
+   "size": [
+    12288,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 16,
+   "dur_frames": 16,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 682892
+  },
+  "run_right": {
+   "key": "k47",
+   "file": "swordsman-male__run_right__k47.webp",
+   "size": [
+    12288,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 16,
+   "dur_frames": 16,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 719838
+  },
+  "idle_back": {
+   "key": "k38",
+   "file": "swordsman-male__idle_back__k38.webp",
+   "size": [
+    1536,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 2,
+   "dur_frames": 2,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 64392
+  },
+  "run_back": {
+   "key": "k39",
+   "file": "swordsman-male__run_back__k39.webp",
+   "size": [
+    12288,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 16,
+   "dur_frames": 16,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 528078
+  },
+  "attack": {
+   "key": "k40",
+   "file": "swordsman-male__attack__k40.webp",
+   "size": [
+    3840,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 5,
+   "dur_frames": 5,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 189708
+  },
+  "hurt": {
+   "key": "k41",
+   "file": "swordsman-male__hurt__k41.webp",
+   "size": [
+    2304,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 3,
+   "dur_frames": 3,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 245726
+  },
+  "skill1": {
+   "key": "k42",
+   "file": "swordsman-male__skill1__k42.webp",
+   "size": [
+    6144,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 8,
+   "dur_frames": 8,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 456500
+  },
+  "skill2": {
+   "key": "k43",
+   "file": "swordsman-male__skill2__k43.webp",
+   "size": [
+    7680,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 10,
+   "dur_frames": 10,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 358330
+  },
+  "skill3": {
+   "key": "k44",
+   "file": "swordsman-male__skill3__k44.webp",
+   "size": [
+    5376,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 7,
+   "dur_frames": 7,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 345952
+  },
+  "skill4": {
+   "key": "k45",
+   "file": "swordsman-male__skill4__k45.webp",
+   "size": [
+    5376,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 7,
+   "dur_frames": 7,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 438212
+  },
+  "attack_side": {
+   "key": "k940",
+   "file": "swordsman-male__attack_side__k940.webp",
+   "size": [
+    3840,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 5,
+   "dur_frames": 5,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 197036
+  },
+  "skill1_side": {
+   "key": "k941",
+   "file": "swordsman-male__skill1_side__k941.webp",
+   "size": [
+    6144,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 8,
+   "dur_frames": 8,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 345866
+  },
+  "skill2_side": {
+   "key": "k942",
+   "file": "swordsman-male__skill2_side__k942.webp",
+   "size": [
+    7680,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 10,
+   "dur_frames": 10,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 307870
+  },
+  "skill3_side": {
+   "key": "k943",
+   "file": "swordsman-male__skill3_side__k943.webp",
+   "size": [
+    5376,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 7,
+   "dur_frames": 7,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 295426
+  },
+  "skill4_side": {
+   "key": "k944",
+   "file": "swordsman-male__skill4_side__k944.webp",
+   "size": [
+    5376,
+    640
+   ],
+   "mode": "RGBA",
+   "frames_measured": 7,
+   "dur_frames": 7,
+   "dur_match": true,
+   "src_pack": "pack-hero_swordsman_male.js",
+   "bytes": 263222
+  }
+ }
+}

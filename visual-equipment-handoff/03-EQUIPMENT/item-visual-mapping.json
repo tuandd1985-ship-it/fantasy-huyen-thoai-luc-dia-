@@ -1,0 +1,211 @@
+{
+ "build": "videotest69defringe",
+ "rarities": [
+  {
+   "idx": 0,
+   "id": "common",
+   "name": "Thường",
+   "mult": 1.0
+  },
+  {
+   "idx": 1,
+   "id": "rare",
+   "name": "Hiếm",
+   "mult": 1.35
+  },
+  {
+   "idx": 2,
+   "id": "epic",
+   "name": "Sử thi",
+   "mult": 1.85
+  },
+  {
+   "idx": 3,
+   "id": "legend",
+   "name": "Huyền thoại",
+   "mult": 2.7
+  }
+ ],
+ "itemSlots": {
+  "weapon": "Vũ khí",
+  "armor": "Áo giáp",
+  "boots": "Giày",
+  "ring": "Nhẫn",
+  "hat": "Mũ",
+  "gloves": "Găng Tay",
+  "necklace": "Dây Chuyền",
+  "talisman": "Bùa Hộ Mệnh"
+ },
+ "itemNames": {
+  "weapon": [
+   [
+    "Kiếm Sắt Thô",
+    "Lưỡi Kiếm Cũ"
+   ],
+   [
+    "Kiếm Thép Lạnh",
+    "Song Kiếm Gió"
+   ],
+   [
+    "Nguyệt Quang Kiếm",
+    "Kiếm Hổ Phách"
+   ],
+   [
+    "Thánh Kiếm Rồng Thiêng",
+    "Excalia Ánh Sáng"
+   ]
+  ],
+  "armor": [
+   [
+    "Áo Giáp Da",
+    "Choàng Vải Dày"
+   ],
+   [
+    "Giáp Thép Chiến Binh",
+    "Giáp Xích Bạc"
+   ],
+   [
+    "Giáp Vảy Rồng",
+    "Giáp Ngọc Thạch"
+   ],
+   [
+    "Thiên Giáp Ánh Sáng",
+    "Giáp Vương Giả"
+   ]
+  ],
+  "boots": [
+   [
+    "Giày Da Cũ",
+    "Ủng Vải"
+   ],
+   [
+    "Giày Tốc Hành",
+    "Ủng Thép Nhẹ"
+   ],
+   [
+    "Giày Bóng Gió",
+    "Ủng Lông Vũ"
+   ],
+   [
+    "Thần Hành Ngoa",
+    "Ủng Thiên Mã"
+   ]
+  ],
+  "ring": [
+   [
+    "Nhẫn Đồng",
+    "Nhẫn Sắt"
+   ],
+   [
+    "Nhẫn Ngọc Lục",
+    "Nhẫn Lam Ngọc"
+   ],
+   [
+    "Nhẫn Hổ Phách",
+    "Nhẫn Ma Lực"
+   ],
+   [
+    "Nhẫn Vương Quyền",
+    "Nhẫn Rồng Vàng"
+   ]
+  ],
+  "hat": [
+   [
+    "Mũ Vải Cũ",
+    "Nón Da Thú"
+   ],
+   [
+    "Mũ Phù Thủy Học Việc",
+    "Vương Miện Đồng"
+   ],
+   [
+    "Mũ Nguyệt Ảnh",
+    "Mũ Lông Phượng"
+   ],
+   [
+    "Thiên Miện Ánh Sáng",
+    "Mũ Rồng Thiêng"
+   ]
+  ],
+  "gloves": [
+   [
+    "Găng Vải Rách",
+    "Găng Da Cũ"
+   ],
+   [
+    "Găng Thép Chiến Binh",
+    "Găng Xích Bạc"
+   ],
+   [
+    "Găng Hổ Phách",
+    "Găng Bóng Gió"
+   ],
+   [
+    "Thiên Thủ Găng",
+    "Găng Vương Giả"
+   ]
+  ],
+  "necklace": [
+   [
+    "Dây Chuyền Vỏ Sò",
+    "Vòng Cổ Đồng"
+   ],
+   [
+    "Dây Ngọc Lục Bảo",
+    "Vòng Cổ Lam Ngọc"
+   ],
+   [
+    "Dây Chuyền Hổ Phách",
+    "Vòng Cổ Ma Lực"
+   ],
+   [
+    "Dây Chuyền Rồng Vàng",
+    "Vòng Cổ Vương Quyền"
+   ]
+  ],
+  "talisman": [
+   [
+    "Bùa Gỗ Đào",
+    "Bùa Vải Đỏ"
+   ],
+   [
+    "Bùa Ngọc Thạch",
+    "Linh Phù Bạc"
+   ],
+   [
+    "Bùa Hộ Mệnh Hổ Phách",
+    "Thiên Phù Ngọc"
+   ],
+   [
+    "Ngự Thần Phù",
+    "Bùa Rồng Thiêng"
+   ]
+  ]
+ },
+ "visualMapping": {
+  "note": "Game KHÔNG có ảnh riêng theo từng item ID. Mọi item dùng chung ảnh theo (slot, rarity) — tên item chỉ là chữ. Đây là sự thật dữ liệu hiện hành.",
+  "panel_worn2": {
+   "appliesTo": "Màn Nhân Vật + Trang Bị (figure tĩnh), KHÔNG phải in-world",
+   "base": "/fx/fig-<classId>-<gender>.webp (frame idle in-game)",
+   "overlay": "/fx/figov-<classId>-<gender>__<slot>-r<rarityIdx>.webp",
+   "slots": [
+    "armor",
+    "boots",
+    "hat",
+    "weapon"
+   ],
+   "code": "pdPaintFigure() trong index.html (videotest44uiv2)"
+  },
+  "inworld_hat": {
+   "appliesTo": "Trong thế giới game — lớp trang bị in-world DUY NHẤT hiện có",
+   "image": "/fx/hat-<classId>-r<rarityIdx>.webp (theo PHÁI, không theo giới tính)",
+   "anchor": "PD_HAT_ANCHOR[<classId>-<gender>][<animState>] = [cx, top, w] đo trong ô 768x640",
+   "code": "khối FINALPACK-20261203 trong heroAnimDraw()"
+  },
+  "icons": {
+   "image": "/fx/icon-item-<slot>-r<rarityIdx>.webp + bản không hậu tố (mặc định)",
+   "slots": "cả 8 slot"
+  },
+  "noVisual": "gloves/ring/necklace/talisman: CHỈ có icon, không có lớp mặc (cả panel lẫn in-world). armor/boots/weapon: chỉ có lớp panel (worn2), KHÔNG có in-world."
+ }
+}
