@@ -1,20 +1,42 @@
 # FANTASY — Huyền Thoại Lục Địa
 
-Game Action RPG Fantasy chibi 2.5D cho điện thoại (màn hình ngang), chạy bằng một file web tĩnh duy nhất.
+Game nhập vai hành động 2.5D chibi (top-down, màn hình ngang) chạy ngay trên trình duyệt điện thoại — không cần cài đặt. Người chơi chọn 1 trong 3 lớp nhân vật (Kiếm Sĩ / Pháp Sư / Cung Thủ, nam hoặc nữ), khám phá 20 bản đồ, đánh quái và boss, nhặt trang bị theo độ hiếm, cường hóa, khảm ngọc, làm nhiệm vụ và nâng Lực Chiến.
 
-## Chạy game
+- **Bản đang đăng:** `videotest68mapsplit` (chụp từ bản test ngày 2026-12-05)
+- **Bản gốc ổn định gần nhất:** `videotest60rarityaura`
+- **Chơi thử bản test:** https://fantasy-game-videotest.tuandd19985.workers.dev
+- **Bản chính thức:** https://fantasy-game.tuandd19985.workers.dev
 
-Mở `index.html` trong trình duyệt là chơi được ngay — giữ 3 file `index.html`, `assets-data-1.js`, `assets-data-2.js` cùng một thư mục (hai file data chứa toàn bộ hình ảnh dạng data URI, `index.html` tự nạp). Khi triển khai lên Cloudflare, Worker phục vụ cả 3 file.
+## Cấu trúc mã nguồn
 
-## Cấu trúc
+Game là web tĩnh, không có bước build — mở `index.html` là chạy.
 
-- `index.html` — toàn bộ game: engine, dữ liệu cân bằng (DATA), giao diện. Ảnh được tra cứu qua bảng `__A` (khóa k0–k18) do hai file data cung cấp; trong mã gốc của game, manifest `ASSETS` / `ASSET_FILES` khai báo literal mọi đường dẫn ảnh (`assets/...`) — khi sửa ảnh phải giữ manifest này để bản xuất/đóng gói nhúng đủ ảnh.
-- `assets-data-1.js`, `assets-data-2.js` — dữ liệu hình ảnh (19 ảnh: tranh mở đầu, 6 chân dung, 6 ảnh nhân vật, 6 dải khung hình chuyển động), tách từ bản đóng gói một file để vừa giới hạn đẩy GitHub.
-- `docs/` — tài liệu dự án: `SPEC.md` (chuẩn cao nhất, mọi thay đổi phải theo), `ART_DIRECTION.md`, `BALANCE.md`, `ARCHITECTURE.md`, `ROADMAP.md`, `PROGRESS.md`, `CHANGELOG.md`, `HUD_V2.md`, `GDD.md`.
+| Thành phần | Vai trò |
+|---|---|
+| `index.html` | **Toàn bộ logic game** trong một file: vòng lặp game, render canvas, chiến đấu, kỹ năng, quái/boss, trang bị, nhiệm vụ, HUD, lưu trữ (localStorage). Bắt đầu đọc code từ đây. |
+| `assets-data-1.js` … `assets-data-8.js` | Dữ liệu hình ảnh nhúng dạng base64, nạp vào bảng `window.__A` theo khóa `__A.k0`, `__A.k1`, … `index.html` tra khóa để lấy từng ảnh. |
+| `pack-<map>.js` | Gói dữ liệu riêng từng map (tranh nền map, lưới va chạm…), nạp lười khi người chơi vào map. Ví dụ: `pack-bang1.js` = Băng Nguyên 1, `pack-lang.js` = Làng. |
+| `pack-hero_*.js` | Gói hình/hoạt ảnh của 6 nhân vật (3 lớp × nam/nữ). |
+| `pack-mon_*.js` | Gói hình/hoạt ảnh quái và boss. |
+| `fx/` | Sprite hiệu ứng kỹ năng (WebP). |
+| `audio/` | 65 file âm thanh tự tổng hợp (MP3) + `audio-manifest` mô tả từng file. |
 
-## Quy ước làm việc chung (Luna / Codex / Claude Code)
+## Tài liệu (thư mục `docs/`)
 
-- Đọc `docs/SPEC.md` trước khi sửa; đề xuất chưa được anh Do duyệt phải ghi rõ PROPOSED, không tự ghi đè SPEC.
-- Nhân vật dùng phong cách CHIBI toàn bộ (sprite + chân dung); màn hình ngang là chuẩn duy nhất; game tự xoay hình 90° khi khung hiển thị dọc.
-- Sau khi sửa: ghi thêm một dòng vào `docs/CHANGELOG.md`, kiểm tra cú pháp JS (`node --check` trên các khối script trích ra) và mô tả rõ đã kiểm chứng gì / chưa kiểm chứng gì (đặc biệt: chưa test trên iPhone thật thì nói rõ).
-- Không đưa API token hay bí mật vào code frontend.
+- `SPEC.md` — đặc tả gốc của game, ưu tiên cao nhất.
+- `BAN-GOC.md` — bản ghi nhớ chuẩn: bản gốc hiện hành + các quy tắc đang hiệu lực (chỉ giữ thông tin đúng hiện tại).
+- `DANH-SACH-SUA.md` — danh sách việc sửa/nâng cấp theo số thứ tự và trạng thái.
+- `MAPSPLIT33_REPORT.md` — báo cáo việc 33: bóc tách map tranh cũ thành nền + vật thể riêng, thí điểm Băng Nguyên 1.
+- Các file `*_SPEC.md` còn lại — đặc tả từng hạng mục (HUD, âm thanh, Lực Chiến…).
+
+## Ảnh kiểm tra (thư mục `review-images/`)
+
+- `review-images/mapsplit-shots/` — ảnh chụp trong game khi kiểm chứng việc 33: 4 cảnh trên cầu (giữa cầu / mép xa / mép gần / có quái), nhân vật đi sau cây/đá, cảnh hang boss.
+- `review-images/map-paintings/` — đủ 20 tranh nền map gốc (bản thu nhỏ JPG).
+- `review-images/minimap_full.webp` — toàn cảnh Băng Nguyên 1 sau khi lắp ghép lại từ nền + vật thể riêng.
+
+## Ghi chú cho người đọc code
+
+- Cơ chế chiến đấu (sát thương, hệ số, tầm đánh, mana, hồi chiêu, chỉ số quái, công thức Lực Chiến `combatPower()`) là phần **đông cứng** — chỉ thay đổi khi chủ dự án ra lệnh đích danh.
+- Tiến trình người chơi lưu ở localStorage của trình duyệt; đổi tên miền/icon màn hình chính có thể làm mất ngữ cảnh lưu.
+- Giới hạn kỹ thuật đã biết: Safari trên iPhone không giải mã được tranh map có cạnh dài quá 2800px.
